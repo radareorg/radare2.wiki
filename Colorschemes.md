@@ -1,4 +1,9 @@
 You can configure the colors to be used in almost every element in your disassembly.
+r2 supports rgb colors in unix terminals and allows to change the console color paletes using the `ec` command.
+
+Type `ec` to get a list of all the palete elements.
+Type `ecs` to show a color palete to pick colors from:
+![img](http://lolcathost.org/b/r2ecs.png)
 
 ### xvilka
 ```
