@@ -11,8 +11,9 @@ ec fname rgb:0cf
 ec math rgb:660
 ec bin rgb:f90
 ec call rgb:f00
-ec jmp rgb:cfc
-ec offset rgb:0c6
+ec jmp rgb:03f
+ec offset rgb:366
+ec comment rgb:0cf
 ec push rgb:0c0
 ec pop rgb:0c0
 ec cmp rgb:060
@@ -20,6 +21,7 @@ ec nop rgb:000
 ec b0x00 rgb:444
 ec b0x7f rgb:555
 ec b0xff rgb:888
+ec btext rgb:c6f
 ec other rgb:c6f
 ```
 ![img](http://xvilka.me/r2-rainbow.png)
