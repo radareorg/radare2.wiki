@@ -27,5 +27,7 @@ ec btext rgb:777
 ec other rgb:bbb
 ec num rgb:f03
 ec reg rgb:6f0
+ec fline rgb:fc0
+ec flow rgb:0f0
 ```
 ![img](http://xvilka.me/r2-rainbow.png)
