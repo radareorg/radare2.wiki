@@ -6,9 +6,9 @@ Registers
 
 Arithmetics
 ===========
-1. ADD
-2. MUL
-3. NEG
+1. ADD ("+")
+2. MUL ("*")
+3. NEG ("-")
 
 Bit arithmetics
 ===============
@@ -25,4 +25,4 @@ Floating point
 
 Other
 =====
-1. MOV
+1. MOV ("=>")
