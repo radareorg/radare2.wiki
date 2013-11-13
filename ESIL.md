@@ -27,3 +27,9 @@ Floating point
 Other
 =====
 1. MOV ("=>")
+
+TOTHINK!
+========
+Basic functions support?
+e.g. 
+FUNC <= (r0, r1, r2, r3) => (r4, r5, r6)
