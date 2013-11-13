@@ -1,3 +1,5 @@
+ESIL stands for 'Evaluable Strings Intermedate Language'. It aims to describe a human readable representation for every opcode. Those representations can be evaluated in order to emulate code. The parser for those expressions should be implemented in an API to make it possible to extract information by analyzing the expressions easily.
+
 Registers
 =========
 1. 64bit (should be easy to extend them to 128,256 and 512bits, e.g. for MMX,SSE,AVX,Neon)
