@@ -20,6 +20,9 @@ Bit arithmetics
 3. ROL
 4. ROR
 
+Floating point
+==============
+
 Other
 =====
 1. MOV
