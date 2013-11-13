@@ -3,6 +3,7 @@ Registers
 1. 64bit (should be easy to extend them to 128,256 and 512bits, e.g. for MMX,SSE,AVX,Neon)
 2. Infinite number (for SSA-form compatibility)
 3. Naming r0, r1, r99, etc.
+4. Each ESIL backend should have an associated RReg profile to describe the esil register specs
 
 Arithmetics
 ===========
