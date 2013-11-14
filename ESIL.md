@@ -11,7 +11,9 @@ Memory access is defined by brackets.
 mov eax, [0x80480]   ->   eax=[0x80480]
 ```
 Default size is the destination of the operation. In this case 32bits, aka 4 bytes.
-
+```
+movb $0, 0x80480     ->   1[0x80480]=0
+```
 Conditionals are expressed with the '?' char at the begining of the expression. this checks if the rest of the expression is 0 or not and skips the next expression if doesn't matches.
 ```
 cmp eax, 123  ->   zf=eax?123
@@ -27,6 +29,7 @@ The whitespace, newlines and other chars are ignored in esil, so the first thing
 ```
 esil = r_str_replace (esil, " ", "", R_TRUE);
 ```
+Syscalls are specially handled by '$' at the beginning of the expression. After that char you have an optional numeric value that specifies the number of syscall. The emulator must handle those expressions and 'simulate' the syscalls. (r_esil_syscall)
 
 Quick analysis
 ==============
@@ -54,23 +57,26 @@ Arithmetics
 1. ADD ("+")
 2. MUL ("*")
 3. NEG ("-")
+4. DIV ("/")
+
 
 Bit arithmetics
 ===============
-1. AND
-2. OR
-3. XOR
-4. SHL
-5. SHR
-3. ROL
-4. ROR
+1. AND  "&"
+2. OR   "|"
+3. XOR  "^"
+4. SHL  "<<"
+5. SHR  ">>"
+6. ROL  "<<<"
+7. ROR  ">>>"
+8. NEG  "!"
 
 Floating point
 ==============
 
 Other
 =====
-1. MOV ("=>")
+1. MOV "="
 
 TOTHINK!
 ========
