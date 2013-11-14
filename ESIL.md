@@ -1,5 +1,8 @@
 ESIL stands for 'Evaluable Strings Intermedate Language'. It aims to describe a human readable representation for every opcode. Those representations can be evaluated in order to emulate code. The parser for those expressions should be implemented in an API to make it possible to extract information by analyzing the expressions easily.
 
+Instead of most of the modern IL/IRs ESIL is not registry-machine, it is symbolic language, with infinite
+set of variables (no bitness, or something), and no restrictions to their namings.
+
 Syntax
 ======
 An opcode is translated into a comma separated list of ESIL expressions.
@@ -50,13 +53,17 @@ indexOf("(")       ->    is a loop (rep?)
 equalsTo("")       ->    empty string, means: nop (wrong, if we append pc+=x)
 ```
 
-Registers
+Variables
 =========
-1. 64bit (should be easy to extend them to 128,256 and 512bits, e.g. for MMX,SSE,AVX,Neon)
+1. No predefined bitness (should be easy to extend them to 128,256 and 512bits, e.g. for MMX,SSE,AVX,Neon)
 2. Infinite number (for SSA-form compatibility)
 3. Register names have no specific syntax. They are just strings
 4. Numbers can be specified in any base supported by RNum (dec, hex, oct, binary ...)
 5. Each ESIL backend should have an associated RReg profile to describe the esil register specs
+
+Bitarrays
+=========
+What to do with them? What about bit arithmetics if use variables instead of registers?
 
 Arithmetics
 ===========
