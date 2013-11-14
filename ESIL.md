@@ -94,6 +94,7 @@ Other
 
 API
 ===
+```
 r_anal_esil -> r_esil ?
 r_anal_esil_cache -> (uses io.cache for memory writes/reads, and a copy of rreg), restores when disabled.
 void r_anal_esil_emulate(RAnal *anal, const char *expr);
@@ -110,7 +111,7 @@ class RAnal.ESIL.Expression {
 }
 // TODO : how to retrieve src and destination operands
 // TODO : using non-tree representation of expression is enought? (no parenthesis in expressions)
-
+```
 TOTHINK
 =======
 Should every opcode specify the increment in the program counter? That may be useful, because that would be a way to get the opcode size (pc+=4).. But this makes the string a little bit more longer. But it will make emulation simpler.
