@@ -78,8 +78,10 @@ Other
 =====
 1. MOV "="
 
-TOTHINK!
-========
-Basic functions support?
-e.g. 
-FUNC <= (r0, r1, r2, r3) => (r4, r5, r6)
+API
+===
+r_anal_esil -> r_esil ?
+
+TOTHINK
+=======
+Should every opcode specify the increment in the program counter? That may be useful, because that would be a way to get the opcode size (pc+=4).. But this makes the string a little bit more longer. But it will make emulation simpler.
