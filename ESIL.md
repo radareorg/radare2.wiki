@@ -122,3 +122,12 @@ How to implement REPs? we can use the '(' as a sign of loop. to repeat the block
 ```
 edi=4,(edi=0,eax+=[10+edi],edi--,)
 ```
+
+Comments
+========
+10:57 < eddyb> zf=eax?123 doesn't seem right, at least for your definition of ?
+10:57 < eddyb> zf = eax == 123 for me
+10:57 < eddyb> (but I don't use lowercase because readability and avoiding conflicts)
+11:00 < eddyb> pancake: syscalls are a bad idea
+11:02 < eddyb> and by that, I mean push EIP+2; EIP = Interrupt(N);
+11:06 < eddyb> pancake: what are you talking about (negative shift)? x << n | x >> (bitsof(x) - n + 1) or something like that
