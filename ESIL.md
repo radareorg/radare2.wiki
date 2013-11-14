@@ -12,10 +12,14 @@ mov eax, [0x80480]   ->   eax=[0x80480]
 ```
 Default size is the destination of the operation. In this case 32bits, aka 4 bytes.
 
-Conditionals
+Conditionals are expressed with the '?' char at the begining of the expression. this checks if the rest of the expression is 0 or not and skips the next expression if doesn't matches.
 ```
 cmp eax, 123  ->   zf=eax?123
 jz eax        ->   ?zf,pc=eax
+```
+So.. if you want to run more than one expression under a conditional, you'll have to write it 
+```
+?zf,[esp]=pc,?zf,pc=eax,?zf,esp-=4
 ```
 Compacted expressions like `eax+=33` should be supported at some point, but can cause problems when doing quick analysis on the string.
 
