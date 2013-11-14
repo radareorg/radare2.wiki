@@ -24,6 +24,10 @@ So.. if you want to run more than one expression under a conditional, you'll hav
 ?zf,[esp]=pc,?zf,pc=eax,?zf,esp-=4
 ```
 Compacted expressions like `eax+=33` should be supported at some point, but can cause problems when doing quick analysis on the string.
+```
+eax+=33     -> eax = eax + 33
+eax++       -> eax = eax + 1
+```
 
 The whitespace, newlines and other chars are ignored in esil, so the first thing to do is:
 ```
@@ -42,6 +46,8 @@ indexOf("=")       ->    retrieve src and dst
 indexOf(":")       ->    unknown esil, raw opcode ahead
 indexOf("$")       ->    syscall
 indexOf("?")       ->    conditional
+indexOf("(")       ->    is a loop (rep?)
+equalsTo("")       ->    empty string, means: nop (wrong, if we append pc+=x)
 ```
 
 Registers
@@ -58,6 +64,7 @@ Arithmetics
 2. MUL ("*")
 3. NEG ("-")
 4. DIV ("/")
+5. MOD ("%")
 
 
 Bit arithmetics
@@ -76,12 +83,34 @@ Floating point
 
 Other
 =====
-1. MOV "="
+1. ASSIGN "="
 
 API
 ===
 r_anal_esil -> r_esil ?
+r_anal_esil_cache -> (uses io.cache for memory writes/reads, and a copy of rreg), restores when disabled.
+void r_anal_esil_emulate(RAnal *anal, const char *expr);
+class RAnal.ESIL {
+  public get_expression();
+}
+class RAnal.ESIL.Expression {
+  public Expression(string str);
+  public void emulate(RAnal);
+  public bool is_jump();
+  public bool is_conditional();
+  public int type;
+  public uint64 get_destination(); // evaluates one instruction using cache() and the returns the value of 'pc'
+}
+// TODO : how to retrieve src and destination operands
+// TODO : using non-tree representation of expression is enought? (no parenthesis in expressions)
 
 TOTHINK
 =======
 Should every opcode specify the increment in the program counter? That may be useful, because that would be a way to get the opcode size (pc+=4).. But this makes the string a little bit more longer. But it will make emulation simpler.
+
+How to implement nops (empty string?)
+
+How to implement REPs? we can use the '(' as a sign of loop. to repeat the block until ')'
+```
+edi=4,(edi=0,eax+=[10+edi],edi--,)
+```
