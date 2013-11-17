@@ -126,6 +126,7 @@ Parenthesis should be used to nest expressions? or we dont need such abstraction
 
 Comments
 ========
+```
 10:57 < eddyb> zf=eax?123 doesn't seem right, at least for your definition of ?
 10:57 < eddyb> zf = eax == 123 for me
 10:57 < eddyb> (but I don't use lowercase because readability and avoiding conflicts)
@@ -141,3 +142,4 @@ Comments
 13:14 < BatchDrake> (or a direct bit-access syntax, without doing shifts and maskings)
 13:15 < BatchDrake> PF has a humongous expressions when using only the operations we have now.
 13:15 < BatchDrake> *expression
+```
