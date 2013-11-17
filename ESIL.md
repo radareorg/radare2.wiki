@@ -122,6 +122,7 @@ How to implement REPs? we can use the '(' as a sign of loop. to repeat the block
 ```
 edi=4,(edi=0,eax+=[10+edi],edi--,)
 ```
+Parenthesis should be used to nest expressions? or we dont need such abstraction?
 
 Comments
 ========
@@ -131,3 +132,12 @@ Comments
 11:00 < eddyb> pancake: syscalls are a bad idea
 11:02 < eddyb> and by that, I mean push EIP+2; EIP = Interrupt(N);
 11:06 < eddyb> pancake: what are you talking about (negative shift)? x << n | x >> (bitsof(x) - n + 1) or something like that
+13:11 < BatchDrake> Not with all of them, actually.
+13:11 < BatchDrake> For instance, it would be great to group instructions for conditional expressions.
+13:11 < BatchDrake> Instead of ?!zf,dothis,?!zf,dothat,?!zf,dothose
+13:12 < BatchDrake> grouping everything with ?!zf,{dothis,dothat,dothose}
+13:13 < BatchDrake> And well, we should define whether comparison operators work with signed or unsigned arithmetics.
+13:14 < BatchDrake> Ah, and I miss a parity operator.
+13:14 < BatchDrake> (or a direct bit-access syntax, without doing shifts and maskings)
+13:15 < BatchDrake> PF has a humongous expressions when using only the operations we have now.
+13:15 < BatchDrake> *expression
