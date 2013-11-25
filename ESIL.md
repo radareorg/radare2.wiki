@@ -124,6 +124,23 @@ edi=4,(edi=0,eax+=[10+edi],edi--,)
 ```
 Parenthesis should be used to nest expressions? or we dont need such abstraction?
 
+Introspection
+=============
+To ease esil parsing we should have a way to express introspection expressions to extract the data we want. For example. We want to get the target address of a jmp.
+
+```
+>  ao~esil,opcode
+opcode: jmp 0x10000465a
+esil: rip=0x10000465a
+```
+We need a way to retrieve the numeric value of 'rip'. This is a very simple example, but there will be more complex, like conditional ones and we need expressions to get:
+
+- opcode type
+- destination of jump
+- condition depends on
+- all regs modified (write)
+- all regs accessed (read)
+
 Comments
 ========
 ```
