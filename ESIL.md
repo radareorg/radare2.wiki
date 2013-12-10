@@ -3,6 +3,8 @@ ESIL stands for 'Evaluable Strings Intermedate Language'. It aims to describe a 
 Instead of most of the modern IL/IRs ESIL is not registry-machine, it is symbolic language, with infinite
 set of variables (no bitness, or something), and no restrictions to their namings.
 
+Instructions that modify the 'pc' register are branches, so, they didnt include an pc+=oplen statement, this makes the expression shorter, and allows the higher layer using them to implement delayed branching or analyze the control flow of the program.
+
 Syntax
 ======
 An opcode is translated into a comma separated list of ESIL expressions.
@@ -114,15 +116,13 @@ class RAnal.ESIL.Expression {
 ```
 TOTHINK
 =======
-Should every opcode specify the increment in the program counter? That may be useful, because that would be a way to get the opcode size (pc+=4).. But this makes the string a little bit more longer. But it will make emulation simpler.
-
 How to implement nops (empty string?)
 
 How to implement REPs? we can use the '(' as a sign of loop. to repeat the block until ')'
 ```
 edi=4,(edi=0,eax+=[10+edi],edi--,)
 ```
-Parenthesis should be used to nest expressions? or we dont need such abstraction?
+Parenthesis should be used to nest expressions? do we dont need such abstraction?
 
 Introspection
 =============
