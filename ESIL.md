@@ -160,3 +160,6 @@ Comments
 13:15 < BatchDrake> PF has a humongous expressions when using only the operations we have now.
 13:15 < BatchDrake> *expression
 ```
+We need to find a shorter way to describe conditionals and flag access. maybe we can add support for macros inside the esil language, or just add new operators to simplify all the bit trickery.
+
+About signs, we can use asm.js syntax: uint=eax|0,int=eax
