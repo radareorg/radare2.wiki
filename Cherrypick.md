@@ -40,9 +40,9 @@ pick 6a79ff3 add more x86 tests 1
 ```
 Must be:
 ```
-pick 82dff36 add more x86 tests
-squash 61410a6 add more x86 tests
-squash 6a79ff3 add more x86 tests
+pick 82dff36 add more x86 tests 3
+squash 61410a6 add more x86 tests 2
+squash 6a79ff3 add more x86 tests 1
 ```
 
 Then, another $EDITOR will be spawned and you will be able to edit the commit message for this squash.
