@@ -1,5 +1,3 @@
-# CherryPick
-
 When managing a git repository, and in this case: github. You will get several pull requests at the same time, and those commits will probable have the same base commit.
 
 The problem appears when you merge those commits into the branch. Because it creates 2 commits instead of 1 because of the rebasing needed. This stores information in the git repository about the source branch of the commit, and you will probably don't need this because you want a clean git history.
