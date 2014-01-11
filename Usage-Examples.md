@@ -21,6 +21,18 @@ Synopsis
 |Usage: /[amx/] [arg]
 ```
 
+**Search a specific asm **
+
+```
+/c xor r  # match rdx,rdi
+f hit_0 @ 0x00400088   # 3: xor rdx, rbx
+f hit_1 @ 0x004000a2   # 3: xor rdi, rdi
+/c cpuid 
+f hit_0 @ 0x00400082   # 2: cpuid
+```
+
+To see the full listing pdf is your friend.
+
 **Searching xrefs**
 
 ```
