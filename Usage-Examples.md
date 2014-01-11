@@ -23,6 +23,26 @@ Synopsis
 
 **Searching xrefs**
 
+```
+$ r2   /bin/ls
+[0x0040488f]> aa
+[0x0040488f]> ax
+d 0x00411d20 -> 0x0040489e
+d 0x00411cb0 -> 0x004048a5
+d 0x004028c0 -> 0x004048ac
+C 0x004048b3 -> 0x00402500
+d 0x0061a5ff -> 0x004048c0
+d 0x0061a5f8 -> 0x004048e2
+
+[0x0040488f]> pdf ~XREF
+|          ; DATA XREF from 0x00411d20 (unk)
+|          ; DATA XREF from 0x00411cb0 (fcn.00411ca5)
+|          ; DATA XREF from 0x004028c0 (fcn.004028c0)
+           ; CODE (CALL) XREF from 0x0040493d (fcn.00404929)
+           ; DATA XREF from 0x0061a5ff (unk)
+|          ; DATA XREF from 0x0061a5f8 (unk)
+```
+
 **Debugging session**
 
 **Modifying files**
