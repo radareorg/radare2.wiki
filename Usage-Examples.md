@@ -1,4 +1,5 @@
 - Searching strings
+- Searching a specific instruction
 - Searching xrefs
 - Debugging session
 - Modifying files
@@ -21,8 +22,7 @@ Synopsis
 |Usage: /[amx/] [arg]
 ```
 
-**Search a specific asm **
-
+**Searching a specific instruction**
 ```
 /c xor r  # match rdx,rdi
 f hit_0 @ 0x00400088   # 3: xor rdx, rbx
