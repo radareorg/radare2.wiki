@@ -24,7 +24,7 @@ Synopsis
 **Searching xrefs**
 
 ```
-$ r2   /bin/ls
+$ r2 /bin/ls
 [0x0040488f]> aa
 [0x0040488f]> ax
 d 0x00411d20 -> 0x0040489e
