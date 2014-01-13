@@ -74,3 +74,10 @@ $ echo wx cc| r2 -qnw morrn
 
 **Using the visual mode**
 
+- enter with V
+- run radare command with ':' eg.
+```:> af ```
+- exit with q
+
+
+
