@@ -58,6 +58,19 @@ d 0x0061a5f8 -> 0x004048e2
 **Debugging session**
 
 **Modifying files**
+```
+$ r2 -w morrn
+[0x0040488f]> w FOOBAR
+[0x0040488f]> q
+$ grep FOO morrn 
+Binary file morrn matches
+```
+or for scripts:
+
+```
+$ echo wx cc| r2 -qnw morrn
+```
+
 
 **Using the visual mode**
 
