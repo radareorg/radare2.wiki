@@ -156,7 +156,11 @@ $ r2 -
            0x00000010    1382         add r8, r2
            0x00000012    7f15         ret
 ```
-Yay! it works
+Yay! it works.. and the mandatory oneliner too!
+
+```
+r2 -nqamycpu -cwoR -cpd' 10' -
+```
 
 ## Static plugins in core
 
