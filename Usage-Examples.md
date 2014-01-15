@@ -1,5 +1,6 @@
 - Searching strings
 - Searching a specific instruction
+- Searching for relative addressing
 - Searching xrefs
 - Debugging session
 - Modifying files
@@ -32,6 +33,13 @@ f hit_0 @ 0x00400082   # 2: cpuid
 ```
 
 To see the full listing pdf is your friend.
+
+**Searching for relative addressing**
+
+```
+echo 'pid~rip' | r2 -qn ./nn 
+0x00000099 488d35daffffff lea rsi, [rip-0x26]
+```
 
 **Searching xrefs**
 
