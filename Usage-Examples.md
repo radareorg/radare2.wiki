@@ -78,11 +78,8 @@ Searching 16 bytes from 0x00400238 to 0x0040488f: 5f 5f 73 74 61 63 6b 5f 63 68 
 [0x0040488f]> db 0x0040488f
 [0x0040488f]> db
 0x0040488f - 0x00404890 1 --- sw break enabled cmd=""
-[0x0040488f]> s
-0x40488f
-[0x0040488f]> s 1
-[0x00000001]> s -
-[0x0040488f]> TBD!1
+
+TBD!1
 ```
 
 
