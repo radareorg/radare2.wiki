@@ -14,8 +14,8 @@ To configure which plugins you want to compile use the `./configure-plugins` scr
 
 You may find some examples of external plugins in the `radare2-capstone`[1] and `radare2-extras`[2] repositories:
 
-[1] https://github.com/radare/radare2-capstone
-[2] https://github.com/radare/radare2-extras
+1. https://github.com/radare/radare2-capstone
+2. https://github.com/radare/radare2-extras
 
 ## Writing the r_asm plugin
 
