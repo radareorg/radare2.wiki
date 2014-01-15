@@ -12,6 +12,8 @@ Bear in mind that plugins can be compiled static or dinamically, this means that
 
 To configure which plugins you want to compile use the `./configure-plugins` script which accepts the flags --shared and --static to specify them. You can also add it manually inside the `plugins.def.cfg` and then remove the `plugins.cfg` and run `./configure-plugins` again to update the `libr/config.mk` and `libr/config.h`.
 
+## Writing the r_asm plugin
+
 The official way to make third-party plugins is to distribute them into a separate repository. This is a sample disasm plugin:
 
 ```
@@ -70,7 +72,7 @@ static const char *ops[OPS*2] = {
 
 static int disassemble (RAsm *a, RAsmOp *op, const ut8 *b, int l) {
 	char arg[32];
-	int idx = (b[0]>>4)*2;
+        int idx = (b[0]&0xf)*2;
 	op->size = 2;
 	if (idx>=(OPS*2)) {
 		strcpy (op->buf_asm, "invalid");
@@ -116,3 +118,37 @@ struct r_lib_struct_t radare_plugin = {
 };
 #endif
 ```
+
+To build and install this plugin just type this:
+```
+$ make
+$ sudo make install
+```
+
+## Testing the plugin
+
+This plugin is used by rasm2 and r2. You can verify that the plugin is properly loaded with this command:
+```
+$ rasm2 -L | grep mycpu
+_d  mycpu        My CPU disassembler  (LGPL3)
+```
+
+Let's open an empty file using the 'mycpu' arch and write some random code there.
+```
+$ r2 -
+ -- I endians swap
+[0x00000000]> e asm.arch=mycpu
+[0x00000000]> woR
+[0x00000000]> pd 10
+           0x00000000    888e         mov r8, 14
+           0x00000002    b2a5         ifnot r10, r5 ;  0xffffffffffffffa5
+           0x00000004    3f67         ret
+           0x00000006    7ef6         bl r15, r6
+           0x00000008    2701         xor r0, 1
+           0x0000000a    9826         mov r2, 6
+           0x0000000c    478d         xor r8, 13
+           0x0000000e    6b6b         store r6, 11
+           0x00000010    1382         add r8, r2
+           0x00000012    7f15         ret
+```
+Yay! it works
