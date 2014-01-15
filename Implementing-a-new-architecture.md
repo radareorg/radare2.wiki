@@ -141,7 +141,7 @@ $ r2 -
 [0x00000000]> woR
 [0x00000000]> pd 10
            0x00000000    888e         mov r8, 14
-           0x00000002    b2a5         ifnot r10, r5 ;  0xffffffffffffffa5
+           0x00000002    b2a5         ifnot r10, r5
            0x00000004    3f67         ret
            0x00000006    7ef6         bl r15, r6
            0x00000008    2701         xor r0, 1
@@ -152,3 +152,28 @@ $ r2 -
            0x00000012    7f15         ret
 ```
 Yay! it works
+
+## Static plugins in core
+
+Pushing a new architecture into the main branch of r2 requires to modify several files in order to make it fit into the way the rest of plugins are built.
+
+List of affected files:
+
+* `plugins.def.cfg` : add the asm.mycpu plugin name string in there
+* `libr/asm/p/mycpu.mk` : build instructions
+* `libr/asm/p/asm_mycpu.c` : implementation
+* `libr/include/r_asm.h` : add the struct definition in there
+
+Check out how the NIOS II cpu was implemented by reading those commits:
+
+Implement RAsm plugin:
+https://github.com/radare/radare2/commit/933dc0ef6ddfe44c88bbb261165bf8f8b531476b
+
+Implement RAnal plugin:
+https://github.com/radare/radare2/commit/ad430f0d52fbe933e0830c49ee607e9b0e4ac8f2
+
+## More to come..
+
+The next logic step would be to implement and analysis plugin.
+
+...
