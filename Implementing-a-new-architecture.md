@@ -12,7 +12,7 @@ Bear in mind that plugins can be compiled static or dinamically, this means that
 
 To configure which plugins you want to compile use the `./configure-plugins` script which accepts the flags --shared and --static to specify them. You can also add it manually inside the `plugins.def.cfg` and then remove the `plugins.cfg` and run `./configure-plugins` again to update the `libr/config.mk` and `libr/config.h`.
 
-You may find some examples of external plugins in the `radare2-capstone`[1] and `radare2-extras`[2] repositories:
+You may find some examples of external plugins in the `radare2-capstone` and `radare2-extras` repositories:
 
 1. https://github.com/radare/radare2-capstone
 2. https://github.com/radare/radare2-extras
