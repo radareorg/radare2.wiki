@@ -5,7 +5,7 @@
 - Debugging session
 - Modifying files
 - Using the visual mode
-
+- Get the description of an opcode
 
 
 **Searching strings**
@@ -102,8 +102,14 @@ $ echo wx cc| r2 -qnw morrn
 
 - enter with V
 - run radare command with ':' eg.
-```:> af ```
+```
+:> af 
+```
 - exit with q
 
+**Get the description of an opcode**
 
-
+```
+[0x00000000]> ?d mov
+moves data from src to dst
+```
