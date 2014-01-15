@@ -65,6 +65,27 @@ d 0x0061a5f8 -> 0x004048e2
 
 **Debugging session**
 
+a short example zlul grummel session 
+(note: add your sessions here, or see examples in issues/radare.org examples)
+
+```
+r2 -e asm.middle=true -e scr.color=0 blah/a.out
+[0x0040488f]> af
+[0x0040488f]> / __stack_chk_fail
+Searching 16 bytes from 0x00400238 to 0x0040488f: 5f 5f 73 74 61 63 6b 5f 63 68 6b 5f 66 61 69 6c 
+[# ]hits: 104877 < 0x0040488f  hits = 1   
+0x004010ec hit0_0 "__stack_chk_fail"
+[0x0040488f]> db 0x0040488f
+[0x0040488f]> db
+0x0040488f - 0x00404890 1 --- sw break enabled cmd=""
+[0x0040488f]> s
+0x40488f
+[0x0040488f]> s 1
+[0x00000001]> s -
+[0x0040488f]> TBD!1
+```
+
+
 **Modifying files**
 ```
 $ r2 -w morrn
