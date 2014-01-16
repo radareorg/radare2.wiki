@@ -3,8 +3,28 @@ test to expand or write a new one.
 
 writing tests for the radare test suite can be diveded in 
 
-functional tests
-tests for bugs eg.
+1.functional tests
+2. tests for bugs eg.
+
+### 1. functional tests
+	
+```
+# STI instruction
+NAME="x86: [STI]"
+FILE=malloc://32
+CMDS='
+e asm.arch=x86
+e asm.bits=32
+wx FB
+pi 1
+'
+EXPECT='sti
+'
+
+run_test
+```
+
+### 2. bug test
 
 ```
 NAME='yank-doublefree'
