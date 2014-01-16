@@ -7,7 +7,7 @@ radare2 is an opensource, crossplatform reverse engineering framework.
 
 ## Development
 * [Where to Report Bugs](https://github.com/radare/radare2/issues)
-* [Implementing a new architecture](https://github.com/radare/radare2/wiki/NewArch)
+* [Implementing a new architecture](https://github.com/radare/radare2/wiki/Implementing-a-new-architecture)
 * [Cherry picking from pull requests](https://github.com/radare/radare2/wiki/CherryPick)
 
 ## Configuration
