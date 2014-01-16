@@ -26,3 +26,7 @@ radare2 is an opensource, crossplatform reverse engineering framework.
 
 ## Scripting
 (TODO)
+
+## Testing
+* [Testsuite/radare2-regressions] * [https://github.com/radare/radare2/wiki/writing-tests]
+* [Blackbox Testing/SimpleFuzzing][https://github.com/radare/radare2/wiki/Crashing-r2-for-fun]
