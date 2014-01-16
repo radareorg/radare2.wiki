@@ -35,11 +35,4 @@ you could add something like
 valgrind --log-file=/tmp/val${x}${y}${z}.txt
 ``` 
 
-run over night, then 
-
-```
-ls -l core*
-find . -size +1000c
-```
-
-Use your imagination for other payloads and read the corresponding source.
+run over night, then ls -l core* and less `find . -size +1000c` Use your imagination for other payloads and read the corresponding source.
