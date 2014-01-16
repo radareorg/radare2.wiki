@@ -31,13 +31,15 @@ Also, https://github.com/radare/radare2/issues/536 has been found by extending w
 
 you could add something like 
 
-```valgrind --log-file=/tmp/val${x}${y}${z}.txt``` run over night, 
+```
+valgrind --log-file=/tmp/val${x}${y}${z}.txt
+``` 
 
-
-then 
+run over night, then 
 
 ```
 ls -l core*
-less `find . -size +1000c`
+find . -size +1000c
 ```
+
 Use your imagination for other payloads and read the corresponding source.
