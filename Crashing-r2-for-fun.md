@@ -36,3 +36,49 @@ valgrind --log-file=/tmp/val${x}${y}${z}.txt
 ``` 
 
 run over night, then ls -l core* and less `find . -size +1000c` Use your imagination for other payloads and read the corresponding source.
+
+valgrind output from the fuzzer with esf $payload:
+```
+==3253== Memcheck, a memory error detector
+==3253== Copyright (C) 2002-2013, and GNU GPL'd, by Julian Seward et al.
+==3253== Using Valgrind-3.9.0 and LibVEX; rerun with -h for copyright info
+==3253== Command: r2 -qn -
+==3253== Parent PID: 27705
+==3253== 
+==3253== Jump to the invalid address stated on the next line
+==3253==    at 0x5B6: ???
+==3253==    by 0xF00000000: ???
+==3253==    by 0x4003701: dl_main (in /usr/lib/ld-2.18.so)
+==3253==    by 0x4015154: _dl_sysdep_start (in /usr/lib/ld-2.18.so)
+==3253==    by 0x4004AD5: _dl_start (in /usr/lib/ld-2.18.so)
+==3253==    by 0x4001267: ??? (in /usr/lib/ld-2.18.so)
+==3253==    by 0x2: ???
+==3253==    by 0xFFF000D56: ???
+==3253==    by 0xFFF000D59: ???
+==3253==    by 0xFFF000D5D: ???
+==3253==  Address 0x5b6 is not stack'd, malloc'd or (recently) free'd
+==3253== 
+==3253== 
+==3253== Process terminating with default action of signal 11 (SIGSEGV)
+==3253==  Bad permissions for mapped region at address 0x5B6
+==3253==    at 0x5B6: ???
+==3253==    by 0xF00000000: ???
+==3253==    by 0x4003701: dl_main (in /usr/lib/ld-2.18.so)
+==3253==    by 0x4015154: _dl_sysdep_start (in /usr/lib/ld-2.18.so)
+==3253==    by 0x4004AD5: _dl_start (in /usr/lib/ld-2.18.so)
+==3253==    by 0x4001267: ??? (in /usr/lib/ld-2.18.so)
+==3253==    by 0x2: ???
+==3253==    by 0xFFF000D56: ???
+==3253==    by 0xFFF000D59: ???
+==3253==    by 0xFFF000D5D: ???
+==3253== 
+==3253== HEAP SUMMARY:
+==3253==     in use at exit: 0 bytes in 0 blocks
+==3253==   total heap usage: 0 allocs, 0 frees, 0 bytes allocated
+==3253== 
+==3253== All heap blocks were freed -- no leaks are possible
+==3253== 
+==3253== For counts of detected and suppressed errors, rerun with: -v
+==3253== ERROR SUMMARY: 1 errors from 1 contexts (suppressed: 2 from 2)
+
+```
