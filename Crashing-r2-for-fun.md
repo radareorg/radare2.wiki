@@ -1,4 +1,4 @@
-# example of simple fuzz attempt
+### example of simple fuzz attempt
 
 
 without reading any code in teh old days one could crash r2 
@@ -32,6 +32,8 @@ Also, https://github.com/radare/radare2/issues/536 has been found by extending w
 you could add something like 
 
 ```valgrind --log-file=/tmp/val${x}${y}${z}.txt``` run over night, 
+
+
 then 
 
 ```
