@@ -4,7 +4,21 @@ test to expand or write a new one.
 writing tests for the radare test suite can be diveded in 
 
 1.functional tests
-2. tests for bugs eg.
+
+2. tests for bugs
+
+
+One can set the following test VARIABLES:
+
+```
+NAME - a meaningful name
+BROKEN=1 - mark as broken
+FILE=../s/x64-simple - load a special trimmed file
+ARGS= - args to r2, eg "-"
+CMDS -  eg. "cg /"
+EXPECT - wat to expect eg. 0x00
+``` 
+
 
 ### 1. functional tests
 	
