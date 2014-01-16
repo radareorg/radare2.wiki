@@ -1,4 +1,4 @@
-do a 'make tests/git pull' to get the updates. select your test to expand or write a new one. writing tests for the radare test suite can be diveded into functional tests and tests for bugs. One can set the following test VARIABLES:
+Do a 'make tests/git pull' to get the updates. select your test to expand or write a new one. writing tests for the radare test suite can be diveded into functional tests and tests for bugs. One can set the following test VARIABLES:
 
 * NAME - a meaningful name
 * BROKEN=1 - mark as broken
