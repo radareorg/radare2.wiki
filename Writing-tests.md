@@ -1,4 +1,7 @@
-writing test for the radare test suite can be diveded in 
+do a 'make tests/git pull' to get the updates. select your
+test to expand or write a new one.
+
+writing tests for the radare test suite can be diveded in 
 
 functional tests
 tests for bugs eg.
