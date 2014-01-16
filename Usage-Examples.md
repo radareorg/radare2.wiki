@@ -84,6 +84,7 @@ TBD!1
 
 
 **Modifying files**
+
 This is important to always enable write mode ('-w') while opening file to be able to modify it:
 ```
 $ r2 -w morrn
