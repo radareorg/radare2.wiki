@@ -23,7 +23,7 @@ for z in  a b c d e f g h i j k l m n o p q r s t u v w x y z
 done
 ```
 
-in g we already get  ```*** Error in `r2': double free or corruption (fasttop): 0x000000000177ca90 ***```
+in g we already get Error in `r2': double free or corruption (fasttop): 0x000000000177ca90
 which has been fixed minutes before with commit f8824722b246947bce37ef33ce35b0f4ffcfeb4b
 "Fix double free". Damn! :)
 
@@ -35,10 +35,9 @@ you could add something like
 valgrind --log-file=/tmp/val${x}${y}${z}.txt
 ``` 
 
-run over night, then ls -l core* and less `find . -size +1000c` Use your imagination for other payloads and read the corresponding source.
+run over night, then ls -l core* and less `find . -size +1000c` Use your imagination for other payloads and read the corresponding source. Here is some valgrind output from the fuzzer with esf $payload:
 
-valgrind output from the fuzzer with esf $payload:
-```
+> 
 ==3253== Memcheck, a memory error detector
 ==3253== Copyright (C) 2002-2013, and GNU GPL'd, by Julian Seward et al.
 ==3253== Using Valgrind-3.9.0 and LibVEX; rerun with -h for copyright info
@@ -80,5 +79,4 @@ valgrind output from the fuzzer with esf $payload:
 ==3253== 
 ==3253== For counts of detected and suppressed errors, rerun with: -v
 ==3253== ERROR SUMMARY: 1 errors from 1 contexts (suppressed: 2 from 2)
-
-```
+> 
