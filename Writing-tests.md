@@ -1,11 +1,18 @@
 Do a 'make tests/git pull' to get the updates. select your test to expand or write a new one. writing tests for the radare test suite can be diveded into functional tests and tests for bugs. One can set the following test VARIABLES:
 
-* NAME - a meaningful name
-* BROKEN=1 - mark as broken
-* FILE=../s/x64-simple - load a special trimmed file
-* ARGS= - args to r2, eg "-"
-* CMDS -  eg. "cg /"
-* EXPECT - wat to expect eg. 0x00 
+ * NAME (recommend): radare2 command being tested (e.g. px).
+ * FILE (required): File argument for radare2.
+ * ARGS (optional): Additional arguments for radare2. If not present no
+                    additional arguments are used.
+ * CMDS (required): Commands to run, one per line. Just like in interactive
+                    mode.
+ * EXPECT (required): Expected output.
+ * FILTER (optional): Filter program (like grep or sed) to filter radare2's
+                      output before comparing it with EXPECT. Useful to fix
+                      random output to generate stable tests.
+ * BROKEN (optional): This tests documents a bug which is not yet fixed.
+ * EXITCODE (optional): Check the exit code of radare2 matches. Can be used to
+                        check handling of invalid arguments.
 
 
 ### 1. functional tests
