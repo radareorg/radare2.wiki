@@ -3,7 +3,6 @@
 radare2 is an opensource, crossplatform reverse engineering framework.
 ## TODO
 * [https://pad.nopcode.org/p/r2](https://pad.nopcode.org/p/r2)
-* [https://pad.nopcode.org/p/r2todo](https://pad.nopcode.org/p/r2todo)
 
 ## Development
 * [Where to Report Bugs](https://github.com/radare/radare2/issues)
