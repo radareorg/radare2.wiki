@@ -17,7 +17,7 @@ radare2 is an opensource, crossplatform reverse engineering framework.
 
 ## Documentation
 * [http://www.radare.org](http://www.radare.org)
-* [Disassembler profiles](wiki/AsmProfile)
+* [Disassembler profiles](wiki/Disassembler-Profiles)
 * [Usage Examples](wiki/Usage-Examples)
 * [ESIL](wiki/ESIL)
 
