@@ -1,4 +1,4 @@
-The disassembly output shown by the 'pd' command can be configured using the 'e' command. You can get a list of them by typing `e asm.`. One of those keys is 'asm.profile' which will modify other keys depending on its value.
+The disassembly output shown by the `pd` command can be configured using the 'e' command. You can get a list of them by typing `e asm.`. One of those keys is 'asm.profile' which will modify other keys depending on its value.
 ```
 [0x00000000]> e asm.
 asm.os = darwin
