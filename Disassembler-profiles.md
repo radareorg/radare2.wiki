@@ -1,6 +1,10 @@
 The disassembly output shown by the 'pd' command can be configured using the 'e' command. You can get a list of them by typing `e asm.`. One of those keys is 'asm.profile' which will modify other keys depending on its value. This is the rules it follow, if you think that we can remove a profile, or we need to add another one or modify something please say it.
 
 ```
+e asm.profile=gas
+```
+
+```
 default:
         asm.bytes=true
         asm.lines=true
