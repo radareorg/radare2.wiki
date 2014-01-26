@@ -62,13 +62,11 @@ default:
         asm.xrefs=true
         asm.functions=true
         scr.color=true
-compact:
-        asm_profile (cfg, "simple")
+compact: simple
         asm.lines=true
         asm.comments=false
         scr.color=false
-gas:
-        asm_profile (cfg, "default")
+gas: default
         asm.lines=false
         asm.comments=false
         asm.trace=false
@@ -77,24 +75,20 @@ gas:
         asm.offset=false
         asm.flags=true
         scr.color=false
-smart:
-        asm_profile (cfg, "default")
+smart: default
         asm.trace=false
         asm.bytes=false
         asm.stackptr=false
-graph:
-        asm_profile (cfg, "default")
+graph: default
         asm.bytes=false
         asm.trace=false
         scr.color=false
         asm.lines=false
         asm.stackptr=false
         asm.offset=$graph.offset
-debug:
-        asm_profile (cfg, "default")
+debug: default
         asm.trace=true
-full:
-        asm_profile (cfg, "default")
+full: default
         asm.bytes=true
         asm.lines=true
         asm.linesout=true
