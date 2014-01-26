@@ -94,8 +94,7 @@ full: default
         asm.linesout=true
         asm.lineswide=true
         asm.size=true
-simple:
-        asm_profile (cfg, "default")
+simple: default
         asm.bytes=false
         asm.lines=false
         asm.comments=true
