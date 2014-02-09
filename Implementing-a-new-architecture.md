@@ -186,3 +186,8 @@ https://github.com/radare/radare2/commit/ad430f0d52fbe933e0830c49ee607e9b0e4ac8f
 The next logic step would be to implement and analysis plugin.
 
 ...
+
+
+Some commits related to "Implementing a new architecture"
+
+* Malbolge: https://github.com/radare/radare2/pull/579
