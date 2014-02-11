@@ -32,3 +32,4 @@ radare2 is an opensource, crossplatform reverse engineering framework.
 * [Blackbox Testing/SimpleFuzzing](https://github.com/radare/radare2/wiki/Crashing-r2-for-fun)
 * [Formal Testing](https://github.com/radare/radare2/wiki/Formal-testing) TBD
 * [Coverty Testing] ask pancake or xvilka for access, if you're going to fix bugs
+* [A day without Segfault] (https://github.com/radare/radare2/wiki/nosegfault)
