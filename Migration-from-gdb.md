@@ -1,4 +1,3 @@
-
 ## How to analyse a core file ? ##
 not yet
 
@@ -11,10 +10,14 @@ All work with breakpoints can be done with 'db*' commands. For example you need 
 
 ## display state of all register/one register (i r/i rax) ? ##
 'dr all' - display state of all registers
+
 'dro' - display old state of all registers
+
 'dr?r10' - display value of r10 register
 
 ## How to update a register value ? ##
+
+'dr r10=0x456' - set value of r10 register to 0x456
 
 ## How to step until condition is true ? ##
 
