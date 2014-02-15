@@ -1,0 +1,31 @@
+
+
+
+## How to analyse a core file ? ##
+not yet
+
+## How to set a break point ? ##
+
+## How to display state of stack (i s) / backtrace ? ##
+
+## How to display frame state (i f) ? ##
+
+## display state of all register/one register (i r/i rax) ? ##
+
+## How to update a register value ? ##
+
+## How to step until condition is true ? ##
+
+## How to disasemble a function (disas function) ? ##
+
+## How to display function addr + N ? ##
+
+## How do I attach/detach to running process ? (gdb -p) ##
+
+## How to script radare2 ?
+
+
+### -- windows -- ###
+
+## How to repair a broken import address table ? ##
+
