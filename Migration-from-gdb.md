@@ -1,10 +1,10 @@
 
 
-
 ## How to analyse a core file ? ##
 not yet
 
 ## How to set a break point ? ##
+All work with breakpoints can be done with 'db*' commands. For example you need to run 'db 0x234' to set breakpoint on 0x234 address or 'db sym.printf' to set breakpoint on printf function.
 
 ## How to display state of stack (i s) / backtrace ? ##
 
