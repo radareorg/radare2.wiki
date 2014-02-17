@@ -1,6 +1,11 @@
 ## How to analyse a core file ? ##
 not yet
 
+## How to run the program using the debugger ##
+`r2 -d /bin/ls` - Start in debugger mode
+
+`dc` - continue execution of all children
+
 ## How to set a break point ? ##
 All work with breakpoints can be done with 'db*' commands. For example you need to run 'db 0x234' to set breakpoint on 0x234 address or 'db sym.printf' to set breakpoint on printf function.
 
