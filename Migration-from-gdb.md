@@ -2,7 +2,7 @@
 not yet
 
 ## How to run the program using the debugger ##
-`r2 -d /bin/ls` - Start in debugger mode
+`r2 -d /bin/ls` - start in debugger mode
 
 `dc` - continue execution of all children
 
