@@ -63,6 +63,17 @@ d 0x0061a5f8 -> 0x004048e2
 |          ; DATA XREF from 0x0061a5f8 (unk)
 ```
 
+**Search filesystem with arguments**
+
+workaround: 
+```
+[0x0040488f]> ls -l ~foo
+crw-r--r--  1    0:0    0               foo4
+brw-r--r--  1    0:0    0               foo3
+drwxr-xr-x  1 1011:1011 40              foo2/
+-rw-r--r--  1 1011:1011 0               foo1
+```
+
 **Debugging session**
 
 a short example zlul grummel session 
