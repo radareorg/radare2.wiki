@@ -11,3 +11,5 @@ Buildorder:
 <l0gic> clone r2, clone valabind, clone bindings, build r2, build valabuild, build bindings
 <jvoisin> mh, it seems to have worked
 ```
+
+make sure to install valabind from git. With packages make sure to install latest *libvala-dev
