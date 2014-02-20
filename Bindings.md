@@ -12,7 +12,7 @@ Buildorder:
 <jvoisin> mh, it seems to have worked
 ```
 
-make sure to install valabind from git. With packages make sure to install latest *libvala-dev
+make sure to install valabind from git.
 
 surviving errors
 https://github.com/radare/radare2/wiki/Error-with-building-python-bindings-%22-NRadare%22
