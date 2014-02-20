@@ -1,0 +1,13 @@
+<jvoisin> Why python bindings are such a pain to get working ?
+```
+<l0gic> ./configure --prefix=/usr --enable=ctypes --enable=python;
+(cd ./python && make); (cd ./ctypes && make); 
+(cd ./libr/lang/p && make) 
+
+ that's how i build them and it seems to work
+```
+Buildorder:
+```
+<l0gic> clone r2, clone valabind, clone bindings, build r2, build valabuild, build bindings
+<jvoisin> mh, it seems to have worked
+```
