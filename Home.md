@@ -21,6 +21,7 @@ radare2 is an opensource, crossplatform reverse engineering framework.
 * [Usage Examples](wiki/Usage-Examples)
 * [ESIL](wiki/ESIL)
 * [Migration from gdb](wiki/Migration-from-gdb)
+* [Bindings](wiki/Bindings)
 
 ## External links:
 * [https://pad.nopcode.org/p/r2cs](https://pad.nopcode.org/p/r2cs)
