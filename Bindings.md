@@ -13,3 +13,6 @@ Buildorder:
 ```
 
 make sure to install valabind from git. With packages make sure to install latest *libvala-dev
+
+surviving errors
+https://github.com/radare/radare2/wiki/Error-with-building-python-bindings-%22-NRadare%22
