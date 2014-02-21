@@ -63,8 +63,3 @@ All work with breakpoints can be done with 'db*' commands. For example you need 
 `[0x80480423]> . scriptfile` - interpret this file
 
 `[0x80480423]> #!python` - enter python repl  (see `#!` to list all available RLang plugins)
-
-### -- windows -- ###
-
-## How to repair a broken import address table ? ##
-
