@@ -47,8 +47,8 @@ Then, another $EDITOR will be spawned and you will be able to edit the commit me
 
 Cherry picking a branch
 -----------------------
+Cherry pick the last 5 commits from another branch:
 ```
-cherry pick the last 5 commits from another branch:
   $ git co -b jaja
   $ git reset --hard @~20
   $ git pull ..
