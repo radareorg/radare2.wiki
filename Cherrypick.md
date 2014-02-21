@@ -44,3 +44,14 @@ squash 6a79ff3 add more x86 tests 1
 ```
 
 Then, another $EDITOR will be spawned and you will be able to edit the commit message for this squash.
+
+Cherry picking a branch
+-----------------------
+```
+cherry pick the last 5 commits from another branch:
+  $ git co -b jaja
+  $ git reset --hard @~20
+  $ git pull ..
+  $ git co master
+  $ git cherry-pick jaja ..jaja~6
+```
