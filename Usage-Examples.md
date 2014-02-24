@@ -74,8 +74,6 @@ drwxr-xr-x  1 1011:1011 40              foo2/
 -rw-r--r--  1 1011:1011 0               foo1
 ```
 
-patch for blockdevices etc. [teach ls -l other types then file and directory](http://sprunge.us/fhOF)
-
 **Debugging session**
 
 a short example zlul grummel session 
