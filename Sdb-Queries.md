@@ -1,3 +1,17 @@
+List namespaces
+```
+k **
+```
+List sub-namespaces
+```
+k anal/**
+```
+List keys
+```
+k *
+k anal/*
+```
+
 List all syscalls
 ```
 k syscall/*~^0x
