@@ -11,6 +11,17 @@ List keys
 k *
 k anal/*
 ```
+Set a key
+```
+k foo=bar
+```
+Get the value of a key
+```
+k foo
+```
+
+Useful queries
+--------------
 
 List all syscalls
 ```
