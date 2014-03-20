@@ -193,3 +193,4 @@ Some commits related to "Implementing a new architecture"
 * Malbolge: https://github.com/radare/radare2/pull/579
 * 6502: https://github.com/radare/radare2/pull/656
 * h8300: https://github.com/radare/radare2/pull/664
+* GBA: https://github.com/radare/radare2/pull/702
