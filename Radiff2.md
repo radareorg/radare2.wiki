@@ -1,6 +1,6 @@
 Radiff2 implements many binary diffing algorithms for data and code
 
-Get help : `radiff2 -h` or man `radiff2`
+Get help : `radiff2 -h` or `man radiff2`
 
 
 ###
