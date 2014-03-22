@@ -42,3 +42,9 @@ Get help : `rax2 -h` or `man rax2`
     |                 |
     +-----------------+
     
+### Rax2 in Radare2
+
+You can evaluate such expressions in radare2 using the `?` command:
+
+    [0x00000000]> ? 0x80+3
+    131 0x83 0203 131.0 0000:0083 131 10000011 131.0 0.000000
