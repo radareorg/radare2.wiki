@@ -28,7 +28,7 @@ radare2 is an opensource, crossplatform reverse engineering framework.
 * [Rax2](wiki/Rax2)
 * [Rahash2](wiki/Rahash2)
 * [Radiff2](wiki/Radiff2)
-* [Rasm2(wiki/Rasm2)
+* [Rasm2](wiki/Rasm2)
 * [Rafind2](wiki/Rafind2)
 * [Ragg2](wiki/Ragg2)
 * [Rabin2](wiki/Rabin2)
