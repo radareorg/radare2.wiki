@@ -14,6 +14,14 @@ Do a 'make tests/git pull' to get the updates. select your test to expand or wri
  * EXITCODE (optional): Check the exit code of radare2 matches. Can be used to
                         check handling of invalid arguments.
 
+#### Launch regressions-tests script
+
+    ./run_tests.sh
+
+#### Launch regressions-tests, assembly
+
+    ./run_tests.sh t.asm' or 'make asm'
+
 
 ### 1. functional tests
 	
