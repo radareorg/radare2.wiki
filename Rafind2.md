@@ -1,0 +1,1 @@
+rafind2 is a program to find byte patterns into files
