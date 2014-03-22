@@ -1,5 +1,8 @@
 Radiff2 implements many binary diffing algorithms for data and code
 
+Get help : `radiff2 -h` or man `radiff2`
+
+
 ###
     $ radiff2 -C /bin/true /bin/false
     
