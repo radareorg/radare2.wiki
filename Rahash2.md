@@ -1,6 +1,6 @@
 Rahash2 compute checksums of files or strings using various algorithm
 
-Get help : `rahash2 -h` or `man rax2`
+Get help : `rahash2 -h` or `man rahash2`
 
 ### Some examples
 
