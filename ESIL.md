@@ -5,6 +5,11 @@ set of variables (no bitness, or something), and no restrictions to their naming
 
 Instructions that modify the 'pc' register are branches, so, they didnt include an pc+=oplen statement, this makes the expression shorter, and allows the higher layer using them to implement delayed branching or analyze the control flow of the program.
 
+#### Use ESIL
+```
+[0x00000000]> e asm.esil = true
+```
+
 Syntax
 ======
 An opcode is translated into a comma separated list of ESIL expressions.
