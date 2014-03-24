@@ -128,3 +128,13 @@ $ echo wx cc| r2 -qnw morrn
 [0x00000000]> ?d mov
 moves data from src to dst
 ```
+
+**Graph!**
+
+First you need to analyze the code with `af` or `aa`
+Then:
+
+    ag $$ > a.dot
+    !dot -Tpng a.dot > a.png
+
+or just `agv`
