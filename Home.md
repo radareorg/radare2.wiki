@@ -41,9 +41,12 @@ radare2 is an opensource, crossplatform reverse engineering framework.
 ## Scripting
 (TODO)
 
+## Fixing Bugs 
+* [Coverity Access](https://github.com/radare/radare2-regressions/wiki/Coverity-Testing) ask pancake or xvilka for access, if you're going to fix bugs
+* [Common Errors] https://github.com/radare/radare2/wiki/common-errors-seen
+
 ## Testing
 * [Testsuite/radare2-regressions] (https://github.com/radare/radare2-regressions/wiki/Writing-tests)
 * [Blackbox Testing/SimpleFuzzing](https://github.com/radare/radare2-regressions/wiki/Crashing-r2-for-fun)
 * [Formal Testing](https://github.com/radare/radare2-regressions/wiki/Formal-testing) TBD
-* [Coverity Testing](https://github.com/radare/radare2-regressions/wiki/Coverity-Testing) ask pancake or xvilka for access, if you're going to fix bugs
 * [A day without Segfault] (https://github.com/radare/radare2-regressions/wiki/A-day-without-Segfault)
