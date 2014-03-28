@@ -16,7 +16,7 @@ radare2 is an opensource, crossplatform reverse engineering framework.
 * [https://pad.nopcode.org/p/r2cs](https://pad.nopcode.org/p/r2cs)
 
 ## Documentation
-* [Sdb Queries](wiki/sdbqueries)
+* [Sdb Queries](https://github.com/radare/sdb/wiki)
 * [http://www.radare.org](http://www.radare.org)
 * [Disassembler profiles](wiki/Disassembler-Profiles)
 * [Usage Examples](wiki/Usage-Examples)
