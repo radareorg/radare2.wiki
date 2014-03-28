@@ -1,1 +1,0 @@
-https://github.com/radare/radare2-regressions/wiki/Crashing-r2-for-fun
