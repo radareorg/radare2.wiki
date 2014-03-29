@@ -1,1 +1,1 @@
-https://pad.nopcode.org/p/SearchingBytes
+http://socrates.io/#SearchingBytes
