@@ -27,6 +27,7 @@ radare2 is an opensource, crossplatform reverse engineering framework.
 
 ### R1 Book Transcription
 
+[README](https://pad.nopcode.org/p/r2doc)
 * [[Searching bytes]]
 
 ###Tools
