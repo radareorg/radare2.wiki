@@ -25,10 +25,7 @@ radare2 is an opensource, crossplatform reverse engineering framework.
 * [Bindings](wiki/Bindings)
 * [Visual Mode](wiki/Visual-Mode)
 
-### R1 Book Transcription
-
-[README](https://pad.nopcode.org/p/r2doc)
-* [[Searching bytes]]
+### [[R1 Book Transcription]]
 
 ###Tools
 * [Rax2](wiki/Rax2)
