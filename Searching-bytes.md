@@ -1,1 +1,1 @@
-TODO
+https://pad.nopcode.org/p/SearchingBytes
