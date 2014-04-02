@@ -1,6 +1,6 @@
 [README](https://pad.nopcode.org/p/r2doc)
 
-* [Introduction](http://socrates.io/#r2_introduction)
+* [Introduction](https://github.com/Maijin/radare2-book/blob/master/ch1_introduction.md)
 * [Configuration](http://socrates.io/#r2_configuration)
 * [Basic commands](http://socrates.io/#r2_Basic_commands)
 * [Visual mode](http://socrates.io/#r2_Visual_mode)
