@@ -12,14 +12,17 @@
 * [Scripting](http://socrates.io/#r2_Scripting)
 * _[Rabin2](https://github.com/Maijin/radare2-book/blob/master/ch11_rabin2.md)_
 * [Networking](http://socrates.io/#r2_Networking)
-* ~~[Rsc toolset](http://socrates.io/#r2_Rsc_toolset)~~
 * [Rasm](http://socrates.io/#r2_Rasm)
-* ~~[Rasc](http://socrates.io/#r2_Rasc)~~
 * [Analysis](http://socrates.io/#r2_Analysis)
-* ~~[Gradare](http://socrates.io/#r2_Gradare])~~
 * [Rahash](http://socrates.io/#r2_Rahash)
 * [Binary diffing](http://socrates.io/#r2_Binary_diffing)
 * [Debugger](http://socrates.io/#r2_Debugger)
 * [Random stuff](http://socrates.io/#r2_Random_stuff)
 * [Appendix](http://socrates.io/#r2_Appendix)
 * [EOF](http://socrates.io/#r2_EOF)
+
+## Not applicable
+
+* ~~[Gradare](http://socrates.io/#r2_Gradare])~~
+* ~~[Rasc](http://socrates.io/#r2_Rasc)~~
+* ~~[Rsc toolset](http://socrates.io/#r2_Rsc_toolset)~~
