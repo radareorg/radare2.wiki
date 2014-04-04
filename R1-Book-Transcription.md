@@ -1,7 +1,7 @@
 [README](https://pad.nopcode.org/p/r2doc)
 
-* [Introduction](https://github.com/Maijin/radare2-book/blob/master/ch1_introduction.md)
-* [Configuration](https://github.com/Maijin/radare2-book/blob/master/ch2_configuration.md)
+* _[Introduction](https://github.com/Maijin/radare2-book/blob/master/ch1_introduction.md)_
+* _[Configuration](https://github.com/Maijin/radare2-book/blob/master/ch2_configuration.md)_
 * [Basic commands](http://socrates.io/#r2_Basic_commands)
 * [Visual mode](http://socrates.io/#r2_Visual_mode)
 * [Searching bytes](http://socrates.io/#SearchingBytes)
@@ -10,13 +10,13 @@
 * [Projects](http://socrates.io/#r2_Projects)
 * [Plugins](http://socrates.io/#r2_Plugins)
 * [Scripting](http://socrates.io/#r2_Scripting)
-* [Rabin2](https://github.com/Maijin/radare2-book/blob/master/ch11_rabin2.md)
+* _[Rabin2](https://github.com/Maijin/radare2-book/blob/master/ch11_rabin2.md)_
 * [Networking](http://socrates.io/#r2_Networking)
-* [Rsc toolset](http://socrates.io/#r2_Rsc_toolset)
+* ~~[Rsc toolset](http://socrates.io/#r2_Rsc_toolset)~~
 * [Rasm](http://socrates.io/#r2_Rasm)
-* [Rasc](http://socrates.io/#r2_Rasc)
+* ~~[Rasc](http://socrates.io/#r2_Rasc)~~
 * [Analysis](http://socrates.io/#r2_Analysis)
-* [Gradare](http://socrates.io/#r2_Gradare])
+* ~~[Gradare](http://socrates.io/#r2_Gradare])~~
 * [Rahash](http://socrates.io/#r2_Rahash)
 * [Binary diffing](http://socrates.io/#r2_Binary_diffing)
 * [Debugger](http://socrates.io/#r2_Debugger)
