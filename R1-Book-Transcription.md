@@ -10,7 +10,7 @@
 * [Projects](http://socrates.io/#r2_Projects)
 * [Plugins](http://socrates.io/#r2_Plugins)
 * [Scripting](http://socrates.io/#r2_Scripting)
-* [Rabin](http://socrates.io/#r2_Rabin)
+* [Rabin2](http://socrates.io/#r2_Rabin)
 * [Networking](http://socrates.io/#r2_Networking)
 * [Rsc toolset](http://socrates.io/#r2_Rsc_toolset)
 * [Rasm](http://socrates.io/#r2_Rasm)
