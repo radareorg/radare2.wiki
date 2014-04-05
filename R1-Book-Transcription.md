@@ -7,7 +7,6 @@
 * [Searching bytes](http://socrates.io/#SearchingBytes)
 * [Disassembling](http://socrates.io/#r2_Disassembling)
 * [Remoting capabilities](http://socrates.io/#r2_Remoting_capabilities)
-* [Projects](http://socrates.io/#r2_Projects)
 * [Plugins](http://socrates.io/#r2_Plugins)
 * [Scripting](http://socrates.io/#r2_Scripting)
 * _[Rabin2](https://github.com/Maijin/radare2-book/blob/master/ch11_rabin2.md)_
@@ -26,3 +25,4 @@
 * ~~[Gradare](http://socrates.io/#r2_Gradare])~~
 * ~~[Rasc](http://socrates.io/#r2_Rasc)~~
 * ~~[Rsc toolset](http://socrates.io/#r2_Rsc_toolset)~~
+* ~~[Projects](http://socrates.io/#r2_Projects)~~
