@@ -20,7 +20,7 @@
 * [Appendix](http://socrates.io/#r2_Appendix)
 * [EOF](http://socrates.io/#r2_EOF)
 
-## Not applicable
+## Not applicable yet
 
 * ~~[Gradare](http://socrates.io/#r2_Gradare])~~
 * ~~[Rasc](http://socrates.io/#r2_Rasc)~~
