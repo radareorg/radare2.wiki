@@ -11,7 +11,7 @@
 * [Scripting](http://socrates.io/#r2_Scripting)
 * _[Rabin2](https://github.com/Maijin/radare2-book/blob/master/ch11_rabin2.md)_
 * [Networking](http://socrates.io/#r2_Networking)
-* [Rasm2](http://socrates.io/#r2_Rasm)
+* _[Rasm2](https://github.com/Maijin/radare2-book/blob/master/ch14_rasm2.md)_
 * [Analysis](http://socrates.io/#r2_Analysis)
 * _[Rahash2](https://github.com/Maijin/radare2-book/blob/master/ch18_rahash2.md)_
 * [Binary diffing](http://socrates.io/#r2_Binary_diffing)
