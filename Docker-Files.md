@@ -1,16 +1,17 @@
-## Basic build for a radare2 container using 
+### Basic build for a radare2 container using 
 
 To build your own radare2 docker image, cat the code below into a Dockerfile (radare2.docker), and run the following command:
-'''
+```
 docker build - < radare2.docker
-'''
+```
 
 After the image completes it's build, perform the following command to run it:
-'''
+```
 docker  <image_id> -t -i  /bin/bash
-'''
+```
 
-'''
+**radare2.docker**:
+```
 # using phusion/baseimage as base image. 
 FROM phusion/baseimage:0.9.9
 
@@ -39,4 +40,4 @@ RUN cd /opt/code; git clone https://github.com/radare/radare2.git; cd radare2; .
 
 # Clean up APT when done.
 RUN apt-get clean && rm -rf /var/lib/apt/lists/* /tmp/* /var/tmp/*
-'''
+```
