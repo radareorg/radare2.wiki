@@ -1,4 +1,4 @@
-### Basic build for a radare2 container using 
+### Basic build for a radare2 container
 
 To build your own radare2 docker image, cat the code below into a Dockerfile (radare2.docker), and run the following command:
 ```
