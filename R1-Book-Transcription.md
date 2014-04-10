@@ -4,7 +4,7 @@
 * _[Configuration](https://github.com/Maijin/radare2-book/blob/master/ch2_configuration.md)_
 * [Basic commands](http://socrates.io/#r2_Basic_commands)
 * _[Visual mode](https://github.com/Maijin/radare2-book/blob/master/ch4_visual_mode.md)_
-* [Searching bytes](http://socrates.io/#SearchingBytes)
+* _[Searching bytes](https://github.com/Maijin/radare2-book/blob/master/ch5_searchbytes.md)_
 * [Disassembling](http://socrates.io/#r2_Disassembling)
 * [Remoting capabilities](http://socrates.io/#r2_Remoting_capabilities)
 * [Plugins](http://socrates.io/#r2_Plugins)
