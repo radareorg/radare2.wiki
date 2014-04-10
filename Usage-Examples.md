@@ -6,6 +6,7 @@
 - Modifying files
 - Using the visual mode
 - Get the description of an opcode
+- Quoting Commands
 
 
 **Searching strings**
@@ -138,3 +139,14 @@ Then:
     !dot -Tpng a.dot > a.png
 
 or just `agv`
+
+** Quoting Commands **
+
+Currently radare does not support quoting of arguments.  If there is a command that requires a reserved radare character like `;`, then the command needs to be quoted like this:
+
+    [0x000002af]> "java i_mref blah append (ILjava/lang/String;)V"
+
+For commands that have quotes in the command, perform quoting like:
+
+    [0x000002af]> "command \"arg0\" arg1"
+
