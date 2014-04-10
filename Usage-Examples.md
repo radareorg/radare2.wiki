@@ -140,7 +140,7 @@ Then:
 
 or just `agv`
 
-** Quoting Commands **
+**Quoting Commands**
 
 Currently radare does not support quoting of arguments.  If there is a command that requires a reserved radare character like `;`, then the command needs to be quoted like this:
 
