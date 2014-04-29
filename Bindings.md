@@ -31,9 +31,8 @@ just above `#ifdef _MSC_VER`. This is a python bug when compiling using mingw-64
 
 Python ctypes is also a fine choice, but this is a blocker: https://github.com/radare/valabind/issues/23
 
-```
-Buildorder:
-```
+Buildorder
+==========
 <l0gic> clone r2, clone valabind, clone bindings, build r2, build valabuild, build bindings
 <jvoisin> mh, it seems to have worked
 ```
