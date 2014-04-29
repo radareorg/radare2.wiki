@@ -3,13 +3,13 @@
 <l0gic> ./configure --prefix=/usr --enable=ctypes --enable=python;
 (cd ./python && make); (cd ./ctypes && make); 
 (cd ./libr/lang/p && make) 
+```
 
  that's how i build them and it seems to work
-```
 
 Python Bindings on Windows
 ==========================
-<simonzack> Python bindings on windows can be cross-compiled using cygwin targeting python3.4. Here's how I got it to work:
+`<simonzack>` Python bindings on windows can be cross-compiled using cygwin targeting python3.4. Here's how I got it to work:
 
 change this line `LDFLAGS="${LDFLAGS} -L${HOME}/.wine/drive_c/Python27/libs -lpython27"` to this: `LDFLAGS="${LDFLAGS} -L${HOME}/.wine/drive_c/Python27/libs"` on valabind-cc. We will add `-lpython34` later.
 
