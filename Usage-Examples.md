@@ -159,3 +159,7 @@ For commands that have quotes in the command, perform quoting like:
 
      [0x000002af]> aa
      [0x000002af]> pdf @ entry0
+
+**List all functions**
+
+    fr fcn.004024f6 lol
