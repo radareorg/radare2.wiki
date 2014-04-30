@@ -9,6 +9,7 @@
 - Quoting Commands
 - Add a new pc* output
 - Disassemble @ Entrypoint
+- Rename Function
 
 **Searching strings**
 
@@ -160,6 +161,6 @@ For commands that have quotes in the command, perform quoting like:
      [0x000002af]> aa
      [0x000002af]> pdf @ entry0
 
-**List all functions**
+**Rename Function**
 
     fr fcn.004024f6 lol
