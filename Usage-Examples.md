@@ -10,6 +10,7 @@
 - Add a new pc* output
 - Disassemble @ Entrypoint
 - Rename Function
+- List Functions
 
 **Searching strings**
 
@@ -163,4 +164,12 @@ For commands that have quotes in the command, perform quoting like:
 
 **Rename Function**
 
-    fr fcn.004024f6 lol
+    [0x000002af]> fr fcn.004024f6 lol
+
+**Rename Function**
+
+    [0x00400440]> afl
+    0x00400440  42  1  sym._start
+    0x00400420  6  1  sym.imp.__libc_start_main
+    0x00400426  16  1  fcn.00400426
+    0x0040040c  10  2  fcn.0040040c
