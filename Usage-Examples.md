@@ -153,10 +153,6 @@ For commands that have quotes in the command, perform quoting like:
 
     [0x000002af]> "command \"arg0\" arg1"
 
-**Add a new pc* output**
-
-* https://github.com/radare/radare2/commit/3cc4187fc66030e4b8041a0ed6f10f410fbf5f10
-
 **Disassemble @ Entrypoint**
 
      [0x000002af]> aa
