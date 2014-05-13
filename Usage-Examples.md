@@ -11,6 +11,7 @@
 - Disassemble @ Entrypoint
 - Rename Function
 - List Functions
+- Equivalent of hitting "x" in Hopper or IDA?
 
 **Searching strings**
 
