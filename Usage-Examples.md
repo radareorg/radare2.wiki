@@ -169,3 +169,8 @@ For commands that have quotes in the command, perform quoting like:
     0x00400420  6  1  sym.imp.__libc_start_main
     0x00400426  16  1  fcn.00400426
     0x0040040c  10  2  fcn.0040040c
+
+** Equivalent of hitting "x" in Hopper or IDA? **
+
+    pd 1@str.StringFlag will display the xrefs,
+    'k' to access 'ar' (anal refs) database.
