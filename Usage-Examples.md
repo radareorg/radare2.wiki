@@ -69,6 +69,10 @@ d 0x0061a5f8 -> 0x004048e2
 |          ; DATA XREF from 0x0061a5f8 (unk)
 ```
 
+**Search string in functions**
+
+ pd 1@str.Hello~fcn
+
 **Search filesystem with arguments**
 
 workaround: 
