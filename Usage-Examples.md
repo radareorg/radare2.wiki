@@ -2,6 +2,7 @@
 - Searching a specific instruction
 - Searching for relative addressing
 - Searching xrefs
+- Searching string in functions
 - Debugging session
 - Modifying files
 - Using the visual mode
@@ -69,9 +70,11 @@ d 0x0061a5f8 -> 0x004048e2
 |          ; DATA XREF from 0x0061a5f8 (unk)
 ```
 
-**Search string in functions**
+**Searching string in functions**
 
- pd 1@str.Hello~fcn
+```
+pd 1@str.Hello~fcn
+```
 
 **Search filesystem with arguments**
 
