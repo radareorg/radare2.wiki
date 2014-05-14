@@ -12,6 +12,7 @@
 - Rename Function
 - List Functions
 - Equivalent of hitting "x" in Hopper or IDA?
+- I get a "random" exitcode when exiting r2
 
 **Searching strings**
 
@@ -175,3 +176,8 @@ For commands that have quotes in the command, perform quoting like:
 
     pd 1@str.StringFlag will display the xrefs,
     'k' to access 'ar' (anal refs) database.
+
+**I get a "random" exitcode when exiting r2**
+
+You can choose an exit code with `q num` for example `q 10` then `echo $?` will display 10
+Otherwise the return value is if not 0 or 1 is the last value computed in RNum
