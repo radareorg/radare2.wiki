@@ -195,3 +195,4 @@ Some commits related to "Implementing a new architecture"
 * h8300: https://github.com/radare/radare2/pull/664
 * GBA: https://github.com/radare/radare2/pull/702
 * CR16: https://github.com/radare/radare2/pull/721/ && https://github.com/radare/radare2/pull/726
+* XCore: https://github.com/radare/radare2/commit/bb16d1737ca5a471142f16ccfa7d444d2713a54d
