@@ -1,3 +1,7 @@
+### Create a folder with file format name in libr/bin/format
+
+* [libr/bin/format](https://github.com/radare/radare2/tree/master/libr/bin/format)
+
 ### Create an $formatname_specs.h
 
 This file will defines standard file format types, structures, and macros.
