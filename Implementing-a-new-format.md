@@ -1,11 +1,11 @@
-## Create an $formatname_specs.h
+### Create an $formatname_specs.h
 
 This file will defines standard file format types, structures, and macros.
 See for example : 
 * [elf_specs.h](https://github.com/radare/radare2/blob/master/libr/bin/format/elf/elf_specs.h) 
 * [pe_specs.h](https://github.com/radare/radare2/blob/master/libr/bin/format/pe/pe_specs.h)
 
-## Some Examples
+### Some Examples
 
 * XBE - https://github.com/radare/radare2/pull/972
 * COFF - https://github.com/radare/radare2/pull/645
