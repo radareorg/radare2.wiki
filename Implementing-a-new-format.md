@@ -2,7 +2,7 @@
 
 * [libr/bin/format](https://github.com/radare/radare2/tree/master/libr/bin/format)
 
-### Create an $formatname_specs.h
+### Create an $formatname_specs.h (optionnal)
 
 This file will defines standard file format types, structures, and macros.
 See for example : 
