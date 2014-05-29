@@ -1,5 +1,4 @@
 
-
 ### Create a folder with file format name in libr/bin/format
 
 * [libr/bin/format](https://github.com/radare/radare2/tree/master/libr/bin/format)
@@ -15,7 +14,7 @@ See for example :
 
 * plugins.def.cfg
 * libr/include/r_bin.h
-* libr/bin/p/$fileformat.h
+* libr/bin/p/$fileformat.mk
 * libr/bin/p/Makefile
 * libr/bin/Jamroot
 
