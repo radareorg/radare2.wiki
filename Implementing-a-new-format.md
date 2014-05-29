@@ -9,7 +9,7 @@ See for example :
 * [elf_specs.h](https://github.com/radare/radare2/blob/master/libr/bin/format/elf/elf_specs.h) 
 * [pe_specs.h](https://github.com/radare/radare2/blob/master/libr/bin/format/pe/pe_specs.h)
 
-### Files to modify to indicate new file format
+### Static plugins in core
 
 * plugins.def.cfg
 * libr/include/r_bin.h
