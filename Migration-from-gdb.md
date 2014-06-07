@@ -57,8 +57,8 @@ All work with breakpoints can be done with 'db*' commands. For example you need 
 `[0x7fff6ad90028]> o-225` - close fd=225 (listed in `o~[1]:0`)
 
 ## Equivalent of "set-follow-fork-mode" gdb command
-
 This can be done using 2 commands:
+
 1. `dcf` - until a fork happen
 2. then use `dp` to select what process you want to debug. 
 
