@@ -14,6 +14,7 @@
 - List Functions
 - Equivalent of hitting "x" in Hopper or IDA?
 - I get a "random" exitcode when exiting r2
+- shift the code to the right and avoid misprint of jmp info
 
 **Searching strings**
 
@@ -188,3 +189,7 @@ For commands that have quotes in the command, perform quoting like:
 
 You can choose an exit code with `q num` for example `q 10` then `echo $?` will display 10
 Otherwise the return value is if not 0 or 1 is the last value computed in RNum
+
+** shift the code to the right and avoid misprint of jmp info **
+
+You can use "asm.lineswidth: Number of columns for program flow arrows" to assign a new value just "e asm.lineswidth=new_value"
