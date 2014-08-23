@@ -20,6 +20,9 @@ radare2 is an opensource, crossplatform reverse engineering framework.
 ## Cheatsheet
 * [https://pad.nopcode.org/p/r2cs](https://pad.nopcode.org/p/r2cs)
 
+## Bindings
+* [R2Pipe API Status](wiki/R2PipeAPI)
+
 ## Documentation
 * [Sdb](https://github.com/radare/sdb/wiki)
 * [http://www.radare.org](http://www.radare.org)
@@ -32,7 +35,7 @@ radare2 is an opensource, crossplatform reverse engineering framework.
 
 ### [[R1 Book Transcription]]
 
-###Tools
+### Tools
 * [Rax2](wiki/Rax2)
 * [Rahash2](wiki/Rahash2)
 * [Radiff2](wiki/Radiff2)
