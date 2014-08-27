@@ -27,11 +27,11 @@ movb $0, 0x80480     ->   0,0x80480,=[1]
 Conditionals are expressed with the '?' char at the begining of the expression. this checks if the rest of the expression is 0 or not and skips the next expression if doesn't matches.
 ```
 cmp eax, 123  ->   eax,123,==,?{,eax,zf,=,}
-jz eax        ->   zf,?{,eax,eip,}
+jz eax        ->   zf,?{,eax,eip,=,}
 ```
 So.. if you want to run more than one expression under a conditional, you'll have to write it 
 ```
-?zf,[esp]=pc,?zf,pc=eax,?zf,esp-=4
+zf,?{,eip,esp,=[],eax,eip,=,%r,esp,-=,}
 ```
 
 The whitespace, newlines and other chars are ignored in esil, so the first thing to do is:
@@ -67,10 +67,10 @@ Those internal flags are prefixed by the '%' character.
 
 ```
 z - zero flag, only set if the result of an operation is 0
-b - borrow
-c - carry
+b - borrow, this requires to specify from which bit (example: %b4 - checks if borrow from bit 4)
+c - carry, same like above (example: %c7 - checks if carry from bit 7)
 p - parity
-r - regsize ( asm.bits/32 )
+r - regsize ( asm.bits/8 )
 ```
 
 Variables
