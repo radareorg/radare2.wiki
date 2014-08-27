@@ -112,6 +112,8 @@ Bit arithmetics
 Floating point
 ==============
 
+_TODO_
+
 The x86 REP prefix in ESIL
 ==========================
 ESIL specifies that the parsing control-flow commands are in uppercase. Bear in mind that some archs have uppercase register names. The register profile should take care to not reuse any of the following:
@@ -123,7 +125,9 @@ BREAK    - stop evaluating the expression
 STACK    - dump stack contents to screen
 CLEAR    - clear stack
 ```
+
 Usage example:
+
 rep cmpsb
 ---------
 cx,!,?{,BREAK,},esi,[1],edi,[1],==,?{,BREAK,},esi,++,edi,++,cx,--,LOOP
