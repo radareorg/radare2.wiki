@@ -14,29 +14,24 @@ Syntax
 ======
 An opcode is translated into a comma separated list of ESIL expressions.
 ```
-xor eax, eax    ->    eax=0,zf=1
+xor eax, eax    ->    0,eax,=,1,zf,=
 ```
 Memory access is defined by brackets.
 ```
-mov eax, [0x80480]   ->   eax=[0x80480]
+mov eax, [0x80480]   ->   0x80480,[],eax,=
 ```
 Default size is the destination of the operation. In this case 32bits, aka 4 bytes.
 ```
-movb $0, 0x80480     ->   1[0x80480]=0
+movb $0, 0x80480     ->   0,0x80480,=[1]
 ```
 Conditionals are expressed with the '?' char at the begining of the expression. this checks if the rest of the expression is 0 or not and skips the next expression if doesn't matches.
 ```
-cmp eax, 123  ->   zf=eax?123
-jz eax        ->   ?zf,pc=eax
+cmp eax, 123  ->   eax,123,==,?{,eax,zf,=,}
+jz eax        ->   zf,?{,eax,eip,}
 ```
 So.. if you want to run more than one expression under a conditional, you'll have to write it 
 ```
 ?zf,[esp]=pc,?zf,pc=eax,?zf,esp-=4
-```
-Compacted expressions like `eax+=33` should be supported at some point, but can cause problems when doing quick analysis on the string.
-```
-eax+=33     -> eax = eax + 33
-eax++       -> eax = eax + 1
 ```
 
 The whitespace, newlines and other chars are ignored in esil, so the first thing to do is:
@@ -60,9 +55,27 @@ indexOf("(")       ->    is a loop (rep?)
 equalsTo("")       ->    empty string, means: nop (wrong, if we append pc+=x)
 ```
 
+CPU Flags
+=========
+CPU flags are usually defined as 1 bit registers in the RReg profile. and sometimes under the 'flg' register type.
+
+ESIL Flags
+==========
+ESIL VM have an internal state flags that can are read only and can be used to export those values to the underlaying CPU flags. This is because the ESIL vm defines all the flag changes, while the CPUs only update the flags under certain conditions or specific instructions.
+
+Those internal flags are prefixed by the '%' character.
+
+```
+z - zero flag, only set if the result of an operation is 0
+b - borrow
+c - carry
+p - parity
+r - regsize ( asm.bits/32 )
+```
+
 Variables
 =========
-1. No predefined bitness (should be easy to extend them to 128,256 and 512bits, e.g. for MMX,SSE,AVX,Neon)
+1. No predefined bitness (should be easy to extend them to 128,256 and 512bits, e.g. for MMX, SSE, AVX, Neon)
 2. Infinite number (for SSA-form compatibility)
 3. Register names have no specific syntax. They are just strings
 4. Numbers can be specified in any base supported by RNum (dec, hex, oct, binary ...)
@@ -95,30 +108,7 @@ Bit arithmetics
 Floating point
 ==============
 
-Other
-=====
-1. ASSIGN "="
 
-API
-===
-```
-r_anal_esil -> r_esil ?
-r_anal_esil_cache -> (uses io.cache for memory writes/reads, and a copy of rreg), restores when disabled.
-void r_anal_esil_emulate(RAnal *anal, const char *expr);
-class RAnal.ESIL {
-  public get_expression();
-}
-class RAnal.ESIL.Expression {
-  public Expression(string str);
-  public void emulate(RAnal);
-  public bool is_jump();
-  public bool is_conditional();
-  public int type;
-  public uint64 get_destination(); // evaluates one instruction using cache() and the returns the value of 'pc'
-}
-// TODO : how to retrieve src and destination operands
-// TODO : using non-tree representation of expression is enought? (no parenthesis in expressions)
-```
 TOTHINK
 =======
 How to implement nops (empty string?)
@@ -136,7 +126,7 @@ To ease esil parsing we should have a way to express introspection expressions t
 ```
 >  ao~esil,opcode
 opcode: jmp 0x10000465a
-esil: rip=0x10000465a
+esil: 0x10000465a,rip,=
 ```
 We need a way to retrieve the numeric value of 'rip'. This is a very simple example, but there will be more complex, like conditional ones and we need expressions to get:
 
@@ -145,26 +135,3 @@ We need a way to retrieve the numeric value of 'rip'. This is a very simple exam
 - condition depends on
 - all regs modified (write)
 - all regs accessed (read)
-
-Comments
-========
-```
-10:57 < eddyb> zf=eax?123 doesn't seem right, at least for your definition of ?
-10:57 < eddyb> zf = eax == 123 for me
-10:57 < eddyb> (but I don't use lowercase because readability and avoiding conflicts)
-11:00 < eddyb> pancake: syscalls are a bad idea
-11:02 < eddyb> and by that, I mean push EIP+2; EIP = Interrupt(N);
-11:06 < eddyb> pancake: what are you talking about (negative shift)? x << n | x >> (bitsof(x) - n + 1) or something like that
-13:11 < BatchDrake> Not with all of them, actually.
-13:11 < BatchDrake> For instance, it would be great to group instructions for conditional expressions.
-13:11 < BatchDrake> Instead of ?!zf,dothis,?!zf,dothat,?!zf,dothose
-13:12 < BatchDrake> grouping everything with ?!zf,{dothis,dothat,dothose}
-13:13 < BatchDrake> And well, we should define whether comparison operators work with signed or unsigned arithmetics.
-13:14 < BatchDrake> Ah, and I miss a parity operator.
-13:14 < BatchDrake> (or a direct bit-access syntax, without doing shifts and maskings)
-13:15 < BatchDrake> PF has a humongous expressions when using only the operations we have now.
-13:15 < BatchDrake> *expression
-```
-We need to find a shorter way to describe conditionals and flag access. maybe we can add support for macros inside the esil language, or just add new operators to simplify all the bit trickery.
-
-About signs, we can use asm.js syntax: uint=eax|0,int=eax
