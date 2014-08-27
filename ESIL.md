@@ -40,6 +40,10 @@ esil = r_str_replace (esil, " ", "", R_TRUE);
 ```
 Syscalls are specially handled by '$' at the beginning of the expression. After that char you have an optional numeric value that specifies the number of syscall. The emulator must handle those expressions and 'simulate' the syscalls. (r_esil_syscall)
 
+Special instructions
+====================
+NOPs are represented as empty strings. Unknown or invalid instructions
+
 Quick analysis
 ==============
 Here's a list of some quick checks to retrieve information from an esil string. Relevant information will be probably found in the first expression of the list.
@@ -108,16 +112,22 @@ Bit arithmetics
 Floating point
 ==============
 
-
-TOTHINK
-=======
-How to implement nops (empty string?)
-
-How to implement REPs? we can use the '(' as a sign of loop. to repeat the block until ')'
+The x86 REP prefix in ESIL
+==========================
+ESIL specifies that the parsing control-flow commands are in uppercase. Bear in mind that some archs have uppercase register names. The register profile should take care to not reuse any of the following:
 ```
-edi=4,(edi=0,eax+=[10+edi],edi--,)
+3,SKIP   - skip N instructions. used to make relative forward GOTOs
+3,GOTO   - goto instruction 3
+LOOP     - alias for 0,GOTO
+BREAK    - stop evaluating the expression
+STACK    - dump stack contents to screen
+CLEAR    - clear stack
 ```
-Parenthesis should be used to nest expressions? do we dont need such abstraction?
+Usage example:
+rep cmpsb
+---------
+cx,!,?{,BREAK,},esi,[1],edi,[1],==,?{,BREAK,},esi,++,edi,++,cx,--,LOOP
+
 
 Introspection
 =============
