@@ -1,9 +1,15 @@
-ESIL stands for 'Evaluable Strings Intermedate Language'. It aims to describe a human readable representation for every opcode. Those representations can be evaluated in order to emulate code. The parser for those expressions should be implemented in an API to make it possible to extract information by analyzing the expressions easily.
-
-Instead of most of the modern IL/IRs ESIL is not registry-machine, it is symbolic language, with infinite
-set of variables (no bitness, or something), and no restrictions to their namings.
-
-Instructions that modify the 'pc' register are branches, so, they didnt include an pc+=oplen statement, this makes the expression shorter, and allows the higher layer using them to implement delayed branching or analyze the control flow of the program.
+ESIL stands for 'Evaluable Strings Intermedate Language'. It aims to describe a Forth-like representation for every opcode. Those representations can be evaluated in order to emulate code. Each element of an esil expression is separated by a comma. The VM can be described as this:
+```
+   while ((word=haveCommand())) {
+     if (word.isKeyword()) {
+       esilCommands[word](esil);
+     } else {
+       esil.push (evaluateToNumber(word));
+     }
+     nextCommand();
+   }
+```
+The esil commands are operations that pop values from the stack, performs some calculations and pushes the result in the stack (if any). They aim to cover all common operations done by CPUs, permitting to do binary operations, memory peeks and pokes, spawning a syscall, etc.
 
 #### Use ESIL
 ```
@@ -20,7 +26,7 @@ Memory access is defined by brackets.
 ```
 mov eax, [0x80480]   ->   0x80480,[],eax,=
 ```
-Default size is the destination of the operation. In this case 32bits, aka 4 bytes.
+Default size is the destination of the operation. In this case 8bits, aka 1 byte.
 ```
 movb $0, 0x80480     ->   0,0x80480,=[1]
 ```
@@ -53,13 +59,18 @@ Quick analysis
 Here's a list of some quick checks to retrieve information from an esil string. Relevant information will be probably found in the first expression of the list.
 ```
 indexOf('[')       ->    have memory references
-indexOf("pc=")     ->    modifies program counter (branch, jump, call)
-indexOf("sp=")     ->    modifies the stack (what if we found sp+= or sp-=?)
+indexOf("=[")      ->    write in memory
+indexOf("pc,=")    ->    modifies program counter (branch, jump, call)
+indexOf("sp,=")    ->    modifies the stack (what if we found sp+= or sp-=?)
 indexOf("=")       ->    retrieve src and dst
 indexOf(":")       ->    unknown esil, raw opcode ahead
+indexOf("%")       ->    accesses internal esil vm flags
 indexOf("$")       ->    syscall
-indexOf("?")       ->    conditional
-indexOf("(")       ->    is a loop (rep?)
+indexOf("$$")      ->    can trap
+indexOf('++')      ->    has iterator
+indexOf('--')      ->    count to zero
+indexOf("?{")      ->    conditional
+indexOf("LOOP")    ->    is a loop (rep?)
 equalsTo("")       ->    empty string, means: nop (wrong, if we append pc+=x)
 ```
 
@@ -169,6 +180,8 @@ Disassembly example:
 Introspection
 =============
 To ease esil parsing we should have a way to express introspection expressions to extract the data we want. For example. We want to get the target address of a jmp.
+
+The parser for the esil expressions should be implemented in an API to make it possible to extract information by analyzing the expressions easily.
 
 ```
 >  ao~esil,opcode
