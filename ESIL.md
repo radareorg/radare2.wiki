@@ -44,6 +44,10 @@ Special instructions
 ====================
 NOPs are represented as empty strings. Unknown or invalid instructions
 
+Syscalls are implemented with the '0x80,$' command. It delegates the execution of the esil vm into a callback that implements the syscall for a specific kernel.
+
+Traps are implemented with the `<trap>,<code>,$$` command. They are used to throw exceptions like invalid instructions, division by zero, memory read error, etc.
+
 Quick analysis
 ==============
 Here's a list of some quick checks to retrieve information from an esil string. Relevant information will be probably found in the first expression of the list.
