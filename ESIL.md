@@ -141,11 +141,22 @@ STACK    - dump stack contents to screen
 CLEAR    - clear stack
 ```
 
+
 Usage example:
 
 rep cmpsb
 ---------
 cx,!,?{,BREAK,},esi,[1],edi,[1],==,?{,BREAK,},esi,++,edi,++,cx,--,LOOP
+
+
+Unimplemented/unhandled instructions
+====================================
+Those are expressed with the 'TODO' command. which acts as a 'BREAK', but displaying a warning message describing which instruction is not implemented and will not be emulated.
+
+For example:
+```
+fmulp ST(1), ST(0)      =>      TODO,fmulp ST(1),ST(0)
+```
 
 Disassembly example:
 ====================
