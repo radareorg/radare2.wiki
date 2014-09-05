@@ -32,9 +32,10 @@
 |Run until return      |`Ctrl+F7`           |`dcr`           | ?               | `finish`
 |Run until cursor      |`F4`           |https://github.com/radare/radare2/issues/249          | https://github.com/radare/radare2/issues/249
 |Show Backtrace     |`?`           |`dbt`           | ?               | `bt`
-|display Register     |On register Windows          |`dr all`           | ?               | `info registers`
-|display eax     |On register Windows          |`dr?eax`           | ?               | `info registers eax`
+|display Register     |On register Windows          |`dr all`           | Shown in Visual mode              | `info registers`
+|display eax     |On register Windows          |`dr?eax`           | Shown in Visual mode               | `info registers eax`
 |display old state of all registers     |?          |`dro`           | ?               | ?
+|Update a register value     |?          |`dr rip=0x456`           | ?               | set $rip=0x456
 |**Breakpoints**   |               |                |
 |Breakpoint list |`Ctrl+Alt+B`           |`db`   | ?               | `info breakpoints`
 |add breakpoint |`F2`           |`db [offset]`   |`F2`              | `break`
