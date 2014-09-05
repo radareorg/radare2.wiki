@@ -1,3 +1,6 @@
+## How to run the program using the debugger ##
+`r2 -d /bin/ls` - start in debugger mode
+
 # shortcuts
 
 | Command       | IDA Pro       | radare2        | radare2 (visual mode) | GDB |
@@ -28,6 +31,8 @@
 |step over      |`F8`           |`dco`           | `S` | `s`
 |Run until return      |`Ctrl+F7`           |`dcr`           | ?               | `finish`
 |Run until cursor      |`F4`           |https://github.com/radare/radare2/issues/249          | https://github.com/radare/radare2/issues/249
+|Show Backtrace     |`?`           |`dbt`           | ?               | `bt`
+
 |**Breakpoints**   |               |                |
 |Breakpoint list |`Ctrl+Alt+B`           |`db`   | ?               | `info breakpoints`
 |add breakpoint |`F2`           |`db [offset]`   |`F2`              | `break`
