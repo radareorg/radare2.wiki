@@ -1,13 +1,6 @@
 To move to https://github.com/radare/radare2/wiki/Migration-from-ida
 
-## How to analyse a core file ? ##
-not yet
-
 ## How to display frame state (i f) ? ##
-
-## How to step until a specific address? ##
-
-`dsu <addr>` - step until program counter reaches <addr>
 
 ## How to step until condition is true ? ##
 
