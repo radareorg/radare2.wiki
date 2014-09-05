@@ -2,6 +2,7 @@
 
 | Command       | IDA Pro       | radare2        | radare2 (visual mode) |
 | ------------- | ------------- |----------------|-----------------------|
+|**Navigation**   |               |                |
 |xref to        |`x`            |`axt`           | ?
 |xref from      |`ctrl + j`     |`axt`           | ?
 |xref to graph  |?              |`agt [offset]`  | ?
@@ -17,8 +18,8 @@
 |define as data |`d`            |`Cd [size]`     | `Vdd`
 |define as code |`c`            |`C- [size]`     | `Vd-`
 |define as undefined|`u`        |`C- [size]`     | `Vd-`
-|define as string|?             |`Cs [size]`     | ?
-|define as struct|?             |`Cf [size]`     | ?
+|define as string|`A`             |`Cs [size]`     | ?
+|define as struct|`Alt+Q`             |`Cf [size]`     | ?
 |**Debugger**   |               |                |
 |Start Process/ Continue execution|`F9`        |`dc`            | `F9`
 |Terminate Process|`Ctrl+F2`        |`?`            | ?
