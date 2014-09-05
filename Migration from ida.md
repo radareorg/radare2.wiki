@@ -13,6 +13,7 @@
 |imports        |`alt + 6`      |`ii`            | ?
 |exports        |`alt + 7`      |`is~FUNC`       | ?
 |follow jmp/call|`enter`        |`s offset`      |`enter` or `0`-`9`
+|**Edit (Data Types – etc)**   |               |                |
 |rename         |`n`            |`f name = offset`|?
 |graph view     |`space`        |`agv`           | `V`
 |define as data |`d`            |`Cd [size]`     | `Vdd`
