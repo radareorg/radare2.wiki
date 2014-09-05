@@ -1,6 +1,23 @@
 ## How to run the program using the debugger ##
 `r2 -d /bin/ls` - start in debugger mode
 
+## How do I attach/detach to running process ? (gdb -p) ##
+
+`r2 -d <pid>` - attach to process
+
+`r2 ptrace://pid` - same as above, but only for io (not debugger backend hooked)
+
+`[0x7fff6ad90028]> o-225` - close fd=225 (listed in `o~[1]:0`)
+
+## How to script radare2 ?
+
+`r2 -i <scriptfile> ...` - run a script after loading the file
+
+`[0x80480423]> . scriptfile` - interpret this file
+
+`[0x80480423]> #!python` - enter python repl  (see `#!` to list all available RLang plugins)
+
+
 # shortcuts
 
 | Command       | IDA Pro       | radare2        | radare2 (visual mode) | GDB |
