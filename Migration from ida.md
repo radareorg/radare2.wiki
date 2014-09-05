@@ -27,7 +27,8 @@
 |**Debugger**   |               |                | 
 |Start Process/ Continue execution|`F9`        |`dc`            | `F9` | `r` and `c`
 |Terminate Process|`Ctrl+F2`        |`?`            | ? | `kill`
-|step into        |`F7`           |` . dcs`        | `s` | `n`
+|step into        |`F7`           |`ds`        | `s` | `n`
+|step into 4 instructions        |?           | `ds 4`       | F7 | `n 4`
 |step over      |`F8`           |`dco`           | `S` | `s`
 |Run until return      |`Ctrl+F7`           |`dcr`           | ?               | `finish`
 |Run until cursor      |`F4`           |https://github.com/radare/radare2/issues/249          | https://github.com/radare/radare2/issues/249
