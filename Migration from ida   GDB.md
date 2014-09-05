@@ -36,7 +36,7 @@
 |display Register     |On register Windows          |`dr all`           | Shown in Visual mode              | `info registers`
 |display eax     |On register Windows          |`dr?eax`           | Shown in Visual mode               | `info registers eax`
 |display old state of all registers     |?          |`dro`           | ?               | ?
-|Update a register value     |?          |`dr rip=0x456`           | ?               | set $rip=0x456
+|Update a register value     |?          |`dr rip=0x456`           | ?               | `set $rip=0x456`
 |**Breakpoints**   |               |                |
 |Breakpoint list |`Ctrl+Alt+B`           |`db`   | ?               | `info breakpoints`
 |add breakpoint |`F2`           |`db [offset]`   |`F2`              | `break`
