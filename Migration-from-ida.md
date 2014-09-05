@@ -19,12 +19,17 @@
 |define as undefined|`u`        |`C- [size]`     | `Vd-`
 |define as string|?             |`Cs [size]`     | ?
 |define as struct|?             |`Cf [size]`     | ?
+|**Debugger**   |               |                |
+|Start Process/ Continue execution|`F9`        |`dc`            | `F9`
+|Terminate Process|`Ctrl+F2`        |`?`            | ?
+|step into        |`F7`           |` . dcs`        | `s`
+|step over      |`F8`           |`dco`           | `S`
+|Run until return      |`Ctrl+F7`           |`dcr`           | ?
+|Run until cursor      |`F4`           |https://github.com/radare/radare2/issues/249          | https://github.com/radare/radare2/issues/249
 |add breakpoint |`F2`           |`db [offset]`   |`F2`
 |options        |option menu    |`e?`            | `e`
 |search         |search menu    |`/?`            | Select the zone with the cursor `c` then `/`
-|continue execution|`F9`        |`dc`            | `F9`
-|step in        |`F7`           |` . dcs`        | `s`
-|step over      |`F8`           |`dco`           | `S`
+
 
 # Common features
 - r2 accepts FLIRT signatures
