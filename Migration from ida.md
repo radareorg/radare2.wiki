@@ -21,12 +21,12 @@
 |define as undefined|`u`        |`C- [size]`     | `Vd-`
 |define as string|`A`             |`Cs [size]`     | ?
 |define as struct|`Alt+Q`             |`Cf [size]`     | ?
-|**Debugger**   |               |                |
-|Start Process/ Continue execution|`F9`        |`dc`            | `F9`
-|Terminate Process|`Ctrl+F2`        |`?`            | ?
-|step into        |`F7`           |` . dcs`        | `s`
-|step over      |`F8`           |`dco`           | `S`
-|Run until return      |`Ctrl+F7`           |`dcr`           | ?
+|**Debugger**   |               |                | 
+|Start Process/ Continue execution|`F9`        |`dc`            | `F9` | `r` and `c`
+|Terminate Process|`Ctrl+F2`        |`?`            | ? | `kill`
+|step into        |`F7`           |` . dcs`        | `s` | `n`
+|step over      |`F8`           |`dco`           | `S` | `s`
+|Run until return      |`Ctrl+F7`           |`dcr`           | ?               | finish
 |Run until cursor      |`F4`           |https://github.com/radare/radare2/issues/249          | https://github.com/radare/radare2/issues/249
 |**Breakpoints**   |               |                |
 |Breakpoint list |`Ctrl+Alt+B`           |`db`   | ?               | `info breakpoints`
