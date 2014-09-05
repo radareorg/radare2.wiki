@@ -1,10 +1,3 @@
-
-
-
-
-
-
-
 # shortcuts
 
 | Command       | IDA Pro       | radare2        | radare2 (visual mode) |
