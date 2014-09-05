@@ -25,7 +25,7 @@
 |step into        |`F7`           |` . dcs`        | `s`
 |step over      |`F8`           |`dco`           | `S`
 |Run until return      |`Ctrl+F7`           |`dcr`           | ?
-|Run until cursor      |`F4`           |https://github.com/radare/radare2/issues/249          | 
+|Run until cursor      |`F4`           |https://github.com/radare/radare2/issues/249          | https://github.com/radare/radare2/issues/249
 |**Breakpoints**   |               |                |
 |Breakpoint list |`Ctrl+Alt+B`           |`db`   | ?
 |add breakpoint |`F2`           |`db [offset]`   |`F2`
