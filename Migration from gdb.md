@@ -10,13 +10,7 @@ To move to https://github.com/radare/radare2/wiki/Migration-from-ida
 
 `afi $$` - display function information of current offset (`$$`)
 
-## How do I attach/detach to running process ? (gdb -p) ##
 
-`r2 -d <pid>` - attach to process
-
-`r2 ptrace://pid` - same as above, but only for io (not debugger backend hooked)
-
-`[0x7fff6ad90028]> o-225` - close fd=225 (listed in `o~[1]:0`)
 
 ## Equivalent of "set-follow-fork-mode" gdb command
 This can be done using 2 commands:
