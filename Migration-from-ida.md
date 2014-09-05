@@ -1,7 +1,7 @@
 # shortcuts
 
-| Command       | IDA Pro       | radare2        | radare2 (visual mode) |
-| ------------- | ------------- |----------------|-----------------------|
+| Command       | IDA Pro       | radare2        | radare2 (visual mode) | GDB |
+| ------------- | ------------- |----------------|-----------------------|-----------------------|
 |**Navigation**   |               |                |
 |xref to        |`x`            |`axt`           | ?
 |xref from      |`ctrl + j`     |`axt`           | ?
@@ -29,8 +29,9 @@
 |Run until return      |`Ctrl+F7`           |`dcr`           | ?
 |Run until cursor      |`F4`           |https://github.com/radare/radare2/issues/249          | https://github.com/radare/radare2/issues/249
 |**Breakpoints**   |               |                |
-|Breakpoint list |`Ctrl+Alt+B`           |`db`   | ?
-|add breakpoint |`F2`           |`db [offset]`   |`F2`
+|Breakpoint list |`Ctrl+Alt+B`           |`db`   | ?               | `info breakpoints`
+|add breakpoint |`F2`           |`db [offset]`   |`F2`              | `break`
+|**Miscellaneous**   |               |                |
 |options        |option menu    |`e?`            | `e`
 |search         |search menu    |`/?`            | Select the zone with the cursor `c` then `/`
 
