@@ -54,6 +54,7 @@
 |display Register     |On register Windows          |`dr all`           | Shown in Visual mode              | `info registers`
 |display eax     |On register Windows          |`dr?eax`           | Shown in Visual mode               | `info registers eax`
 |display old state of all registers     |?          |`dro`           | ?               | ?
+|display function addr + N     |?          |`afi $$` - display function information of current offset (`$$`)           | ?               | ?
 |Update a register value     |?          |`dr rip=0x456`           | ?               | `set $rip=0x456`
 |**Breakpoints**   |               |                |
 |Breakpoint list |`Ctrl+Alt+B`           |`db`   | ?               | `info breakpoints`
@@ -62,6 +63,11 @@
 |options        |option menu    |`e?`            | `e`
 |search         |search menu    |`/?`            | Select the zone with the cursor `c` then `/`
 
+## Equivalent of "set-follow-fork-mode" gdb command
+This can be done using 2 commands:
+
+1. `dcf` - until a fork happen
+2. then use `dp` to select what process you want to debug. 
 
 # Common features
 - r2 accepts FLIRT signatures
