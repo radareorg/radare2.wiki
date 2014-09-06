@@ -11,11 +11,11 @@
 
 ## How to script radare2 ?
 
-`r2 -i <scriptfile> ...` - run a script after loading the file
+`r2 -i <scriptfile> ...` - run a script after loading the file => [[video](http://asciinema.org/a/12018)]
 
-`[0x80480423]> . scriptfile` - interpret this file
+`[0x80480423]> . scriptfile` - interpret this file => [[video](http://asciinema.org/a/12017)]
 
-`[0x80480423]> #!python` - enter python repl  (see `#!` to list all available RLang plugins)
+`[0x80480423]> #!c` - enter C repl  (see `#!` to list all available RLang plugins) => [[video](http://asciinema.org/a/12019)]
 
 
 # shortcuts
