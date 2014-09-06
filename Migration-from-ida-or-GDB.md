@@ -65,6 +65,10 @@
 |**Breakpoints**   |               |                |
 |Breakpoint list |`Ctrl+Alt+B`           |`db`   | ?               | `info breakpoints`
 |add breakpoint |`F2`           |`db [offset]`   |`F2`              | `break`
+|**Project Related**   |               |                |
+|open project |           |`Po [file]`   |              |
+|save project |           |`Ps [file]`   |              | 
+|show project informations |           |`Pi [file]`   |              |
 |**Miscellaneous**   |               |                |
 |options        |option menu    |`e?`            | `e`
 |search         |search menu    |`/?`            | Select the zone with the cursor `c` then `/`
