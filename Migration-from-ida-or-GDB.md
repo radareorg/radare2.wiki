@@ -22,7 +22,7 @@
 
 | Command       | IDA Pro       | radare2        | r2 (visual mode) | GDB |
 | ------------- | ------------- |----------------|------------------|-----|
-|**Navigation**   |               |                |
+|**Navigation** |               |                |
 |xref to        |`x`            |`axt`           | ?
 |xref from      |`ctrl + j`     |`axt`           | ?
 |xref to graph  |?              |`agt [offset]`  | ?
@@ -33,7 +33,7 @@
 |imports        |`alt + 6`      |`ii`            | ?
 |exports        |`alt + 7`      |`is~FUNC`       | ?
 |follow jmp/call|`enter`        |`s offset`      |`enter` or `0`-`9`
-|**Edit**   |               |                |
+|**Edit**       |               |                |
 |rename         |`n`            |`f name = offset`|?
 |graph view     |`space`        |`agv`           | `V`
 |define as data |`d`            |`Cd [size]`     | `Vdd`
@@ -56,7 +56,7 @@
 |display eax     |On register Windows          |`dr?eax`           | Shown in Visual mode               | `info registers eax`
 |display old state of all registers     |?          |`dro`           | ?               | ?
 |display function addr + N     |?          |`afi $$` - display function information of current offset (`$$`)           | ?               | ?
-|display frame state     |?          |`pxw \`?v rbp-rsp\`@rsp`           | ?               | `i f`
+|display frame state     |?          |```pxw `?v rbp-rsp`@rsp```           | ?               | `i f`
 |How to step until condition is true     |?          |`dsi`           | ?               | ?
 |Update a register value     |?          |`dr rip=0x456`           | ?               | `set $rip=0x456`
 |**Breakpoints**   |               |                |
