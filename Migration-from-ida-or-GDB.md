@@ -49,7 +49,7 @@
 |step over      |`F8`           |`dco`           | `S` | `s`
 |step until a specific address      |?           |`dsu <addr>`           | ? | `s`
 |Run until return      |`Ctrl+F7`           |`dcr`           | ?               | `finish`
-|Run until cursor      |`F4`           |[249](https://github.com/radare/radare2/issues/249)          | https://github.com/radare/radare2/issues/249
+|Run until cursor      |`F4`           |[#249](https://github.com/radare/radare2/issues/249)          | [#249](https://github.com/radare/radare2/issues/249)
 |Show Backtrace     |`?`           |`dbt`           | ?               | `bt`
 |display Register     |On register Windows          |`dr all`           | Shown in Visual mode              | `info registers`
 |display eax     |On register Windows          |`dr?eax`           | Shown in Visual mode               | `info registers eax`
