@@ -33,6 +33,7 @@
 |imports        |`alt + 6`      |`ii`            | `:ii`
 |exports        |`alt + 7`      |`is~FUNC`       | ?
 |follow jmp/call|`enter`        |`s offset`      |`enter` or `0`-`9`
+|undo seek      |`esc`          |`s-`            | `u`
 |**Edit**       |               |                |
 |rename         |`n`            |`f name = offset`|?
 |graph view     |`space`        |`agv`           | `V`
