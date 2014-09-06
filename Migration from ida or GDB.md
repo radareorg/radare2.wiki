@@ -43,10 +43,11 @@
 |define as struct|`Alt+Q`             |`Cf [size]`     | ?
 |**Debugger**   |               |                | 
 |Start Process/ Continue execution|`F9`        |`dc`            | `F9` | `r` and `c`
-|Terminate Process|`Ctrl+F2`        |`?`            | ? | `kill`
+|Terminate Process|`Ctrl+F2`        |`dk 9`            | ? | `kill`
+|Detach|`?` | `o-` | `detach`
 |step into        |`F7`           |`ds`        | `s` | `n`
 |step into 4 instructions        |?           | `ds 4`       | F7 | `n 4`
-|step over      |`F8`           |`dco`           | `S` | `s`
+|step over      |`F8`           |`dso`           | `S` | `s`
 |step until a specific address      |?           |`dsu <addr>`           | ? | `s`
 |Run until return      |`Ctrl+F7`           |`dcr`           | ?               | `finish`
 |Run until cursor      |`F4`           |[#249](https://github.com/radare/radare2/issues/249)          | [#249](https://github.com/radare/radare2/issues/249)
