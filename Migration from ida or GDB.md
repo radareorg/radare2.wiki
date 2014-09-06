@@ -36,7 +36,7 @@
 |undo seek      |`esc`          |`s-`            | `u`
 |redo seek      |`?`            |`s+`            | `U`
 |**Edit**       |               |                |
-|rename         |`n`            |`f name = offset`|?
+|rename         |`n`            |`f name = offset`| `dr`
 |graph view     |`space`        |`agv`           | `V`
 |define as data |`d`            |`Cd [size]`     | `Vdd`
 |define as code |`c`            |`C- [size]`     | `Vd-`
