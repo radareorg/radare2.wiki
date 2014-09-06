@@ -11,7 +11,7 @@
 
 ## How to script radare2 ?
 
-`r2 -i <scriptfile> ...` - run a script after loading the file => [[video](http://asciinema.org/a/12018)]
+`r2 -i <scriptfile> ...` - run a script after loading the file => [[video](http://asciinema.org/a/12020)]
 
 `[0x80480423]> . scriptfile` - interpret this file => [[video](http://asciinema.org/a/12017)]
 
