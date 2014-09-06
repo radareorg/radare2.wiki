@@ -35,6 +35,7 @@
 |follow jmp/call|`enter`        |`s offset`      |`enter` or `0`-`9`
 |undo seek      |`esc`          |`s-`            | `u`
 |redo seek      |`?`            |`s+`            | `U`
+|show graph     |`space`        |`agv`           | `V`
 |**Edit**       |               |                |
 |rename         |`n`            |`f name = offset`| `dr`
 |graph view     |`space`        |`agv`           | `V`
