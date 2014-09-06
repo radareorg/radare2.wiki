@@ -23,14 +23,14 @@
 | Command       | IDA Pro       | radare2        | r2 (visual mode) | GDB |
 | ------------- | ------------- |----------------|------------------|-----|
 |**Navigation** |               |                |
-|xref to        |`x`            |`axt`           | ?
-|xref from      |`ctrl + j`     |`axt`           | ?
+|xref to        |`x`            |`axt`           | `x`
+|xref from      |`ctrl + j`     |`axt`           | `X`
 |xref to graph  |?              |`agt [offset]`  | ?
 |xref from graph|?              |`agf [offset]`  | ?
-|list functions |`alt + 1`      |`is`            | ?
+|list functions |`alt + 1`      |`afl;is`        | `t`
 |listing        |`alt + 2`      |`pdf`           | `p`
-|hex mode       |`alt + 3`      |`pxa`           | `p`
-|imports        |`alt + 6`      |`ii`            | ?
+|hex mode       |`alt + 3`      |`pxa`           | `P`
+|imports        |`alt + 6`      |`ii`            | `:ii`
 |exports        |`alt + 7`      |`is~FUNC`       | ?
 |follow jmp/call|`enter`        |`s offset`      |`enter` or `0`-`9`
 |**Edit**       |               |                |
