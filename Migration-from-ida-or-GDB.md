@@ -1,5 +1,5 @@
 ## How to run the program using the debugger ##
-`r2 -d /bin/ls` - start in debugger mode
+`r2 -d /bin/ls` - start in debugger mode [[video](http://asciinema.org/a/12022)]
 
 ## How do I attach/detach to running process ? (gdb -p) ##
 
