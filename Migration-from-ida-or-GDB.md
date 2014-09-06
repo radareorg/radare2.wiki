@@ -55,6 +55,8 @@
 |display eax     |On register Windows          |`dr?eax`           | Shown in Visual mode               | `info registers eax`
 |display old state of all registers     |?          |`dro`           | ?               | ?
 |display function addr + N     |?          |`afi $$` - display function information of current offset (`$$`)           | ?               | ?
+|display frame state     |?          |?           | ?               | `i f`
+|How to step until condition is true     |?          |`dsi`           | ?               | ?
 |Update a register value     |?          |`dr rip=0x456`           | ?               | `set $rip=0x456`
 |**Breakpoints**   |               |                |
 |Breakpoint list |`Ctrl+Alt+B`           |`db`   | ?               | `info breakpoints`
