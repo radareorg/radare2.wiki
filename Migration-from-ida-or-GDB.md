@@ -15,8 +15,8 @@
 
 `[0x80480423]> . scriptfile` - interpret this file => [[video](http://asciinema.org/a/12017)]
 
-`[0x80480423]> #!c` - enter C repl  (see `#!` to list all available RLang plugins => [[video](http://asciinema.org/a/12019)]
-To get #!python and more, just build [radare2-bindings](https://github.com/radare/radare2-bindings)) 
+`[0x80480423]> #!c` - enter C repl  (see `#!` to list all available RLang plugins)  => [[video](http://asciinema.org/a/12019)]
+To get #!python and more, just build [radare2-bindings](https://github.com/radare/radare2-bindings)
 
 
 # shortcuts
