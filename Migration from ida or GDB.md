@@ -34,7 +34,7 @@
 |exports        |`alt + 7`      |`is~FUNC`       | ?
 |follow jmp/call|`enter`        |`s offset`      |`enter` or `0`-`9`
 |undo seek      |`esc`          |`s-`            | `u`
-|redo seek      |`?`            |`s+`            | `U`
+|redo seek      |`ctrl+enter`   |`s+`            | `U`
 |show graph     |`space`        |`agv`           | `V`
 |**Edit**       |               |                |
 |rename         |`n`            |`f name = offset`| `dr`
