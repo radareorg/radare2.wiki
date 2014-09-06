@@ -23,27 +23,27 @@
 | Command       | IDA Pro       | radare2        | r2 (visual mode) | GDB |
 | ------------- | ------------- |----------------|------------------|-----|
 |**Navigation** |               |                |
-|xref to        |`x`            |`axt`           | `x`
-|xref from      |`ctrl + j`     |`axt`           | `X`
-|xref to graph  |?              |`agt [offset]`  | ?
-|xref from graph|?              |`agf [offset]`  | ?
-|list functions |`alt + 1`      |`afl;is`        | `t`
-|listing        |`alt + 2`      |`pdf`           | `p`
-|hex mode       |`alt + 3`      |`pxa`           | `P`
-|imports        |`alt + 6`      |`ii`            | `:ii`
-|exports        |`alt + 7`      |`is~FUNC`       | ?
-|follow jmp/call|`enter`        |`s offset`      |`enter` or `0`-`9`
-|undo seek      |`esc`          |`s-`            | `u`
-|redo seek      |`ctrl+enter`   |`s+`            | `U`
-|show graph     |`space`        |`agv`           | `V`
+|xref to        |`x`            |`axt`           | `x`              |N/A
+|xref from      |`ctrl + j`     |`axt`           | `X`              |N/A
+|xref to graph  |?              |`agt [offset]`  | ?                |N/A
+|xref from graph|?              |`agf [offset]`  | ?                |N/A
+|list functions |`alt + 1`      |`afl;is`        | `t`              |N/A
+|listing        |`alt + 2`      |`pdf`           | `p`              |N/A
+|hex mode       |`alt + 3`      |`pxa`           | `P`              |N/A
+|imports        |`alt + 6`      |`ii`            | `:ii`            |N/A
+|exports        |`alt + 7`      |`is~FUNC`       | ?                |N/A
+|follow jmp/call|`enter`        |`s offset`      |`enter` or `0`-`9`|N/A
+|undo seek      |`esc`          |`s-`            | `u`              |N/A
+|redo seek      |`ctrl+enter`   |`s+`            | `U`              |N/A
+|show graph     |`space`        |`agv`           | `V`              |N/A
 |**Edit**       |               |                |
-|rename         |`n`            |`f name = offset`| `dr`
-|graph view     |`space`        |`agv`           | `V`
-|define as data |`d`            |`Cd [size]`     | `Vdd`
-|define as code |`c`            |`C- [size]`     | `Vd-`
-|define as undefined|`u`        |`C- [size]`     | `Vd-`
-|define as string|`A`             |`Cs [size]`     | ?
-|define as struct|`Alt+Q`             |`Cf [size]`     | ?
+|rename         |`n`            |`f name = offset`| `dr`            |N/A
+|graph view     |`space`        |`agv`           | `V`              |N/A
+|define as data |`d`            |`Cd [size]`     | `Vdd`            |N/A
+|define as code |`c`            |`C- [size]`     | `Vd-`            |N/A
+|define as undefined|`u`        |`C- [size]`     | `Vd-`            |N/A
+|define as string|`A`             |`Cs [size]`     | ?              |N/A
+|define as struct|`Alt+Q`             |`Cf [size]`     | ?          |N/A
 |**Debugger**   |               |                | 
 |Start Process/ Continue execution|`F9`        |`dc`            | `F9` | `r` and `c`
 |Terminate Process|`Ctrl+F2`        |`dk 9`            | ? | `kill`
