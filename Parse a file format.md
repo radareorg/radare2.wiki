@@ -11,7 +11,17 @@ To set the offset of a Section use :
 
 ### Set Size
 
+     sdb_num_set (bin->kv, [1], [2], 0);`
+
+* [1] : "struct_name.size"
+* [2] : size
+
 ### Set Format
+
+     sdb_set (bin->kv, [1], [2], 0);
+
+* [1] : "struct_name.format"
+* [2] : "pfformat name_type1 name_type2"
 
 #### Converting structs to pf format
 
