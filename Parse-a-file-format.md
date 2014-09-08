@@ -32,7 +32,6 @@ To set the offset of a Section use :
 
 ![Struct elf_header](http://i.imgur.com/UlZENRn.png)
 
-
 * **Offset**: `sdb_num_set (bin->kv, "elf_header.offset", 0, 0);`
 * **Format**: `	sdb_set (bin->kv, "elf_header.format", "[16]zwwxxxxxwwwwww" ident type machine version entry phoff shoff flags ehsize phentsize phnum shentsize shnum shstrndx", 0);`
 
