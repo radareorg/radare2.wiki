@@ -26,18 +26,23 @@ To set the offset of a Section use
 
     * elf_header:
 
-
 ![Struct elf_header](http://i.imgur.com/UlZENRn.png)
 
-        * **Offset**: `sdb_num_set (bin->kv, "elf_header.offset", 0, 0);`
-        * **Format**: `sdb_set (bin->kv, "elf_header.format", "qqxxxx ident ident2 type machine version entry", 0);`
+
+* **Offset**: `sdb_num_set (bin->kv, "elf_header.offset", 0, 0);`
+* **Format**: `sdb_set (bin->kv, "elf_header.format", "qqxxxx ident ident2 type machine version entry", 0);`
+
+
 
     * elf_phdr:
 
-        * **Offset**: `sdb_num_set (bin->kv, "elf_phdr.offset", bin->ehdr.e_phoff, 0);`
-        * **Format**: `sdb_set (bin->kv, "elf_phdr.format", "wxxxwwww type offset vaddr paddr filesz memsz flags align", 0);`
+
+* **Offset**: `sdb_num_set (bin->kv, "elf_phdr.offset", bin->ehdr.e_phoff, 0);`
+* **Format**: `sdb_set (bin->kv, "elf_phdr.format", "wxxxwwww type offset vaddr paddr filesz memsz flags align", 0);`
+
 
     * elf_strtab:
 
-        * **Offset**: `sdb_num_set (bin->kv, "elf_strtab.offset", bin->strtab_section->sh_offset, 0);`
-        * **Size**: `sdb_num_set (bin->kv, "elf_strtab.size", bin->strtab_section->sh_size, 0);`
+
+* **Offset**: `sdb_num_set (bin->kv, "elf_strtab.offset", bin->strtab_section->sh_offset, 0);`
+* **Size**: `sdb_num_set (bin->kv, "elf_strtab.size", bin->strtab_section->sh_size, 0);`
