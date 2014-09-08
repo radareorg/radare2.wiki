@@ -42,14 +42,14 @@
 ![Struct elf_header](http://i.imgur.com/UlZENRn.png)
 
 
-1. Look at the structure defined in .h or any valuable documentation abou a file format
+1. Look at the structure defined in .h or any valuable documentation about a file format
 2. Convert type in pf symbol equivalent :
 
     **unsigned char e_ident[16];**
 
 
-**unsigned char** is the type that makes up C strings. Here we have got an array of 17 elements.
-**e_ident** should contains the Magic number: A constant numerical or text value used to identify a file format. n elf, this magic number is a magic text ('ELF'), so we better have to display it like a string (z). 
+* **unsigned char** is the type that makes up C strings. Here we have got an array of 17 elements.
+* **e_ident** should contains the Magic number: A constant numerical or text value used to identify a file format. In elf, this magic number is a magic text ('ELF'), so we better have to display it like a string (z). 
 
      **[16]z e_ident**
 
