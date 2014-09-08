@@ -26,9 +26,9 @@ To set the offset of a Section use :
 
 #### Examples
 
-* ELF File Format:
+##### ELF File Format:
 
-* elf_header:
+###### elf_header:
 
 ![Struct elf_header](http://i.imgur.com/UlZENRn.png)
 
@@ -37,7 +37,7 @@ To set the offset of a Section use :
 
 ---------
 
-* elf_phdr:
+###### elf_phdr:
 
 ![Struct elf_phdr](http://i.imgur.com/zJmmJ9Z.png)
 
@@ -46,7 +46,7 @@ To set the offset of a Section use :
 
 ---------
 
-* elf_strtab:
+###### elf_strtab:
 
 * **Offset**: `sdb_num_set (bin->kv, "elf_strtab.offset", bin->strtab_section->sh_offset, 0);`
 * **Size**: `sdb_num_set (bin->kv, "elf_strtab.size", bin->strtab_section->sh_size, 0);`
