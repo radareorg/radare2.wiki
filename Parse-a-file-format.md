@@ -51,7 +51,13 @@
 
      [16]z e_ident
 
-To apply a type with pf
+To set new type in pf just type : `pf [16]z e_ident`
+
+To try that new type and parse an elf :
+
+1. Open an elf file: `r2 /bin/ls`
+2. Do not forget to set the type : `pf [16]z e_ident`
+3. Run stored format at offset 0 of the elf file : `pf.elf_header @ 0`
 
 The next element is **e_type** which an **Elf32_Half**, in the same .h we can see that this type is in fact a **uint16_t** or **unsigned short int** => **w** in pf format
 If we combine both:
