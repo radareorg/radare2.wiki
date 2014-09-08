@@ -1,0 +1,112 @@
+/!\ In Progress
+
+
+### Usage of pf
+
+    Usage: pf[.key[.field[=value]]|[ val]]|[times][ [size] format] [arg0 arg1 ...]
+    Examples:
+     pf 10xiz pointer length string
+     pf {array_size}b @ array_base
+     pf [4]w[7]i     # like pf w..i... pf.             # list all formats
+     pf.obj xxdz prev next size name
+     pf.obj          # run stored format
+     pf.obj.name     # show string inside object
+     pf.obj.size=33  # set new size
+    Format chars:
+     e - temporally swap endian
+     f - float value (4 bytes)
+     c - char (signed byte)
+     b - byte (unsigned)
+     B - show 10 first bytes of buffer
+     X - show n hexpairs (default n=1) i - %i integer value (4 bytes)
+     w - word (2 bytes unsigned short in hex)
+     q - quadword (8 bytes)
+     p - pointer reference (2, 4 or 8 bytes)
+     d - 0x%08x hexadecimal value (4 bytes)
+     D - disassemble one opcode
+     o - 0x%08o octal value (4 byte)
+     x - 0x%08x hexadecimal value and flag (fd @ addr)
+     z - \0 terminated string
+     Z - \0 terminated wide string
+     s - 32bit pointer to string (4 bytes)
+     S - 64bit pointer to string (8 bytes)
+     * - next char is pointer (honors asm.bits)
+     + - toggle show flags for each offset
+     : - skip 4 bytes
+     . - skip 1 byte
+
+####pf Exemples
+
+###### elf_header:
+
+![Struct elf_header](http://i.imgur.com/UlZENRn.png)
+
+1. Look at the structure defined in .h or any valuable documentation abou a file format
+2. Convert type in pf symbol equivalent :
+
+    unsigned char e_ident[16];
+
+**unsigned char** is the type that makes up C strings. Here we have got an array of 17 elements.
+**e_ident** should contains the Magic number: A constant numerical or text value used to identify a file format. n elf, this magic number is a magic text ('ELF'), so we better have to display it like a string (z). 
+
+     [16]z e_ident
+
+To apply a type with pf
+
+The next element is **e_type** which an **Elf32_Half**, in the same .h we can see that this type is in fact a **uint16_t** or **unsigned short int** => **w** in pf format
+If we combine both:
+
+    [16]zw e_ident e_type
+
+### Set Offset
+
+To set the offset of a Section use : 
+
+    sdb_num_set (bin->kv, [1], [2], 0);
+
+* [1] : "struct_name.offset"
+* [2] : offset
+
+### Set Size
+
+     sdb_num_set (bin->kv, [1], [2], 0);`
+
+* [1] : "struct_name.size"
+* [2] : size
+
+### Set Format
+
+     sdb_set (bin->kv, [1], [2], 0);
+
+* [1] : "struct_name.format"
+* [2] : "pfformat name_type1 name_type2"
+
+#### Converting structs to pf format
+
+
+#### Examples
+
+##### ELF File Format:
+
+###### elf_header:
+
+![Struct elf_header](http://i.imgur.com/UlZENRn.png)
+
+* **Offset**: `sdb_num_set (bin->kv, "elf_header.offset", 0, 0);`
+* **Format**: `	sdb_set (bin->kv, "elf_header.format", "[16]zwwxxxxxwwwwww" ident type machine version entry phoff shoff flags ehsize phentsize phnum shentsize shnum shstrndx", 0);`
+
+---------
+
+###### elf_phdr:
+
+![Struct elf_phdr](http://i.imgur.com/zJmmJ9Z.png)
+
+* **Offset**: `sdb_num_set (bin->kv, "elf_phdr.offset", bin->ehdr.e_phoff, 0);`
+* **Format**: `sdb_set (bin->kv, "elf_phdr.format", "wxxxwwww type offset vaddr paddr filesz memsz flags align", 0);`
+
+---------
+
+###### elf_strtab:
+
+* **Offset**: `sdb_num_set (bin->kv, "elf_strtab.offset", bin->strtab_section->sh_offset, 0);`
+* **Size**: `sdb_num_set (bin->kv, "elf_strtab.size", bin->strtab_section->sh_size, 0);`
