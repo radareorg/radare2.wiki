@@ -43,6 +43,7 @@ To set the offset of a Section use :
 
 * elf_phdr:
 
+![Struct elf_phdr](http://i.imgur.com/zJmmJ9Z.png)
 
 * **Offset**: `sdb_num_set (bin->kv, "elf_phdr.offset", bin->ehdr.e_phoff, 0);`
 * **Format**: `sdb_set (bin->kv, "elf_phdr.format", "wxxxwwww type offset vaddr paddr filesz memsz flags align", 0);`
