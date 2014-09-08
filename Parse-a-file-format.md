@@ -2,7 +2,12 @@
 
 ### Set Offset
 
-To set the offset of a Section use 
+To set the offset of a Section use : 
+
+    sdb_num_set (bin->kv, [1], [2], 0);
+
+* [1] : "struct_name.offset"
+* [2] : offset
 
 ### Set Size
 
