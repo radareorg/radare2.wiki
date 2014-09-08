@@ -41,28 +41,32 @@
 
 ![Struct elf_header](http://i.imgur.com/UlZENRn.png)
 
+
 1. Look at the structure defined in .h or any valuable documentation abou a file format
 2. Convert type in pf symbol equivalent :
 
-    unsigned char e_ident[16];
+    **unsigned char e_ident[16];**
+
 
 **unsigned char** is the type that makes up C strings. Here we have got an array of 17 elements.
 **e_ident** should contains the Magic number: A constant numerical or text value used to identify a file format. n elf, this magic number is a magic text ('ELF'), so we better have to display it like a string (z). 
 
-     [16]z e_ident
+     **[16]z e_ident**
 
-To set new type in pf just type : `pf [16]z e_ident`
+To set new type in pf just type : `pf.elf_header [16]z e_ident`
 
 To try that new type and parse an elf :
 
 1. Open an elf file: `r2 /bin/ls`
-2. Do not forget to set the type : `pf [16]z e_ident`
+2. Do not forget to set the type : `pf.elf_header [16]z e_ident`
 3. Run stored format at offset 0 of the elf file : `pf.elf_header @ 0`
+
+[[VIDEO](http://asciinema.org/a/12045)]
 
 The next element is **e_type** which an **Elf32_Half**, in the same .h we can see that this type is in fact a **uint16_t** or **unsigned short int** => **w** in pf format
 If we combine both:
 
-    [16]zw e_ident e_type
+    **[16]zw e_ident e_type**
 
 ### Set Offset
 
