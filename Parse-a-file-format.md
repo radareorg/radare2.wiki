@@ -1,5 +1,3 @@
-    libr/bin/format/*/*.h
-
 ### Set Offset
 
 To set the offset of a Section use : 
