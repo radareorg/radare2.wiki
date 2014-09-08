@@ -36,7 +36,6 @@ To set the offset of a Section use :
 * **Offset**: `sdb_num_set (bin->kv, "elf_header.offset", 0, 0);`
 * **Format**: `sdb_set (bin->kv, "elf_header.format", "qqxxxx ident ident2 type machine version entry", 0);`
 
-
 ---------
 
 * elf_phdr:
@@ -46,6 +45,7 @@ To set the offset of a Section use :
 * **Offset**: `sdb_num_set (bin->kv, "elf_phdr.offset", bin->ehdr.e_phoff, 0);`
 * **Format**: `sdb_set (bin->kv, "elf_phdr.format", "wxxxwwww type offset vaddr paddr filesz memsz flags align", 0);`
 
+---------
 
 * elf_strtab:
 
