@@ -65,8 +65,12 @@ The next element is an **Elf32_Half**, in the same `.h` we can see that **Elf32_
 
 If we merge both previous elements we have: **[16]zw e_ident e_type**
 
-
 ----
+
+We can also use pf to write/replace content in a parsed struct.
+For example we can replace the parsed magic number:
+
+
 
 ## Development Related (R2 Source)
 
