@@ -1,7 +1,7 @@
 /!\ In Progress
 
 
-### Usage of pf
+### Usage of pf [[DEMO]](https://asciinema.org/a/12053)
 
     Usage: pf[.key[.field[=value]]|[ val]]|[times][ [size] format] [arg0 arg1 ...]
     Examples:
