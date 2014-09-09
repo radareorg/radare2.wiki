@@ -59,10 +59,14 @@ To try that new type and parse an elf :
 
 [[VIDEO](http://asciinema.org/a/12045)]
 
-The next element is **e_type** which an **Elf32_Half**, in the same .h we can see that this type is in fact a **uint16_t** or **unsigned short int** => **w** in pf format
-If we combine both:
+----
 
-    **[16]zw e_ident e_type**
+The next element is an **Elf32_Half**, in the same `.h` we can see that **Elf32_Half** is a **uint16_t** or  **unsigned short int**, this type is **w** in pf format.
+
+If we merge both previous elements we have: **[16]zw e_ident e_type**
+
+
+----
 
 ## Development Related (R2 Source)
 
