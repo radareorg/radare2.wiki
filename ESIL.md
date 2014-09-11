@@ -206,3 +206,27 @@ We need a way to retrieve the numeric value of 'rip'. This is a very simple exam
 - condition depends on
 - all regs modified (write)
 - all regs accessed (read)
+
+API HOOKS
+=========
+
+It is important for emulation to be able to setup hooks in the parser, so we can extend the parser to implement the analysis without having to write the parser again and again. This is, every time an operation is going to be executed we call a user hook which can be used to determine if rip is changing or if the instruction updates the stack.
+Later, at this level we can split that callback into several ones to have an event based analysis api that may be extended in js like this:
+esil.on('regset', function(){..
+esil.on('syscall', function(){esil.regset('rip'
+
+we have already them. see hook_flag_read() hook_execute() hook_mem_read() ...
+
+return true if you want to override the action taken for a callback. for example. avoid mem reads in a region or mem writes to make all memory read only.
+
+return false or 0 if you want to trace esil expression parsing. aka emulation
+..
+
+Other operations that require bindings to external functionalities to work. In this case r_ref and r_io. This must be defined when initializing the esil vm.
+
+* Io Get/Set
+    Out ax, 44
+    44,ax,:ou
+* Selectors (cs,ds,gs...)
+   Mov eax, ds:[ebp+8]
+   Ebp,8,+,:ds,eax,=
