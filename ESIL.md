@@ -74,6 +74,15 @@ indexOf("LOOP")    ->    is a loop (rep?)
 equalsTo("")       ->    empty string, means: nop (wrong, if we append pc+=x)
 ```
 
+Common operations:
+ * Check dstreg
+ * Check srcreg
+ * Get destinaion
+ * Is jump
+ * Is conditional
+ * Evulate
+ * Is syscall
+
 CPU Flags
 =========
 CPU flags are usually defined as 1 bit registers in the RReg profile. and sometimes under the 'flg' register type.
