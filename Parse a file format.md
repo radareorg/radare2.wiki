@@ -1,5 +1,6 @@
-/!\ In Progress
+### Usage of r2 -nn
 
+You can open the binary with r2 -nn to only load bin structures (like elf/Mach-O structures and so on)
 
 ### Usage of pf [[VIDEO](https://asciinema.org/a/12053)]
 
@@ -68,9 +69,22 @@ If we merge both previous elements we have: **[16]zw e_ident e_type**
 ----
 
 We can also use pf to write/replace content in a parsed struct.
-For example we can replace the parsed magic number:
+For example we can replace the parsed magic number using `=`
+
+    pf.elf_header.e_ident=".ELO..."
 
 
+    [0x00000000]> pf.elf_header.e_ident=".ELO..."
+    Warning: new string is longer than previous one 
+    w ".ELO..." @ 0x00000000
+
+r2 displays the command to type to overwrite the elf magic : `w ".ELO..." @ 0x00000000`
+
+We can also directly prepend the pf command with `.` to write without need of copy/paste the write command.
+
+    .pf.elf_header.e_ident=".ELO..."
+
+[[VIDEO](http://asciinema.org/a/12137)]
 
 ## Development Related (R2 Source)
 
