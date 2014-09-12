@@ -44,7 +44,7 @@
 
 1. Look at the structure defined in .h or any valuable documentation about a file format
 2. Convert each component type in pf symbol equivalent, for example first is **unsigned char e_ident[16];** :    
-    * **unsigned char** is the type that makes up C strings. Here we have got an array of 17 elements.
+    * **unsigned char** is the type that makes up C strings. Here we have got an array of 16 elements.
     * **e_ident** should contains the Magic number: A constant numerical or text value used to identify a file format. In elf, this magic number is a magic text ('ELF'), so we better have to display/parse it like a string (z). 
 
 `[16]z e_ident`
@@ -109,7 +109,7 @@ To set the offset of a Section use :
 ![Struct elf_header](http://i.imgur.com/UlZENRn.png)
 
 * **Offset**: `sdb_num_set (bin->kv, "elf_header.offset", 0, 0);`
-* **Format**: `	sdb_set (bin->kv, "elf_header.format", "[16]zwwxxxxxwwwwww" ident type machine version entry phoff shoff flags ehsize phentsize phnum shentsize shnum shstrndx", 0);`
+* **Format**: `	sdb_set (bin->kv, "elf_header.format", "[16]zwwxxxxxwwwwww ident type machine version entry phoff shoff flags ehsize phentsize phnum shentsize shnum shstrndx", 0);`
 
 ---------
 
