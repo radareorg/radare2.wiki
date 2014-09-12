@@ -12,7 +12,6 @@ radare2 is an opensource, crossplatform reverse engineering framework.
 * [Where to Report Bugs](https://github.com/radare/radare2/issues)
 * [Implementing a new architecture](https://github.com/radare/radare2/wiki/Implementing-a-new-architecture)
 * [Implementing a new format](https://github.com/radare/radare2/wiki/Implementing-a-new-format)
-* [Parsing a file format](https://github.com/radare/radare2/wiki/Parse-a-file-format)
 * [Cherry picking from pull requests](https://github.com/radare/radare2/wiki/CherryPick)
 
 ## Configuration
@@ -33,6 +32,7 @@ radare2 is an opensource, crossplatform reverse engineering framework.
 * [Migration from ida or gdb](wiki/Migration-from-ida-or-gdb)
 * [Bindings](wiki/Bindings)
 * [Visual Mode](wiki/Visual-Mode)
+* [Parsing a file format](https://github.com/radare/radare2/wiki/Parse-a-file-format)
 
 ### [[R1 Book Transcription]]
 
