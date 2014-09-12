@@ -41,36 +41,36 @@ To get `#!python` and much more, just build [radare2-bindings](https://github.co
 |**Edit**       |               |                |
 |rename         |`n`            |`f name = offset`| `dr`            |N/A
 |graph view     |`space`        |`agv`           | `V`              |N/A
-|define as data |`d`            |`Cd [size]`     | `Vdd`            |N/A
-|define as code |`c`            |`C- [size]`     | `Vd-`            |N/A
-|define as undefined|`u`        |`C- [size]`     | `Vd-`            |N/A
-|define as string|`A`             |`Cs [size]`     | ?              |N/A
-|define as struct|`Alt+Q`             |`Cf [size]`     | ?          |N/A
+|define as data |`d`            |`Cd [size]`     | `dd`,`db`,`dw`,`dW`|N/A
+|define as code |`c`            |`C- [size]`     | `d-` or `du`     |N/A
+|define as undefined|`u`        |`C- [size]`     | `d-` or `du`     |N/A
+|define as string|`A`           |`Cs [size]`     | `ds`             |N/A
+|define as struct|`Alt+Q`       |`Cf [size]`     | `dF`             |N/A
 |**Debugger**   |               |                | 
-|Start Process/ Continue execution|`F9`        |`dc`            | `F9` | `r` and `c`
-|Terminate Process|`Ctrl+F2`        |`dk 9`            | ? | `kill`
-|Detach|`?` | `o-` | `detach`
-|step into        |`F7`           |`ds`        | `s` | `n`
-|step into 4 instructions        |?           | `ds 4`       | F7 | `n 4`
-|step over      |`F8`           |`dso`           | `S` | `s`
-|step until a specific address      |?           |`dsu <addr>`           | ? | `s`
-|Run until return      |`Ctrl+F7`           |`dcr`           | ?               | `finish`
-|Run until cursor      |`F4`           |[#249](https://github.com/radare/radare2/issues/249)          | [#249](https://github.com/radare/radare2/issues/249)
-|Show Backtrace     |`?`           |`dbt`           | ?               | `bt`
-|display Register     |On register Windows          |`dr all`           | Shown in Visual mode              | `info registers`
-|display eax     |On register Windows          |`dr?eax`           | Shown in Visual mode               | `info registers eax`
-|display old state of all registers     |?          |`dro`           | ?               | ?
-|display function addr + N     |?          |`afi $$` - display function information of current offset (`$$`)           | ?               | ?
-|display frame state     |?          |`pxw rbp-rsp@rsp`           | ?               | `i f`
-|How to step until condition is true     |?          |`dsi`           | ?               | ?
-|Update a register value     |?          |`dr rip=0x456`           | ?               | `set $rip=0x456`
-|**Breakpoints**   |               |                |
-|Breakpoint list |`Ctrl+Alt+B`           |`db`   | ?               | `info breakpoints`
+|Start Process/ Continue execution|`F9`    |`dc` | `F9`             | `r` and `c`
+|Terminate Process|`Ctrl+F2`    |`dk 9`          | ?                | `kill`
+|Detach         |`?`            | `o-`           | ?                | `detach`
+|step into      |`F7`           |`ds`            | `s`              | `n`
+|step into 4 instructions | ?   | `ds 4`         | F7               | `n 4`
+|step over      |`F8`           |`dso`           | `S`              | `s`
+|step until a specific address|?|`dsu <addr>`    | ?                | `s`
+|Run until return|`Ctrl+F7`     |`dcr`           | ?                | `finish`
+|Run until cursor|`F4`          |[#249](https://github.com/radare/radare2/issues/249)| [#249](https://github.com/radare/radare2/issues/249) | N/A
+|Show Backtrace |`?`            |`dbt`           | ?                | `bt`
+|display Register|On register Windows|`dr all`   | Shown in Visual mode | `info registers`
+|display eax    |On register Windows |`dr?eax`   | Shown in Visual mode | `info registers eax`
+|display old state of all registers |? |`dro`    | ?                | ?
+|display function addr + N  |?  |`afi $$` - display function information of current offset (`$$`) | ?               | ?
+|display frame state     |?     |`pxw rbp-rsp@rsp`| ?               | `i f`
+|How to step until condition is true |?  |`dsi`  | ?                | ?
+|Update a register value |?     |`dr rip=0x456`  | ?                | `set $rip=0x456`
+|**Breakpoints**   |            |                |
+|Breakpoint list |`Ctrl+Alt+B`  |`db`            | ?                | `info breakpoints`
 |add breakpoint |`F2`           |`db [offset]`   |`F2`              | `break`
-|**Project Related**   |               |                |
-|open project |           |`Po [file]`   |              |
-|save project |           |`Ps [file]`   |              | 
-|show project informations |           |`Pi [file]`   |              |
+|**Project Related**   |        |                |
+|open project |                 |`Po [file]`     |                  |
+|save project | automatic       |`Ps [file]`     |                  | 
+|show project informations |    |`Pi [file]`     |                  |
 |**Miscellaneous**   |               |                |
 |options        |option menu    |`e?`            | `e`
 |search         |search menu    |`/?`            | Select the zone with the cursor `c` then `/`
