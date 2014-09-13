@@ -46,6 +46,16 @@ esil = r_str_replace (esil, " ", "", R_TRUE);
 ```
 Syscalls are specially handled by '$' at the beginning of the expression. After that char you have an optional numeric value that specifies the number of syscall. The emulator must handle those expressions and 'simulate' the syscalls. (r_esil_syscall)
 
+Order of arguments
+==================
+As discussed on irc, current implementation works like this:
+
+```
+a,b,-      a - b
+a,b,/=     a /= b
+```
+This approach is more readable, but it's less stack-friendly
+
 Special instructions
 ====================
 NOPs are represented as empty strings. Unknown or invalid instructions
