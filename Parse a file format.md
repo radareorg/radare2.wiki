@@ -1,7 +1,3 @@
-### Usage of r2 -nn
-
-You can open the binary with r2 -nn to only load bin structures (like elf/Mach-O structures and so on)
-
 ### Usage of pf [[VIDEO](https://asciinema.org/a/12053)]
 
     Usage: pf[.key[.field[=value]]|[ val]]|[times][ [size] format] [arg0 arg1 ...]
@@ -35,6 +31,9 @@ You can open the binary with r2 -nn to only load bin structures (like elf/Mach-O
      + - toggle show flags for each offset
      : - skip 4 bytes
      . - skip 1 byte
+
+You can open the binary with `r2 -nn` to only load bin structures (like elf/Mach-O structures and so on)
+
 
 ####pf Exemples
 
