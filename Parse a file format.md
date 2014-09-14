@@ -49,7 +49,7 @@ You can open the binary with `r2 -nn` to only load bin structures (like elf/Mach
 
 `[16]z e_ident`
 
-To set this new type in pf just use  : `pf.elf_header [16]z e_ident`
+3. Set this new type in pf just using  : `pf.elf_header [16]z e_ident`
 
 To try that new type and parse an elf :
 
