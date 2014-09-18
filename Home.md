@@ -24,9 +24,9 @@ radare2 is an opensource, crossplatform reverse engineering framework.
 * [R2Pipe API Status](wiki/R2PipeAPI)
 
 ## Documentation
+* [Official website](http://www.radare.org)
 * [Sdb](https://github.com/radare/sdb/wiki)
-* [http://www.radare.org](http://www.radare.org)
-* [Disassembler profiles](wiki/Disassembler-Profiles)
+* [Comparisons](wiki/comarisons)
 * [Usage Examples](wiki/Usage-Examples)
 * [ESIL](wiki/ESIL)
 * [Migration from ida or gdb](wiki/Migration-from-ida-or-gdb)
