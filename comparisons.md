@@ -57,23 +57,25 @@
 
 | Extensibility | radare2 | IDA | Hopper
 ----------------|---------|-----|-------
-|Exposed IL|    yes|    no|     no
-|Open database format|  [yes]( http://github.com/radare/sdb )|    no      no
-|Plugins support|       yes|    yes|    yes
-|Prices and support|    radare2|        IDA     Hopper
-|Free (as in beer)|     yes     between 450€ and 2700€  between 65€ and 125€
-|Free (as in freedom)|  yes     no      no
-|Open bugtracker|       [yes]( https://github.com/radare/radare2/issues )| no | [yes]( http://www.hopperapp.com/bugtracker/ )
-|Professional|customers|support|        no|     yes     yes
+|Exposed IL           |    yes|    no|     no
+|Open database format |  [yes]( http://github.com/radare/sdb )|    no      no
+|Plugins support      | yes|    yes|    yes
+
+|Prices and support | radare2 | IDA | Hopper
+--------------------|---------|-----|-------
+|Free (as in beer)  | yes     | between 450€ and 2700€ | between 65€ and 125€
+|Free (as in freedom)|  yes   | no  | no
+|Open bugtracker    | [yes]( https://github.com/radare/radare2/issues )| no | [yes]( http://www.hopperapp.com/bugtracker/ )
+|Professional customers support|        no|     yes|     yes
 
 | Project management | radare2 | IDA | Hopper
 ---------------------|---------|-----|-------
-|Collaborative|work|    wip|    Via plugins |     no
-|Saving and exporting|  yes|    yes     yes
+|Collaborative work  |   wip   | Via plugins | no
+|Saving and exporting|   yes   | yes | yes
 
 |User interface | radare2 | IDA | Hopper
 ----------------|---------|-----|-------
-|CLI|   yes|    yes|    no
-|GUI|   no|     yes|    yes
-|Themes support|        [yes]( https://github.com/radare/radare2/wiki/Colorschemes )|    yes|    yes
+|CLI            |   yes   | yes |  no
+|GUI            |   no    | yes |  yes
+|Themes support |  [yes]( https://github.com/radare/radare2/wiki/Colorschemes )|    yes|    yes
 |Web interface| [wip]( http://cloud.rada.re/ )|    no|     no
