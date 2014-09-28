@@ -1,8 +1,9 @@
-- Searching strings
-- Searching a specific instruction
-- Searching for relative addressing
-- Searching xrefs
-- Searching string in functions
+- Search strings
+- Search executable sections
+- Search a specific instruction
+- Search for relative addressing
+- Search xrefs
+- Search string in functions
 - Debugging session
 - Modifying files
 - Using the visual mode
@@ -16,7 +17,7 @@
 - I get a "random" exitcode when exiting r2
 - shift the code to the right and avoid misprint of jmp info
 
-**Searching strings**
+**Search strings**
 
 ```
 $ r2 /bin/ls
@@ -31,7 +32,16 @@ Synopsis
 |Usage: /[amx/] [arg]
 ```
 
-**Searching a specific instruction**
+**Search executable sections**
+```
+[0x004004a0]> pd~rwx
+   ;      [12] va=0x004004a0 pa=0x000004a0 sz=434 vsz=434 rwx=-r-x .text
+|           ;  [13] va=0x00400654 pa=0x00000654 sz=9 vsz=9 rwx=-r-x .fini
+|           ;  [15] va=0x004006a4 pa=0x000006a4 sz=60 vsz=60 rwx=-r-- .eh_frame_hdr
+   ;      [16] va=0x004006e0 pa=0x000006e0 sz=276 vsz=276 rwx=-r-- .eh_frame
+```
+
+**Search a specific instruction**
 ```
 /c xor r  # match rdx,rdi
 f hit_0 @ 0x00400088   # 3: xor rdx, rbx
@@ -42,7 +52,7 @@ f hit_0 @ 0x00400082   # 2: cpuid
 
 To see the full listing pdf is your friend.
 
-**Searching for relative addressing**
+**Search for relative addressing**
 
 ```
 echo 'pid~rip' | r2 -qn ./nn 
