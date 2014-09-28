@@ -35,10 +35,10 @@ Synopsis
 **Search executable sections**
 ```
 [0x004004a0]> pd~rwx
-   ;      [12] va=0x004004a0 pa=0x000004a0 sz=434 vsz=434 rwx=-r-x .text
-|           ;  [13] va=0x00400654 pa=0x00000654 sz=9 vsz=9 rwx=-r-x .fini
-|           ;  [15] va=0x004006a4 pa=0x000006a4 sz=60 vsz=60 rwx=-r-- .eh_frame_hdr
-   ;      [16] va=0x004006e0 pa=0x000006e0 sz=276 vsz=276 rwx=-r-- .eh_frame
+;      [12] va=0x004004a0 pa=0x000004a0 sz=434 vsz=434 rwx=-r-x .text
+|   ;  [13] va=0x00400654 pa=0x00000654 sz=9 vsz=9 rwx=-r-x .fini
+|  ;  [15] va=0x004006a4 pa=0x000006a4 sz=60 vsz=60 rwx=-r-- .eh_frame_hdr
+   ;  [16] va=0x004006e0 pa=0x000006e0 sz=276 vsz=276 rwx=-r-- .eh_frame
 ```
 
 **Search a specific instruction**
