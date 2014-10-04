@@ -9,6 +9,10 @@
 
 `[0x7fff6ad90028]> o-225` - close fd=225 (listed in `o~[1]:0`)
 
+## How to set args/environnement variable/load a specific libraries for the debugging session of radare
+
+Use `rarun2` (`preload=/lib/libfoo.so`, `arg2=hello`, `setenv=FOO=BAR` ...) see `rarun2 -h` / `man rarun2`
+
 ## How to script radare2 ?
 
 `r2 -i <scriptfile> ...` - run a script after loading the file => [[video](http://asciinema.org/a/12020)]
