@@ -11,7 +11,7 @@
 
 ## How to set args/environnement variable/load a specific libraries for the debugging session of radare
 
-Use `rarun2` (`preload=/lib/libfoo.so`, `arg2=hello`, `setenv=FOO=BAR` ...) see `rarun2 -h` / `man rarun2`
+Use `rarun2` (`libpath=$PWD:/tmp/lib`, `arg2=hello`, `setenv=FOO=BAR` ...) see `rarun2 -h` / `man rarun2`
 
 ## How to script radare2 ?
 
