@@ -34,6 +34,34 @@
 
 You can open the binary with `r2 -nn` to only load bin structures (like elf/Mach-O structures and so on)
 
+Some formats are already parsed, type `pf.` to get the list of all structures already parsed then apply the wanted structure on the desired offset. (some offset are also already implemented like elf_header which point to the elf_header beginning of the struct).
+
+    [0x00000000]> pf.
+
+    pf.elf_header [16]z[2]E[2]Exxxxxwwwwww ident (elf_type)type (elf_machine)machine version entry phoff shoff flags ehsize phentsize phnum shentsize shnum shstrndx
+    pf.elf_phdr wxxxwwww type offset vaddr paddr filesz memsz flags align
+
+    [0x00000000]> pf.elf_header @ elf_header
+
+                   ident : 0x00000000 = .ELF...
+          (elf_type)type : 0x00000010 [
+     type (enum) = 0x2 ; ET_EXEC,
+    ]
+    (elf_machine)machine : 0x00000012 [
+     machine (enum) = 0x3e ; EM_X86_64,
+    ]
+                 version : 0x00000014 = 0x00000001
+                   entry : 0x00000018 = 0x00404890
+                   phoff : 0x0000001c = 0x00000000
+                   shoff : 0x00000020 = 0x00000040
+                   flags : 0x00000024 = 0x00000000
+                  ehsize : 0x00000028 = 0xa700
+               phentsize : 0x0000002a = 0x0001
+                   phnum : 0x0000002c = 0x0000
+               shentsize : 0x0000002e = 0x0000
+                   shnum : 0x00000030 = 0x0000
+                shstrndx : 0x00000032 = 0x0000
+
 
 ####pf Exemples
 
