@@ -32,6 +32,8 @@
      : - skip 4 bytes
      . - skip 1 byte
 
+####pf Basic Usage
+
 You can open the binary with `r2 -nn` to only load bin structures (like elf/Mach-O structures and so on)
 
 Some formats are already parsed, type `pf.` to get the list of all structures already parsed then apply the wanted structure on the desired offset. (some offset are also already implemented like elf_header which point to the elf_header beginning of the struct).
