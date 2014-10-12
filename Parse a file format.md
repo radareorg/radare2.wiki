@@ -32,7 +32,7 @@
      : - skip 4 bytes
      . - skip 1 byte
 
-####pf Basic Usage
+####pf Basic Usage: Use predefined structs
 
 You can open the binary with `r2 -nn` to only load bin structures (like elf/Mach-O structures and so on)
 
