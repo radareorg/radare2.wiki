@@ -65,7 +65,7 @@ Some formats are already parsed, type `pf.` to get the list of all structures al
                 shstrndx : 0x00000032 = 0x0000
 
 
-####pf Exemples
+####pf Basic Usage: Create new Structs
 
 ###### elf_header:
 
