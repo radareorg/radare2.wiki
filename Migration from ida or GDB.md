@@ -30,7 +30,7 @@ To get `#!python` and much more, just build [radare2-bindings](https://github.co
 | ------------- | ------------- |----------------|------------------|-----|
 |**Navigation** |               |                |
 |xref to        |`x`            |`axt`           | `x`              |N/A
-|xref from      |`ctrl + j`     |`axt`           | `X`              |N/A
+|xref from      |`ctrl + j`     |`axf`           | `X`              |N/A
 |xref to graph  |?              |`agt [offset]`  | ?                |N/A
 |xref from graph|?              |`agf [offset]`  | ?                |N/A
 |list functions |`alt + 1`      |`afl;is`        | `t`              |N/A
