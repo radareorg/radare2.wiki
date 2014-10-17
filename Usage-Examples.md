@@ -182,7 +182,7 @@ For commands that have quotes in the command, perform quoting like:
 
     [0x000002af]> fr fcn.004024f6 lol
 
-**Rename Function**
+**List Functions**
 
     [0x00400440]> afl
     0x00400440  42  1  sym._start
