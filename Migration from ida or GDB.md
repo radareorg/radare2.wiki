@@ -43,7 +43,7 @@ To get `#!python` and much more, just build [radare2-bindings](https://github.co
 |redo seek      |`ctrl+enter`   |`s+`            | `U`              |N/A
 |show graph     |`space`        |`agv`           | `V`              |N/A
 |**Edit**       |               |                |
-|rename         |`n`            |`f name = offset`| `dr`            |N/A
+|rename         |`n`            |`afn`| `dr`            |N/A
 |graph view     |`space`        |`agv`           | `V`              |N/A
 |define as data |`d`            |`Cd [size]`     | `dd`,`db`,`dw`,`dW`|N/A
 |define as code |`c`            |`C- [size]`     | `d-` or `du`     |N/A
