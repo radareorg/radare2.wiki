@@ -97,6 +97,24 @@ If we merge both previous elements we have: **[16]zw e_ident e_type**
 
 ----
 
+######Nested structures
+Once you have created a format, you can include it in an other one to make nested structures.
+Imagine you create a pixel format like this: **pf.pixel bbb red green blue**
+
+You can now include this pixel in a row structure containing 32 pixel for a 32p width picture:
+**pf.row [32]? (pixel)example_name**
+
+The same way you can define a header format, and a global image format containing first the header, and then all the row you need: **pf.image ?[42]? (header)my_header (row)my_rows**
+
+----
+
+Still with nested structure, we can also make format to display linked list or other complex data structures. You define a format containing a pointer to itself: **pf.elem i*? data (elem)next**. Running that format will print it until finding a null pointer.
+
+![Linked list](http://www.libskia.so/pub/r2%20linked%20list.png)
+
+----
+####pf to write content
+
 We can also use pf to write/replace content in a parsed struct.
 For example we can replace the parsed magic number using `=`
 
