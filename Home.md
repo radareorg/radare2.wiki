@@ -33,6 +33,7 @@ radare2 is an opensource, crossplatform reverse engineering framework.
 * [Bindings](wiki/Bindings)
 * [Visual Mode](wiki/Visual-Mode)
 * [Parsing a file format](https://github.com/radare/radare2/wiki/Parse-a-file-format)
+* [Eval Variable]
 
 ### [[R1 Book Transcription]]
 
