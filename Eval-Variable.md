@@ -1,4 +1,8 @@
-TODO:
+# Set/Unset variable
+
+# Config file
+
+# Variable configurator
 
 # ANAL
 
