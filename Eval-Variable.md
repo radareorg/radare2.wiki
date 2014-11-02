@@ -2,7 +2,7 @@ TODO:
 
 # ANAL
 
-anal.arch: Specify the anal.arch to use
+              anal.arch: Specify the anal.arch to use
             anal.cpu: Specify the anal.cpu to use
           anal.depth: Max depth at code analysis
          anal.eobjmp: jmp is end of block mode (option)
@@ -15,7 +15,7 @@ anal.arch: Specify the anal.arch to use
 
 # ASM          
 
- asm.arch: Set the arch to be usedd by asm
+            asm.arch: Set the arch to be usedd by asm
             asm.bits: Word size in bits at assembler
            asm.bytes: Display the bytes of each instruction
        asm.bytespace: Separate hex bytes with a whitespace
@@ -255,9 +255,9 @@ anal.arch: Specify the anal.arch to use
 
         search.align: Only catch aligned search hits
         search.chunk: Chunk size for /+ (default size is asm.bits/8
-search.conditionalrop: Use conditional jump, calls and returns for ropsearch too
-   search.contiguous: Accept contiguous/adjacent search hits
-        search.count: Start index number at search hits
+        search.conditionalrop: Use conditional jump, calls and returns for ropsearch too
+     search.contiguous: Accept contiguous/adjacent search hits
+          search.count: Start index number at search hits
      search.distance: Search string distance
         search.flags: If enabled all search results are flagged, else just printed r2 commands
          search.from: Search start address
