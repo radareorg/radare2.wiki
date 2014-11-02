@@ -4,6 +4,12 @@
 
 # Variable configurator
 
+# Eval Variable in R2 source code
+
+## Create an Eval Variable
+
+## Get/Set value
+
 # ANAL
 
 * [anal.arch: Specify the anal.arch to use](http://radare.tv/a/20)
