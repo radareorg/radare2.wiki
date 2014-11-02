@@ -6,8 +6,10 @@
 
 # ANAL
 
-              anal.arch: Specify the anal.arch to use
-            anal.cpu: Specify the anal.cpu to use
+* [anal.arch: Specify the anal.arch to use](http://radare.tv/a/20)
+            
+
+           anal.cpu: Specify the anal.cpu to use
           anal.depth: Max depth at code analysis
          anal.eobjmp: jmp is end of block mode (option)
            anal.esil: Use the new ESIL code analysis
