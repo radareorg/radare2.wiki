@@ -1,6 +1,8 @@
 TODO:
 
-           anal.arch: Specify the anal.arch to use
+# ANAL
+
+anal.arch: Specify the anal.arch to use
             anal.cpu: Specify the anal.cpu to use
           anal.depth: Max depth at code analysis
          anal.eobjmp: jmp is end of block mode (option)
@@ -10,7 +12,10 @@ TODO:
         anal.prelude: Specify an hexpair to find preludes in code
        anal.ptrdepth: Maximum number of nested pointers to follow in analysis
           anal.split: Split functions into basic blocks in analysis.
-            asm.arch: Set the arch to be usedd by asm
+
+# ASM          
+
+ asm.arch: Set the arch to be usedd by asm
             asm.bits: Word size in bits at assembler
            asm.bytes: Display the bytes of each instruction
        asm.bytespace: Separate hex bytes with a whitespace
@@ -53,6 +58,9 @@ TODO:
            asm.ucase: Use uppercase syntax at disassembly
           asm.varsub: Substitute variables in disassembly
            asm.xrefs: Show xrefs in disassembly
+
+# BIN
+
            bin.baddr: Base address where the bin isn loaded
         bin.demangle: Import demangled symbols from RBin
            bin.dwarf: Load dwarf information on startup if available
@@ -61,6 +69,9 @@ TODO:
           bin.minstr: Minimum string length for r_bin
           bin.rawstr: Load strings from raw binaries
          bin.strings: Load strings from rbin on startup
+
+# CFG
+
        cfg.bigendian: Use little (false) or big (true) endiannes
          cfg.datefmt: Date format (%d:%m:%Y %H:%M:%S %z)
            cfg.debug: set/unset the debugger mode
@@ -71,7 +82,10 @@ TODO:
          cfg.sandbox: Sandbox mode disables systems and open on upper directories
             cfg.user: Set current username/pid
            cfg.wseek: Seek after write
-              cmd.bp: Command to executed every breakpoint hit
+
+# CMD
+ 
+             cmd.bp: Command to executed every breakpoint hit
          cmd.cprompt: Column visual prompt commands
            cmd.depth: Maximum command depth
          cmd.gprompt: Graph visual prompt commands
@@ -84,7 +98,10 @@ TODO:
           cmd.visual: Replace current print mode
          cmd.vprompt: Visual prompt commands
            cmd.xterm: xterm command to spawn with V@
-         dbg.backend: Select the debugger backend
+
+# DBG 
+
+        dbg.backend: Select the debugger backend
              dbg.bep: break on entrypoint (loader, entry, constructor, main)
           dbg.bpsize: Specify size of software breakpoints
            dbg.clone: Stop execution if new thread is created
@@ -97,15 +114,27 @@ TODO:
          dbg.threads: Stop all threads when debugger breaks (see dbg.forks)
            dbg.trace: Trace program execution (see asm.trace)
        dbg.trace.tag: Set trace tag
+
+# DIFF
+
            diff.from: Set source diffing address for px (uses cc command)
              diff.to: Set destination diffing address for px (uses cc command)
-           dir.magic: Path to r_magic files
+      
+# DIR
+
+     dir.magic: Path to r_magic files
          dir.plugins: Path to plugin files to be loaded at startup
         dir.projects: Default path for projects
           dir.source: Path to find source files
            dir.types: Default path to look for cparse type files
+
+# ESIL
+
           esil.romem: If set to true memory cannot be writen from esil
           esil.stats: Statistics from esil emulation stored in sdb
+
+# FILE
+
         file.analyze: Analyze file on load. Same as r2 -c aa ..
            file.desc: User defined file description. Used by projects
       file.loadalign: Alignment of load addresses
@@ -118,14 +147,27 @@ TODO:
         file.project: Name of current project
            file.sha1: sha1 hash of current file
            file.type: Type of current file
+
+
+# FS
+
              fs.view: Set visibility options for filesystems
+
+# GRAPH
+
           graph.font: Font to be used by the dot graphs
         graph.offset: Show offsets in graphs
            graph.web: Display graph in web browser (VV)
+
+# HEX
+
             hex.cols: Configure the number of columns in hexdump
           hex.flagsz: if != 0 overrides the flag size in pxa
            hex.pairs: Show bytes paired in 'px' hexdump
           hex.stride: Define the line stride in hexdump (default is 0)
+
+# HTTP
+
           http.allow: http firewall. only accept clients from the comma separated IP list
         http.browser: command to open http urls
         http.dirlist: Enable directory listing
@@ -139,7 +181,13 @@ TODO:
          http.upload: Dnable file POST uploads in /up/<filename>
          http.uproot: Path to store uploaded files
             http.uri: Base uri to remote host proxy host
+
+# HUD
+
             hud.path: Set a custom path for the HUD file
+
+# IO
+
            io.autofd: change fd when opening new file automatically
            io.buffer: Load and use buffer cache if enabled
       io.buffer.from: Lower address of buffered cache
@@ -150,6 +198,9 @@ TODO:
               io.raw: Enable to ignore maps/sections and use raw io
                io.va: If enabled virtual address layout can be used
           io.zeromap: Double map the last opened file to address zero
+
+# KEY
+
               key.f1: Run this when F1 key is pressed in visual mode
              key.f10: Run this when F10 key is pressed in visual mode
              key.f11: Run this when F11 key is pressed in visual mode
@@ -162,8 +213,17 @@ TODO:
               key.f7: Run this when F7 key is pressed in visual mode
               key.f8: Run this when F8 key is pressed in visual mode
               key.f9: Run this when F9 key is pressed in visual mode
+
+# MAGIC
+
          magic.depth: Recursivity depth in magic description strings
+
+# RAP
+
             rap.loop: Run rap as a forever-listening daemon
+
+# SCR
+
            scr.color: Enable/Disable colors
         scr.colorops: Colorize in numbers/registers in opcodes
          scr.columns: Set the columns number
@@ -190,6 +250,9 @@ TODO:
        scr.truecolor: Manage color palette (0: ansi 16, 1: 256, 2: 16M)
             scr.utf8: Show UTF-8 characters instead of ANSI
            scr.wheel: Enable the use of mouse wheel in visual mode
+
+# SEARCH
+
         search.align: Only catch aligned search hits
         search.chunk: Chunk size for /+ (default size is asm.bits/8
 search.conditionalrop: Use conditional jump, calls and returns for ropsearch too
@@ -204,10 +267,16 @@ search.conditionalrop: Use conditional jump, calls and returns for ropsearch too
        search.roplen: Maximum number of instructions for a ROP Gadget
          search.show: Show search results while found (disable if lot of hits)
            search.to: Search end address
+
+# STACK
+
       stack.anotated: Show anotated hexdump in visual debug
          stack.bytes: Show bytes instead of values in stack
          stack.delta: Define a delta for the stack dump
           stack.size: Define size of anotated hexdump in visual debug
+
+# ZOOM
+
            zoom.byte: Zoom callback to calculate each byte (See pz? for help)
            zoom.from: Zoom start address
           zoom.maxsz: Zoom max size of block
