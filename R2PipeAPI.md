@@ -7,7 +7,7 @@ The r2pipe api was initially designed for NodeJS in order to support reusing the
 ```
          pipe async http tcp rap
 nodejs    x     x    x    x   -
-python    x     -    -    -   x
+python    x     -    x    x   x
 golang    x     -    -    -   -
 ruby      -     -    -    -   -
 perl      -     -    -    -   -
