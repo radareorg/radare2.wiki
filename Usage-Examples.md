@@ -192,8 +192,7 @@ For commands that have quotes in the command, perform quoting like:
 
 **Equivalent of hitting "x" in Hopper or IDA?**
 
-    pd 1@str.StringFlag will display the xrefs,
-    'k' to access 'ar' (anal refs) database.
+    axt @str.StringFlag will display the xrefs,
 
 **I get a "random" exitcode when exiting r2**
 
