@@ -63,4 +63,3 @@ All stuff related to Tests should be addressed on the [radare2-regressions Repos
 
 * [Testsuite/radare2-regressions](https://github.com/radare/radare2-regressions/wiki/Writing-tests)
 * [Blackbox Testing/SimpleFuzzing](https://github.com/radare/radare2-regressions/wiki/Crashing-r2-for-fun)
-* [A day without Segfault] (https://github.com/radare/radare2-regressions/wiki/A-day-without-Segfault)
