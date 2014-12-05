@@ -182,6 +182,10 @@ For commands that have quotes in the command, perform quoting like:
 
     [0x000002af]> fr fcn.004024f6 lol
 
+To modify the name of the functions shown in calls you can use:
+
+    [0x000002af]> afn lol 0x004024f6
+
 **List Functions**
 
     [0x00400440]> afl
