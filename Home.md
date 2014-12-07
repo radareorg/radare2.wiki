@@ -18,7 +18,7 @@ radare2 is an opensource, crossplatform reverse engineering framework.
 * [Colorschemes](https://github.com/radare/radare2/wiki/Colorschemes)
 
 ## Cheatsheet
-* [https://pad.nopcode.org/p/r2cs](https://pad.nopcode.org/p/r2cs)
+* [https://github.com/pwntester/cheatsheets/blob/master/radare2.md](https://github.com/pwntester/cheatsheets/blob/master/radare2.md)
 
 ## Bindings
 * [R2Pipe API Status](wiki/R2PipeAPI)
