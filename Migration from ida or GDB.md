@@ -23,6 +23,10 @@ Use `rarun2` (`libpath=$PWD:/tmp/lib`, `arg2=hello`, `setenv=FOO=BAR` ...) see `
 
 To get `#!python` and much more, just build [radare2-bindings](https://github.com/radare/radare2-bindings)
 
+## How to list Source code as in gdb list ?
+
+CL TODO, see [#1783](https://github.com/radare/radare2/issues/1783)
+
 
 # shortcuts
 
