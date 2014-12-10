@@ -8,32 +8,32 @@ cd doc ; docker build .
 Windows and OSX users must use boot2docker
 
 ```
-$ boot2docker init
-$ boot2docker start
- (.. wait a bit ..)
- (.. copy paste the environment variables ..)
+boot2docker init
+boot2docker start
+$(boot2docker shellinit)
 ```
 
 For everyone; Build docker image with:
 ```
-$ docker build .
+cd radare2/doc
+docker build .
 ```
 Run the docker image:
 ```
-$ docker images
-$ export DOCKER_IMAGE_ID= docker images | awk '{print $3}'|head -n2 | tail -n1`
-$ docker -ti ${DOCKER_IMAGE_ID} bash
+docker images
+export DOCKER_IMAGE_ID= docker images | awk '{print $3}'|head -n2 | tail -n1`
+docker -ti ${DOCKER_IMAGE_ID} bash
 ```
 Once you quit the bash session get the container id with:
 ```
-$ docker ps -a | grep bash
+docker ps -a | grep bash
 ```
 To get into that shell again just type:
 ```
-$ docker start -ai <containedid>
+docker start -ai <containedid>
 ```
 To share those images:
 ```
-$ docker export <containerid> | xz > container.xz
-$ xz -d < container.xz | docker import -
+docker export <containerid> | xz > container.xz
+xz -d < container.xz | docker import -
 ```
