@@ -30,8 +30,7 @@ $ docker ps -a | grep bash
 ```
 To get into that shell again just type:
 ```
-$ docker start <containedid>
-$ docker attach <containedid>
+$ docker start -ai <containedid>
 ```
 To share those images:
 ```
