@@ -1,5 +1,7 @@
 Rasm2 uses r_asm to assemble and disassemble files or hexpair strings.
 
+WARNING: Bear in mind that the assemblers are usually not in sync with the disassemblers, and the default for x86 is `x86.nz` which is a handwritten one which aims to support intel-syntax only for 32 and 64bits. If you have any problem assembling some instructions with the default plugin try with x86.olly or x86.as or x86.nasm. And don't forget to report those instructions to be added into x86.nz.
+
 Get help : `rasm2 -h` or `man rasm2`
 
 ### Available architectures
