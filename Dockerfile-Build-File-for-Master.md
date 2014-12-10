@@ -2,42 +2,38 @@
 
 To build your own radare2 docker image, cat the code below into a Dockerfile (radare2.docker), and run the following command:
 ```
-docker build - < radare2.docker
+cd doc ; docker build .
 ```
 
-After the image completes it's build, perform the following command to run it:
+Windows and OSX users must use boot2docker
+
 ```
-docker  <image_id> -t -i  /bin/bash
+$ boot2docker init
+$ boot2docker start
+ (.. wait a bit ..)
+ (.. copy paste the environment variables ..)
+
+For everyone; Build docker image with:
 ```
-
-**radare2.docker**:
+$ docker build .
 ```
-# using phusion/baseimage as base image. 
-FROM phusion/baseimage:0.9.9
-
-# Set correct environment variables.
-ENV HOME /root
-
-# Regenerate SSH host keys. baseimage-docker does not contain any
-RUN /etc/my_init.d/00_regen_ssh_host_keys.sh
-
-# Use baseimage-docker's init system.
-CMD ["/sbin/my_init"]
-
-# create code directory
-RUN mkdir /opt/code/
-# install packages required to compile vala and radare2
-RUN apt-get update
-RUN apt-get install -y software-properties-common python-all-dev wget
-RUN apt-get install -y swig flex bison git gcc g++ make pkg-config glib-2.0
-RUN apt-get install -y python-gobject-dev
-
-# compile vala
-RUN cd /opt/code; wget http://download.gnome.org/sources/vala/0.24/vala-0.24.0.tar.xz; tar -Jxf vala-0.24.0.tar.xz
-RUN cd /opt/code/vala-0.24.0; ./configure --prefix=/usr ; make && make install
-# compile radare
-RUN cd /opt/code; git clone https://github.com/radare/radare2.git; cd radare2; ./sys/all.sh
-
-# Clean up APT when done.
-RUN apt-get clean && rm -rf /var/lib/apt/lists/* /tmp/* /var/tmp/*
+Run the docker image:
+```
+$ docker images
+$ export DOCKER_IMAGE_ID= docker images | awk '{print $3}'|head -n2 | tail -n1`
+$ docker -ti ${DOCKER_IMAGE_ID} bash
+```
+Once you quit the bash session get the container id with:
+```
+$ docker ps -a | grep bash
+```
+To get into that shell again just type:
+```
+$ docker start <containedid>
+$ docker attach <containedid>
+```
+To share those images:
+```
+$ docker export <containerid> | xz > container.xz
+$ xz -d < container.xz | docker import -
 ```
