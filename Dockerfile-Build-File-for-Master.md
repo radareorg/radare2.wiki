@@ -12,6 +12,7 @@ $ boot2docker init
 $ boot2docker start
  (.. wait a bit ..)
  (.. copy paste the environment variables ..)
+```
 
 For everyone; Build docker image with:
 ```
