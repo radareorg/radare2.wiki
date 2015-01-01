@@ -181,6 +181,12 @@ https://github.com/radare/radare2/commit/933dc0ef6ddfe44c88bbb261165bf8f8b531476
 Implement RAnal plugin:
 https://github.com/radare/radare2/commit/ad430f0d52fbe933e0830c49ee607e9b0e4ac8f2
 
+## Write a disassembler plugin with another programming language
+
+* [Javascript](https://github.com/radare/radare2-bindings/blob/master/libr/lang/p/dukasm.js)
+
+More examples to come...
+
 ## More to come..
 
 The next logic step would be to implement and analysis plugin.
