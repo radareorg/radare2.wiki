@@ -193,6 +193,7 @@ The next logic step would be to implement and analysis plugin.
 
 ...
 
+* Related article: http://radare.today/extending-r2-with-new-plugins/
 
 Some commits related to "Implementing a new architecture"
 
