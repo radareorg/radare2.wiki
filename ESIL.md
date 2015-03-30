@@ -32,7 +32,7 @@ movb $0, 0x80480     ->   0,0x80480,=[1]
 ```
 Conditionals are expressed with the '?' char at the begining of the expression. this checks if the rest of the expression is 0 or not and skips the next expression if doesn't matches. % is the prefix for internal vars.
 ```
-cmp eax, 123  ->   eax,123,==,%z,zf,=
+cmp eax, 123  ->   123,eax,==,%z,zf,=
 jz eax        ->   zf,?{,eax,eip,=,}
 ```
 So.. if you want to run more than one expression under a conditional, you'll have to write it 
@@ -51,8 +51,8 @@ Order of arguments
 As discussed on irc, current implementation works like this:
 
 ```
-a,b,-      a - b
-a,b,/=     a /= b
+a,b,-      b - a
+a,b,/=     b /= a
 ```
 This approach is more readable, but it's less stack-friendly
 
