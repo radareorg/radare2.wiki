@@ -41,10 +41,10 @@ $(LIB): $(OBJS)
 	$(CC) $(CFLAGS) $(LDFLAGS) $(OBJS) -o $(LIB)
 
 install:
-	cp -f mycpu.dylib $(R2_PLUGIN_PATH)
+	cp -f mycpu.$(SO_EXT) $(R2_PLUGIN_PATH)
 
 uninstall:
-	rm -f $(R2_PLUGIN_PATH)/mycpu.dylib
+	rm -f $(R2_PLUGIN_PATH)/mycpu.$(SO_EXT)
 ```
 ```
 $ cat mycpu.c
