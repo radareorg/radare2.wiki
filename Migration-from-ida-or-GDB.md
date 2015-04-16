@@ -9,6 +9,9 @@
 
 `[0x7fff6ad90028]> o-225` - close fd=225 (listed in `o~[1]:0`)
 
+`r2 gdb://localhost:1234` - attach to gdbserver
+
+
 ## How to set args/environnement variable/load a specific libraries for the debugging session of radare
 
 Use `rarun2` (`libpath=$PWD:/tmp/lib`, `arg2=hello`, `setenv=FOO=BAR` ...) see `rarun2 -h` / `man rarun2`
