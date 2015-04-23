@@ -75,6 +75,7 @@ static const char *ops[OPS*2] = {
 	"sys", "i"
 };
 
+//b for byte, l for length
 static int disassemble (RAsm *a, RAsmOp *op, const ut8 *b, int l) {
 	char arg[32];
         int idx = (b[0]&0xf)*2;
