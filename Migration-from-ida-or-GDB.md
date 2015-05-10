@@ -9,7 +9,7 @@
 
 `[0x7fff6ad90028]> o-225` - close fd=225 (listed in `o~[1]:0`)
 
-`r2 gdb://localhost:1234` - attach to gdbserver
+`r2 -D gdb gdb://localhost:1234` - attach to gdbserver
 
 
 ## How to set args/environnement variable/load a specific libraries for the debugging session of radare
