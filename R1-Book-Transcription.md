@@ -10,7 +10,6 @@
 * ~~[Plugins](http://socrates.io/#r2_Plugins)~~
 * [Scripting](http://socrates.io/#r2_Scripting)
 * ~~[Rabin2](https://github.com/Maijin/radare2-book/blob/master/ch11_rabin2.md)~~
-* [Networking](http://socrates.io/#r2_Networking)
 * ~~[Rasm2](https://github.com/Maijin/radare2-book/blob/master/ch14_rasm2.md)~~
 * [Analysis](http://socrates.io/#r2_Analysis)
 * ~~[Rahash2](https://github.com/Maijin/radare2-book/blob/master/ch18_rahash2.md)~~
@@ -26,3 +25,4 @@
 * ~~[Rasc](http://socrates.io/#r2_Rasc)~~
 * ~~[Rsc toolset](http://socrates.io/#r2_Rsc_toolset)~~
 * ~~[Projects](http://socrates.io/#r2_Projects)~~
+* ~~[Networking](http://socrates.io/#r2_Networking)~~
