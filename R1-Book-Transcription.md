@@ -7,7 +7,7 @@
 * ~~[Searching bytes](https://github.com/Maijin/radare2-book/blob/master/ch5_searchbytes.md)~~
 * ~~[Disassembling](http://socrates.io/#r2_Disassembling)~~
 * ~~[Remoting capabilities](http://socrates.io/#r2_Remoting_capabilities)~~
-* [Plugins](http://socrates.io/#r2_Plugins)
+* ~~[Plugins](http://socrates.io/#r2_Plugins)~~
 * [Scripting](http://socrates.io/#r2_Scripting)
 * ~~[Rabin2](https://github.com/Maijin/radare2-book/blob/master/ch11_rabin2.md)~~
 * [Networking](http://socrates.io/#r2_Networking)
