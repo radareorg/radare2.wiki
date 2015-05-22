@@ -22,3 +22,4 @@ See for example :
 * COFF - https://github.com/radare/radare2/pull/645
 * TE - https://github.com/radare/radare2/pull/61
 * Zimgz - https://github.com/radare/radare2/commit/d1351cf836df3e2e63043a6dc728e880316f00eb
+* OMF - https://github.com/radare/radare2/commit/44fd8b2555a0446ea759901a94c06f20566bbc40
