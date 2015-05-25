@@ -205,3 +205,4 @@ Some commits related to "Implementing a new architecture"
 * CR16: https://github.com/radare/radare2/pull/721/ && https://github.com/radare/radare2/pull/726
 * XCore: https://github.com/radare/radare2/commit/bb16d1737ca5a471142f16ccfa7d444d2713a54d
 * Sharp LH5801: https://github.com/neuschaefer/radare2/commit/f4993cca634161ce6f82a64596fce45fe6b818e7
+* MSP430: https://github.com/radare/radare2/pull/1426 
