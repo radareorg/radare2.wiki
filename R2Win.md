@@ -1,4 +1,7 @@
-Windows 
+Windows
+=======
+
+Installation instructions to run radare2 on Windows
 
 Download latest 2.x python:
 
