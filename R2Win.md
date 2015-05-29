@@ -5,7 +5,7 @@ Installation instructions to run radare2 on Windows
 
 Download latest 2.x python:
 
-[https://www.python.org/ftp/python/2.7.10/python-2.7.10.msi])(https://www.python.org/ftp/python/2.7.10/python-2.7.10.msi)
+[https://www.python.org/ftp/python/2.7.10/python-2.7.10.msi](https://www.python.org/ftp/python/2.7.10/python-2.7.10.msi)
 
 Install PIP:
 
