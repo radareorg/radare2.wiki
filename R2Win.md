@@ -12,6 +12,6 @@ Download radare2
 
 [http://radare.org/get/pkg/radare2-w32-0.9.9-git.zip](http://radare.org/get/pkg/radare2-w32-0.9.9-git.zip)
 
-Download 
+Download radare2-python
 
 [http://radare.org/get/pkg/radare2-w32-python-0.9.9.zip](http://radare.org/get/pkg/radare2-w32-python-0.9.9.zip)
