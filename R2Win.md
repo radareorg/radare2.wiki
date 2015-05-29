@@ -19,12 +19,10 @@ Installation instructions to run radare2 on Windows:
 
 * Download radare2-python
 
-[http://radare.org/get/pkg/radare2-w32-python-0.9.9.zip](http://radare.org/get/pkg/radare2-w32-python-0.9.9.zip)
+[http://lolcathost.org/b/radare2-bindings-w32-0.9.9-git.zip](http://lolcathost.org/b/radare2-bindings-w32-0.9.9-git.zip)
 
 * Uncompress, move all the content to your python installation directory, under `Lib\site-packages`, for example:
 
 `C:\Python27\Lib\site-packages\r2\`
-
-* Rename all the `.dll` files to `.pyd` and create an empty `__init__.py` file.
 
 * Test the installation by starting a python shell and typing: `import r2.r_core`
