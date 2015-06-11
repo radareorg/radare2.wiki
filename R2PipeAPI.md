@@ -83,3 +83,17 @@ fn main() {
     r2p.close();
 }
 ```
+
+Ruby
+--
+```ruby
+require 'r2pipe'
+puts 'r2pipe ruby api demo'
+puts '===================='
+r2p = R2Pipe.new '/bin/ls'
+puts r2p.cmd 'pi 5'
+puts r2p.cmd 'pij 1'
+puts r2p.json(r2p.cmd 'pij 1')
+puts r2p.cmd 'px 64'
+r2p.quit
+```
