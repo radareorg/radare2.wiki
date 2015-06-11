@@ -11,6 +11,7 @@ python    x     -    x    x   x
 golang    x     -    -    -   -
 ruby      -     -    -    -   -
 perl      -     -    -    -   -
+rust      x     -    -    -   -
 ```
 
 Examples
@@ -18,7 +19,7 @@ Examples
 
 NodeJS
 ------
-```
+```node
 var r2jsapi = "./r2.js";
 var r2node = require ("./");
 var file = "/bin/ls";
@@ -42,7 +43,7 @@ r2node.launch (file, doSomeStuff);
 
 Go
 --
-```
+```go
 import "github.com/radare/go-r2pipe"
 
 func run(r2p *R2Pipe, cmd string) string {
@@ -57,5 +58,28 @@ func main() {
     r2 := NewR2Pipe("/bin/ls")
     fmt.Println(run ("pi 10"))
     fmt.Println(run ("px 64"))
+}
+```
+
+Rust
+--
+```rust
+#[macro_use]
+extern crate r2pipe;
+use r2pipe::R2Pipe;
+fn main() {
+    // Initialize a new pipe
+    let mut r2p = open_pipe!("/bin/ls").unwrap();
+    
+    // r2p.cmd() to send a command to r2
+    println!("{}", r2p.cmd("?e Hello World"));
+
+    // r2p.cmdj() to send a command and parse the returned JSON
+    let json = r2p.cmdj("ij");
+    println!("{}", json.pretty());
+    println!("ARCH {}", json.find_path(&["bin","arch"]).unwrap());
+
+    // Closed and Done!
+    r2p.close();
 }
 ```
