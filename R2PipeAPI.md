@@ -9,7 +9,7 @@ The r2pipe api was initially designed for NodeJS in order to support reusing the
 nodejs    x     x    x    x   -
 python    x     -    x    x   x
 golang    x     -    -    -   -
-ruby      -     -    -    -   -
+ruby      x     -    -    -   -
 perl      -     -    -    -   -
 rust      x     -    -    -   -
 ```
