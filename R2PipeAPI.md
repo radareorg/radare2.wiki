@@ -97,3 +97,13 @@ puts r2p.json(r2p.cmd 'pij 1')
 puts r2p.cmd 'px 64'
 r2p.quit
 ```
+
+Python
+------
+
+```python
+import r2pipe
+
+r2 = r2pipe.open("/bin/ls")
+print(r2.cmd("pd 10"))
+```
