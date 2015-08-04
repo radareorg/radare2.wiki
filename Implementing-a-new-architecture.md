@@ -188,6 +188,12 @@ https://github.com/radare/radare2/commit/ad430f0d52fbe933e0830c49ee607e9b0e4ac8f
 
 More examples to come...
 
+## Write a debugger plugin
+
+* Adding the debugger registers profile into the shlr/gdb/src/core.c
+* Adding the registers profile and architecture support in the libr/debug/p/debug_native.c and libr/debug/p/debug_gdb.c
+* Add the code to apply the profiles into the function `r_debug_gdb_attach(RDebug *dbg, int pid)`
+
 ## More to come..
 
 The next logic step would be to implement and analysis plugin.
