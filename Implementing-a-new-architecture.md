@@ -194,6 +194,8 @@ More examples to come...
 * Adding the registers profile and architecture support in the libr/debug/p/debug_native.c and libr/debug/p/debug_gdb.c
 * Add the code to apply the profiles into the function `r_debug_gdb_attach(RDebug *dbg, int pid)`
 
+If you want to add support for the gdb, you can see the register profile in the active gdb session using command `maint print registers`.
+
 ## More to come..
 
 The next logic step would be to implement and analysis plugin.
