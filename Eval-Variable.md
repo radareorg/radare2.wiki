@@ -77,7 +77,7 @@
         bin.demangle: Import demangled symbols from RBin
            bin.dwarf: Load dwarf information on startup if available
            bin.laddr: Set base address for loading binaries ('o')
-          bin.maxstr: Minimum string length for r_bin
+          bin.maxstr: Maximum string length for r_bin
           bin.minstr: Minimum string length for r_bin
           bin.rawstr: Load strings from raw binaries
          bin.strings: Load strings from rbin on startup
