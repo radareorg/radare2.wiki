@@ -216,3 +216,4 @@ Some commits related to "Implementing a new architecture"
 * MSP430: https://github.com/radare/radare2/pull/1426 
 * HP PA-RISC: https://github.com/radare/radare2/commit/f8384feb6ba019b91229adb8fd6e0314b0656f7b
 * V810: https://github.com/radare/radare2/pull/2899
+* TMS320: https://github.com/radare/radare2/pull/596
