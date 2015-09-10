@@ -5,13 +5,15 @@ The r2pipe api was initially designed for NodeJS in order to support reusing the
 * tcp socket (r2 -c)
 
 ```
-         pipe async http tcp rap
-nodejs    x     x    x    x   -
-python    x     -    x    x   x
-golang    x     -    -    -   -
-ruby      x     -    -    -   -
-perl      -     -    -    -   -
-rust      x     -    -    -   -
+         pipe spawn async http tcp rap
+nodejs    x     x     x    x    x   -
+python    x     x     -    x    x   x
+golang    x     x     -    -    -   -
+ruby      x     x     -    -    -   -
+perl      -     -     -    -    -   -
+rust      x     x     -    -    -   -
+erlang    x     x     -    -    -   -
+haskell   x     x     -    x    -   - 
 ```
 
 Examples
@@ -107,4 +109,45 @@ import r2pipe
 r2 = r2pipe.open("/bin/ls")
 print(r2.cmd("pd 10"))
 print(r2.cmd_json("pd 10"))
+```
+
+Erlang
+------
+```
+#!/usr/bin/env escript
+%% -*- erlang -*-
+%%! -smp enable
+
+%% -sname hr
+-mode(compile).
+
+-export([main/1]).
+
+main(_Args) ->
+    %% adding r2pipe to modulepath, set it to your r2pipe_erl location
+    R2pipePATH = filename:dirname(escript:script_name()) ++ "/ebin",
+    true = code:add_pathz(R2pipePATH),
+
+    %% initializing the link with r2
+    H = r2pipe:init(lpipe),
+
+    %% all work goes here
+    io:format("~s", [r2pipe:cmd(H, "i")]).
+```
+
+Haskell
+-------
+```
+import R2pipe
+import qualified Data.ByteString.Lazy as L
+
+showMainFunction ctx = do
+    cmd ctx "s main"
+    L.putStr =<< cmd ctx "pD `fl $$`"
+
+main = do
+    -- Run r2 locally
+    open "/bin/ls" >>= showMainFunction
+    -- Connect to r2 via HTTP (e.g. if "r2 -qc=h /bin/ls" is running)
+    open "http://127.0.0.1:9090" >>= showMainFunction
 ```
