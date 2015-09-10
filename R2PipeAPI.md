@@ -287,7 +287,6 @@ public static int main (string[] args) {
 NewLisp
 -------
 ```lisp
-#!/usr/bin/env newlisp
 (load "r2pipe.lsp")
 (println "pd 3:\n" (r2pipe:cmd "pd 3"))
 (exit)
@@ -295,7 +294,7 @@ NewLisp
 
 Dlang
 -----
-```dlang
+```d
 import std.stdio;
 import r2pipe;
 
