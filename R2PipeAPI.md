@@ -18,6 +18,8 @@ dotnet    x     x     x    x    -   -   -
 java      -     x     -    x    -   -   -
 swift     x     x     x    x    -   -   x
 vala      -     x     x    -    -   -   - 
+newlisp   x     -     -    -    -   -   -
+dlang     x     -     -    -    -   -   x
 ```
 
 Examples
@@ -279,5 +281,30 @@ public static int main (string[] args) {
         });
         loop.run ();
         return 0;
+}
+```
+
+NewLisp
+-------
+```
+#!/usr/bin/env newlisp
+(load "r2pipe.lsp")
+(println "pd 3:\n" (r2pipe:cmd "pd 3"))
+(exit)
+```
+
+Dlang
+-----
+```
+import std.stdio;
+import r2pipe;
+
+void main() {
+       auto r2 = r2pipe.open ();
+       writeln ("Hello "~ r2.cmd("?e World"));
+       writeln ("Hello "~ r2.cmd("?e Works"));
+
+       string uri = r2.cmdj("ij")["core"]["uri"].str;
+       writeln ("Uri: ",uri);
 }
 ```
