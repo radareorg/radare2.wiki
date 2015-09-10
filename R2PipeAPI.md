@@ -8,18 +8,18 @@ The r2pipe api was initially designed for NodeJS in order to support reusing the
          pipe spawn async http tcp rap json
 nodejs    x     x     x    x    x   -   x
 python    x     x     -    x    x   x   x
+swift     x     x     x    x    -   -   x
+dotnet    x     x     x    x    -   -   -
+haskell   x     x     -    x    -   -   x
+java      -     x     -    x    -   -   -
 golang    x     x     -    -    -   -   x
 ruby      x     x     -    -    -   -   x
-perl      x     -     -    -    -   -   -
 rust      x     x     -    -    -   -   x
-erlang    x     x     -    -    -   -   -
-haskell   x     x     -    x    -   -   x
-dotnet    x     x     x    x    -   -   -
-java      -     x     -    x    -   -   -
-swift     x     x     x    x    -   -   x
 vala      -     x     x    -    -   -   - 
+erlang    x     x     -    -    -   -   -
 newlisp   x     -     -    -    -   -   -
 dlang     x     -     -    -    -   -   x
+perl      x     -     -    -    -   -   -
 ```
 
 Examples
