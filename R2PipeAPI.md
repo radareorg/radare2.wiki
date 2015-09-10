@@ -52,6 +52,8 @@ r2node.pipe (file, doSomeStuff);
 r2node.launch (file, doSomeStuff);
 ```
 
+**Full API doc:** https://github.com/radare/radare2-bindings/blob/master/r2pipe/nodejs/README.md
+
 Go
 --
 [go-r2pipe website](https://github.com/radare/go-r2pipe)
