@@ -5,15 +5,19 @@ The r2pipe api was initially designed for NodeJS in order to support reusing the
 * tcp socket (r2 -c)
 
 ```
-         pipe spawn async http tcp rap
-nodejs    x     x     x    x    x   -
-python    x     x     -    x    x   x
-golang    x     x     -    -    -   -
-ruby      x     x     -    -    -   -
-perl      -     -     -    -    -   -
-rust      x     x     -    -    -   -
-erlang    x     x     -    -    -   -
-haskell   x     x     -    x    -   - 
+         pipe spawn async http tcp rap json
+nodejs    x     x     x    x    x   -   x
+python    x     x     -    x    x   x   x
+golang    x     x     -    -    -   -   x
+ruby      x     x     -    -    -   -   x
+perl      x     -     -    -    -   -   -
+rust      x     x     -    -    -   -   x
+erlang    x     x     -    -    -   -   -
+haskell   x     x     -    x    -   -   x
+dotnet    x     x     x    x    -   -   -
+java      -     x     -    x    -   -   -
+swift     x     x     x    x    -   -   x
+vala      -     x     x    -    -   -   - 
 ```
 
 Examples
@@ -111,9 +115,23 @@ print(r2.cmd("pd 10"))
 print(r2.cmd_json("pd 10"))
 ```
 
+Perl
+----
+```
+#!/usr/bin/perl
+
+use R2::Pipe;
+use strict;
+
+my $r = R2::Pipe->new ("/bin/ls");
+print $r->cmd ("pd 5")."\n";
+print $r->cmd ("px 64")."\n";
+$r->quit ();
+```
+
 Erlang
 ------
-```
+```erlang
 #!/usr/bin/env escript
 %% -*- erlang -*-
 %%! -smp enable
@@ -137,7 +155,7 @@ main(_Args) ->
 
 Haskell
 -------
-```
+```haskell
 import R2pipe
 import qualified Data.ByteString.Lazy as L
 
@@ -150,4 +168,116 @@ main = do
     open "/bin/ls" >>= showMainFunction
     -- Connect to r2 via HTTP (e.g. if "r2 -qc=h /bin/ls" is running)
     open "http://127.0.0.1:9090" >>= showMainFunction
+```
+
+Dotnet
+------
+```csharp
+using System;
+using System.Collections.Generic;
+using System.Diagnostics;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using r2pipe;
+
+namespace LocalExample
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+
+#if __MonoCS__
+            using(IR2Pipe pipe = new R2Pipe("/bin/ls"))
+#else
+            using (IR2Pipe pipe = new R2Pipe(@"C:\Windows\notepad.exe", @"C:\radare2\radare2.exe"))
+#endif
+            {
+                Console.WriteLine("Hello r2! " + pipe.RunCommand("?V"));
+
+                Task<string> async = pipe.RunCommandAsync("?V");
+
+                // To use non-blocking async stuff in console applications, you need an async context. Google helps you.
+
+                // calling Result will block ulitmately.
+                Console.WriteLine("Hello async r2!" + async.Result);
+
+                // We can also issue multiple command sequentially, using a QueuedR2Pipe.
+                // Note however that if we supply the pipe to use we must not call dispose on the pipe.
+
+                QueuedR2Pipe qr2 = new QueuedR2Pipe(pipe);
+
+                qr2.Enqueue(new R2Command("x", (string result) => { Console.WriteLine("Result of x:\n {0}", result); }));
+                qr2.Enqueue(new R2Command("pi 10", (string result) => { Console.WriteLine("Result of pi 10:\n {0}", result); }));
+
+                // note that this can also be done asynchronously via qr2.ExecuteCommandsAsync();
+                qr2.ExecuteCommands();
+            }
+        }
+    }
+}
+```
+
+Java
+----
+```java
+import org.radare.r2pipe.R2Pipe;
+
+public class Test {
+        public static void main (String[] args) {
+                try {
+                        R2Pipe r2p = new R2Pipe ("/bin/ls");
+                        //R2Pipe r2p = new R2Pipe ("http://cloud.rada.re/cmd/", true);
+                        System.out.println (r2p.cmd ("pd 10"));
+                        System.out.println (r2p.cmd ("px 32"));
+                        r2p.quit();
+                } catch (Exception e) {
+                        System.err.println (e);
+                }
+        }
+}
+```
+
+Swift
+-----
+```swift
+if let r2p = R2Pipe(url:nil) {
+    r2p.cmd ("?V", closure:{
+        (str:String?) in
+        if let s = str {
+            print ("Version: \(s)");
+            exit (0);
+        } else {
+            debugPrint ("R2PIPE. Error");
+            exit (1);
+        }
+    });
+    NSRunLoop.currentRunLoop().run();
+} else {
+    print ("Needs to run from r2")
+}
+```
+
+Vala
+----
+```vala
+public static int main (string[] args) {
+        MainLoop loop = new MainLoop ();
+        var r2p = new R2Pipe ("/bin/ls");
+        r2p.cmd ("pi 4", (x) => {
+                stdout.printf ("DISASM((%s))\n", x);
+                r2p.cmd ("ie", (x) => {
+                        stdout.printf ("entry((%s))\n", x);
+                        r2p.cmd ("q");
+                });
+        });
+        ChildWatch.add (r2p.child_pid, (pid, status) => {
+                // Triggered when the child indicated by child_pid exits
+                Process.close_pid (pid);
+                loop.quit ();
+        });
+        loop.run ();
+        return 0;
+}
 ```
