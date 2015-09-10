@@ -27,6 +27,9 @@ Examples
 
 NodeJS
 ------
+```
+$ npm install r2pipe
+```
 ```node
 var r2jsapi = "./r2.js";
 var r2node = require ("./");
@@ -51,6 +54,7 @@ r2node.launch (file, doSomeStuff);
 
 Go
 --
+[go-r2pipe website](https://github.com/radare/go-r2pipe)
 ```go
 import "github.com/radare/go-r2pipe"
 
@@ -71,6 +75,12 @@ func main() {
 
 Rust
 --
+```
+$ cat Cargo.toml
+...
+[dependencies]
+r2pipe = "*"
+```
 ```rust
 #[macro_use]
 extern crate r2pipe;
@@ -93,7 +103,10 @@ fn main() {
 ```
 
 Ruby
---
+----
+```
+$ gem install r2pipe
+```
 ```ruby
 require 'r2pipe'
 puts 'r2pipe ruby api demo'
@@ -108,7 +121,9 @@ r2p.quit
 
 Python
 ------
-
+```
+$ pip install r2pipe
+```
 ```python
 import r2pipe
 
