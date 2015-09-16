@@ -20,10 +20,10 @@ $(LIB): $(OBJS)
 	$(CC) $(CFLAGS) $(LDFLAGS) $(OBJS) -o $(LIB)
 
 install:
-	cp -f bin_nes.$(SO_EXT) $(R2_PLUGIN_PATH)
+	cp -f $(NAME).$(SO_EXT) $(R2_PLUGIN_PATH)
 
 uninstall:
-	rm -f $(R2_PLUGIN_PATH)/bin_nes.$(SO_EXT)
+	rm -f $(R2_PLUGIN_PATH)/$(NAME).$(SO_EXT)
  
 ```
 
