@@ -1,6 +1,6 @@
 **Makefile:**
 ```
-NAME=anal_xxxx
+NAME=anal_snes
 R2_PLUGIN_PATH=$(shell r2 -hh|grep LIBR_PLUGINS|awk '{print $$2}')
 CFLAGS=-g -fPIC $(shell pkg-config --cflags r_anal)
 LDFLAGS=-shared $(shell pkg-config --libs r_anal)
@@ -17,12 +17,13 @@ $(LIB): $(OBJS)
 	$(CC) $(CFLAGS) $(LDFLAGS) $(OBJS) -o $(LIB)
 
 install:
-	cp -f anal_xxxx.$(SO_EXT) $(R2_PLUGIN_PATH)
+	cp -f anal_snes.$(SO_EXT) $(R2_PLUGIN_PATH)
 
 uninstall:
-	rm -f $(R2_PLUGIN_PATH)/anal_xxxx.$(SO_EXT)
+	rm -f $(R2_PLUGIN_PATH)/anal_snes.$(SO_EXT)
 ```
 
+**anal_snes.c:**
 ```
 /* radare - LGPL - Copyright 2015 - condret */
 
