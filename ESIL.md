@@ -1,1 +1,0 @@
-See the https://github.com/radare/radare2book/blob/master/esil.md
