@@ -89,6 +89,14 @@ struct r_bin_plugin_t r_bin_plugin_nes = {
 	.info = &info,
 };
 
+#ifndef CORELIB
+struct r_lib_struct_t radare_plugin = {
+	.type = R_LIB_TYPE_BIN,
+	.data = &r_bin_plugin_nes,
+	.version = R2_VERSION
+};
+#endif
+
 ```
 
 
