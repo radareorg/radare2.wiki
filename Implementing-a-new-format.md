@@ -1,6 +1,7 @@
 ### To enable virtual addressing
 
 In `info` add `et->has_va = 1;`
+and `ptr->srwx` with the `R_BIN_SCN_MAP;` attribute
 
 ### Create a folder with file format name in libr/bin/format
 
