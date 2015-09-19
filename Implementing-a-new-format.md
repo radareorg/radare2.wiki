@@ -1,3 +1,7 @@
+### To enable virtual addressing
+
+In `info` add `et->has_va = 1;`
+
 ### Create a folder with file format name in libr/bin/format
 
 **Makefile:**
