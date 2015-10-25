@@ -11,7 +11,9 @@ Setup the PATH environment to point to the radare2 directory or open a cmd.exe i
 Running Python scripts in radare2
 ---------------------------------
 
-Download Python (2 or 3, for 32 or 64 bit, it doesn’t matters): https://www.python.org/downloads/release/python-2710/
+Download Python (2 or 3, for 32 or 64 bit, it doesn’t matters):
+
+* https://www.python.org/downloads/
 
 ```
 > !pip install r2pipe
