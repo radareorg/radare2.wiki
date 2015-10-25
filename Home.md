@@ -26,7 +26,7 @@ radare2 is an opensource, crossplatform reverse engineering framework.
 ## Bindings & Scripting
 * [R2Pipe API Status](wiki/R2PipeAPI)
 * [Windows](wiki/R2Win)
-* [WindowsR2Pipe](wikie/R2PipeW32)
+* [Using R2Pipe with Python and NodeJS on Windows](wiki/R2PipeW32)
 
 ## Documentation
 * [Official website](http://www.radare.org)
