@@ -47,7 +47,7 @@ Download [NodeJS](https://www.nodejs.org) (>=4) (requires python2 if you plan to
 The Windows port of r2pipe.js only supports async methods at the moment.
 
 ```
-> type test.js
+> type index.js
 var r2p = require('r2pipe');
 r2p.open('rax2.exe', function(r2) {
   r2.cmd('pd 3', function(x) {
@@ -64,5 +64,12 @@ You can also invoke nodejs scripts from command like in python:
 ```
 Or directly from the r2 shell:
 ```
+```
+> cat test.js
+require('r2pipe').lpipe(function(r2) {
+  r2.cmd('pd 3', console.log(x));
+});
+```
+
 > . test.js
 ```
