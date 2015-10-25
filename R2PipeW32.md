@@ -42,7 +42,9 @@ print(r2.cmd("pd 3"))
 Running NodeJS scripts in radare2
 ---------------------------------
 
-Download [NodeJS](https://www.nodejs.org) (>=4) (requires python2 if you plan to install syspipe because of node-gyp)
+Download [NodeJS](https://www.nodejs.org) 
+
+* optional syspipe node dependency requires python2 for building
 
 The Windows port of r2pipe.js only supports async methods at the moment.
 
