@@ -70,7 +70,7 @@ Or directly from the r2 shell:
 require('r2pipe').lpipe(function(r2) {
   r2.cmd('pd 3', console.log(x));
 });
-```
 
 > . test.js
+...
 ```
