@@ -71,6 +71,8 @@ require('r2pipe').lpipe(function(r2) {
   r2.cmd('pd 3', console.log(x));
 });
 
-> . test.js
+> #!pipe node test.js
+...
+> . test.js  # same as above
 ...
 ```
