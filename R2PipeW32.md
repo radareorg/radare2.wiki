@@ -43,3 +43,24 @@ Running NodeJS scripts in radare2
 ---------------------------------
 
 Download [NodeJS](https://www.nodejs.org) (>=4) (requires python2 if you plan to install syspipe because of node-gyp)
+
+```
+> type test.js
+var r2p = require('r2pipe');
+r2p.open('rax2.exe', function(r2) {
+  r2.cmd('pd 3', function(x) {
+    console.log(x);
+    r2.quit();
+  });
+});
+```
+
+You can also invoke nodejs scripts from command like in python:
+
+```
+> radare2 -qi test.js target.exe
+```
+Or directly from the r2 shell:
+```
+> . test.js
+```
