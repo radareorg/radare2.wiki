@@ -63,7 +63,8 @@ You can also invoke nodejs scripts from command like in python:
 > radare2 -qi test.js target.exe
 ```
 Or directly from the r2 shell:
-```
+
+
 ```
 > cat test.js
 require('r2pipe').lpipe(function(r2) {
