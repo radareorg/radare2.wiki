@@ -23,9 +23,10 @@ radare2 is an opensource, crossplatform reverse engineering framework.
 ## Cheatsheet
 * [https://github.com/pwntester/cheatsheets/blob/master/radare2.md](https://github.com/pwntester/cheatsheets/blob/master/radare2.md)
 
-## Bindings
+## Bindings & Scripting
 * [R2Pipe API Status](wiki/R2PipeAPI)
 * [Windows](wiki/R2Win)
+* [WindowsR2Pipe](wikie/R2PipeW32)
 
 ## Documentation
 * [Official website](http://www.radare.org)
@@ -41,9 +42,6 @@ radare2 is an opensource, crossplatform reverse engineering framework.
 
 ## External links:
 * [https://pad.nopcode.org/p/r2cs](https://pad.nopcode.org/p/r2cs)
-
-## Scripting
-(TODO)
 
 ## Fixing Bugs 
 * [Coverity Access](https://github.com/radare/radare2-regressions/wiki/Coverity-Testing) ask pancake or xvilka for access, if you're going to fix bugs
