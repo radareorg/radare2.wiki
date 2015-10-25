@@ -1,7 +1,9 @@
 How to install r2 and r2pipe for Python in Windows
 ==================================================
 
-Download latest build of radare2 for Windows from: [http://bin.rada.re/radare2-w32-0.10.0-git.zip](http://bin.rada.re/radare2-w32-0.10.0-git.zip)
+Download latest build of radare2 for Windows from:
+
+  [http://bin.rada.re/radare2-w32-0.10.0-git.zip](http://bin.rada.re/radare2-w32-0.10.0-git.zip)
 
 Setup the PATH environment to point to the radare2 directory or open a cmd.exe in the directory that r2 was expanded. You can also get a shell in r2 by dragging any file on it.
 
