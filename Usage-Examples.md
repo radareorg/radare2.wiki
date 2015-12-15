@@ -1,23 +1,22 @@
-- Search strings
-- Search executable sections
-- Search a specific instruction
-- Search for relative addressing
-- Search xrefs
-- Search string in functions
-- Debugging session
-- Modifying files
-- Using the visual mode
-- Get the description of an opcode
-- Quoting Commands
-- Add a new pc* output
-- Disassemble @ Entrypoint
-- Rename Function
-- List Functions
-- Equivalent of hitting "x" in Hopper or IDA?
-- I get a "random" exitcode when exiting r2
-- shift the code to the right and avoid misprint of jmp info
+- [Search strings](#search-strings)
+- [Search executable sections](#search-executable-sections)
+- [Search a specific instruction](#search-a-specific-instruction)
+- [Search for relative addressing](#search-for-relative-addressing)
+- [Search xrefs](#search-xrefs)
+- [Search string in functions](#Search-string-in-functions)
+- [Debugging session](#debugging-session)
+- [Modifying files](#modifying-files)
+- [Using the visual mode](#using-the-visual-mode)
+- [Get the description of an opcode](#get-the-description-of-an-opcode)
+- [Quoting Commands](#quoting-commands)
+- [Disassemble @ Entrypoint](#disassemble-entrypoint)
+- [Rename Function](#rename-function)
+- [List Functions](#list-functions)
+- [Equivalent of hitting "x" in Hopper or IDA?](#equivalent-of-hitting-x-in-hopper-or-ida)
+- [I get a "random" exitcode when exiting r2](#i-get-a-random-exitcode-when-exiting-r2)
+- [shift the code to the right and avoid misprint of jmp info](#shift-the-code-to-the-right-and-avoid-misprint-of-jmp-info)
 
-**Search strings**
+###Search strings
 
 ```
 $ r2 /bin/ls
@@ -32,7 +31,7 @@ Synopsis
 |Usage: /[amx/] [arg]
 ```
 
-**Search executable sections**
+###Search executable sections
 ```
 [0x004004a0]> pd~rwx
 ;      [12] va=0x004004a0 pa=0x000004a0 sz=434 vsz=434 rwx=-r-x .text
@@ -41,7 +40,7 @@ Synopsis
    ;  [16] va=0x004006e0 pa=0x000006e0 sz=276 vsz=276 rwx=-r-- .eh_frame
 ```
 
-**Search a specific instruction**
+###Search a specific instruction
 ```
 /c xor r  # match rdx,rdi
 f hit_0 @ 0x00400088   # 3: xor rdx, rbx
@@ -52,14 +51,14 @@ f hit_0 @ 0x00400082   # 2: cpuid
 
 To see the full listing pdf is your friend.
 
-**Search for relative addressing**
+###Search for relative addressing
 
 ```
 echo 'pid~rip' | r2 -qn ./nn 
 0x00000099 488d35daffffff lea rsi, [rip-0x26]
 ```
 
-**Searching xrefs**
+###Searching xrefs
 
 ```
 $ r2 /bin/ls
@@ -81,13 +80,13 @@ d 0x0061a5f8 -> 0x004048e2
 |          ; DATA XREF from 0x0061a5f8 (unk)
 ```
 
-**Searching string in functions**
+###Searching string in functions
 
 ```
 pd 1@str.Hello~fcn
 ```
 
-**Search filesystem with arguments**
+###Search filesystem with arguments
 
 workaround: 
 ```
@@ -98,7 +97,7 @@ drwxr-xr-x  1 1011:1011 40              foo2/
 -rw-r--r--  1 1011:1011 0               foo1
 ```
 
-**Debugging session**
+###Debugging session
 
 a short example zlul grummel session 
 (note: add your sessions here, or see examples in issues/radare.org examples)
@@ -120,7 +119,7 @@ TBD!1
 ```
 
 
-**Modifying files**
+###Modifying files
 
 This is important to always enable write mode ('-w') while opening file to be able to modify it:
 ```
@@ -137,7 +136,7 @@ $ echo wx cc| r2 -qnw morrn
 ```
 
 
-**Using the visual mode**
+####Using the visual mode
 
 - enter with V
 - run radare command with ':' eg.
@@ -146,14 +145,14 @@ $ echo wx cc| r2 -qnw morrn
 ```
 - exit with q
 
-**Get the description of an opcode**
+####Get the description of an opcode
 
 ```
 [0x00000000]> ?d mov
 moves data from src to dst
 ```
 
-**Graph!**
+####Graph!
 
 First you need to analyze the code with `af` or `aa`
 Then:
@@ -163,7 +162,7 @@ Then:
 
 or just `agv`
 
-**Quoting Commands**
+####Quoting Commands
 
 Currently radare does not support quoting of arguments.  If there is a command that requires a reserved radare character like `;`, then the command needs to be quoted like this:
 
@@ -173,12 +172,12 @@ For commands that have quotes in the command, perform quoting like:
 
     [0x000002af]> "command \"arg0\" arg1"
 
-**Disassemble @ Entrypoint**
+###Disassemble @ Entrypoint
 
      [0x000002af]> aa
      [0x000002af]> pdf @ entry0
 
-**Rename Function**
+###Rename Function
 
     [0x000002af]> fr fcn.004024f6 lol
 
@@ -186,7 +185,7 @@ To modify the name of the functions shown in calls you can use:
 
     [0x000002af]> afn lol 0x004024f6
 
-**List Functions**
+###List Functions
 
     [0x00400440]> afl
     0x00400440  42  1  sym._start
@@ -194,15 +193,15 @@ To modify the name of the functions shown in calls you can use:
     0x00400426  16  1  fcn.00400426
     0x0040040c  10  2  fcn.0040040c
 
-**Equivalent of hitting "x" in Hopper or IDA?**
+###Equivalent of hitting "x" in Hopper or IDA?
 
     axt @str.StringFlag will display the xrefs,
 
-**I get a "random" exitcode when exiting r2**
+###I get a "random" exitcode when exiting r2
 
 You can choose an exit code with `q num` for example `q 10` then `echo $?` will display 10
 Otherwise the return value is if not 0 or 1 is the last value computed in RNum
 
-** shift the code to the right and avoid misprint of jmp info **
+###shift the code to the right and avoid misprint of jmp info
 
 You can use "asm.lineswidth: Number of columns for program flow arrows" to assign a new value just "e asm.lineswidth=new_value"
