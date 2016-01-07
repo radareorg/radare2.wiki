@@ -74,7 +74,7 @@ struct r_lib_struct_t radare_plugin = {
 ```
 After compiling radare2 will list this plugin in the output:
 ```
-_d__  _8_16      snes        LGPL3   SuperNES CPU**
+_d__  _8_16      snes        LGPL3   SuperNES CPU
 ```
 
 **snes_op_table**.h: https://github.com/radare/radare2/blob/master/libr/asm/arch/snes/snes_op_table.h
