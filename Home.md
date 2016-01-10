@@ -35,7 +35,6 @@ radare2 is an opensource, crossplatform reverse engineering framework.
 * [ESIL](https://github.com/radare/radare2book/blob/master/esil.md)
 * [Migration from ida or gdb](wiki/Migration-from-ida-or-gdb)
 * [Bindings](wiki/Bindings)
-* [Visual Mode](wiki/Visual-Mode)
 * [Parsing a file format](https://github.com/radare/radare2/wiki/Parse-a-file-format)
 * [Eval Variable](https://github.com/radare/radare2/wiki/Eval-variable)
 
