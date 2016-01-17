@@ -181,11 +181,11 @@
 # HTTP
 
           http.allow: http firewall. only accept clients from the comma separated IP list
+           http.bind: IP address to listen on for http connections, e.g. 0.0.0.0
         http.browser: command to open http urls
         http.dirlist: Enable directory listing
         http.maxsize: Define maximum file size to upload
            http.port: Port to listen for http connections
-         http.public: Set to true to listen on 0.0.0.0
            http.root: HTTP root directory
         http.sandbox: Sandbox the http
         http.timeout: Disconnect clients after N seconds if no data sent
