@@ -206,6 +206,7 @@ The next logic step would be to implement and analysis plugin.
 
 Some commits related to "Implementing a new architecture"
 
+* Extensa: https://github.com/radare/radare2/commit/6f1655c49160fe9a287020537afe0fb8049085d7
 * Malbolge: https://github.com/radare/radare2/pull/579
 * 6502: https://github.com/radare/radare2/pull/656
 * h8300: https://github.com/radare/radare2/pull/664
