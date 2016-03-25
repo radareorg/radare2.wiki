@@ -35,6 +35,8 @@ CL TODO, see [#1783](https://github.com/radare/radare2/issues/1783)
 
 | Command       | IDA Pro       | radare2        | r2 (visual mode) | GDB |
 | ------------- | ------------- |----------------|------------------|-----|
+|**Analysis** |               |                |
+|Analysis of everything        |`Automatically launched when opening a binary`            |`aaa or -A (aaaa or -AA for even experimental analysis)`           | `N/A`              |N/A
 |**Navigation** |               |                |
 |xref to        |`x`            |`axt`           | `x`              |N/A
 |xref from      |`ctrl + j`     |`axf`           | `X`              |N/A
