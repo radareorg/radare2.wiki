@@ -56,9 +56,9 @@ r2node.launch (file, doSomeStuff);
 
 Go
 --
-[go-r2pipe website](https://github.com/radare/go-r2pipe)
+[go-r2pipe website](https://github.com/radare/r2pipe.go)
 ```go
-import "github.com/radare/go-r2pipe"
+import "github.com/radare/r2pipe.go"
 
 func run(r2p *R2Pipe, cmd string) string {
         res, err := r2p.Cmd(cmd)
