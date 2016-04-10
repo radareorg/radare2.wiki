@@ -88,7 +88,8 @@ func main() {
 		panic(err)
 	}
 	fmt.Println(buf1)
-	buf2, err := r2p.Cmd("px 64")
+	
+        buf2, err := r2p.Cmd("px 64")
 	if err != nil {
 		panic(err)
 	}
