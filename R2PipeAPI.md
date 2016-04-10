@@ -56,8 +56,7 @@ r2node.launch (file, doSomeStuff);
 
 Go
 ```
-r2pm -i r2pipe-go
-go get github.com/radare/r2pipe-go
+$ r2pm -i r2pipe-go
 ```
 --
 [go-r2pipe repo](https://github.com/radare/r2pipe-go)
