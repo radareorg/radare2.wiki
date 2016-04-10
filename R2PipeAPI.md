@@ -55,15 +55,19 @@ r2node.launch (file, doSomeStuff);
 **Full API doc:** https://github.com/radare/radare2-bindings/blob/master/r2pipe/nodejs/README.md
 
 Go
+```
+r2pm -i r2pipe-go
+go get github.com/radare/r2pipe-go
+```
 --
-[go-r2pipe website](https://github.com/radare/r2pipe.go)
+[go-r2pipe repo](https://github.com/radare/r2pipe-go)
+
 ```go
 package main
 
 import (
 	"fmt"
-
-	"github.com/radare/r2pipe.go"
+	"github.com/radare/r2pipe-go"
 )
 
 func main() {
