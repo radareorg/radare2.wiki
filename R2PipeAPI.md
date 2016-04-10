@@ -58,21 +58,43 @@ Go
 --
 [go-r2pipe website](https://github.com/radare/r2pipe.go)
 ```go
-import "github.com/radare/r2pipe.go"
+package main
 
-func run(r2p *R2Pipe, cmd string) string {
-        res, err := r2p.Cmd(cmd)
-        if err != nil {
-                panic(err)
-        }
-        return res
-}
+import (
+	"fmt"
+
+	"github.com/radare/r2pipe.go"
+)
 
 func main() {
-    r2 := NewR2Pipe("/bin/ls")
-    fmt.Println(run ("pi 10"))
-    fmt.Println(run ("px 64"))
+	r2p, err := r2pipe.NewPipe("/bin/ls")
+	if err != nil {
+		panic(err)
+	}
+	defer r2p.Close()
+
+	_, err = r2p.Cmd("aaaa")
+	if err != nil {
+		panic(err)
+	}
+	buf0, err := r2p.Cmd("S*")
+	if err != nil {
+		panic(err)
+	}
+	fmt.Println(buf0)
+
+	buf1, err := r2p.Cmd("pi 10")
+	if err != nil {
+		panic(err)
+	}
+	fmt.Println(buf1)
+	buf2, err := r2p.Cmd("px 64")
+	if err != nil {
+		panic(err)
+	}
+	fmt.Println(buf2)
 }
+
 ```
 
 Rust
