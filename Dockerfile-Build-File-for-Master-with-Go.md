@@ -13,7 +13,9 @@ Or you can just pull it
 ```
 docker pull xn0px90/radare2_go
 ```
-It is composed of two files a dockerfile and a go-wrapper 
+It is composed of two files:
+- dockerfile 
+- go-wrapper 
 
 **radare2_go.docker**;
 ```
