@@ -2,7 +2,7 @@
 
 To build your own radare2 docker image, cat the code below into a Dockerfile (radare2.docker), and run the following command:
 ```
-docker build - < radare2.docker
+docker build - < radare2_go.docker
 ```
 After the image completes it's build, perform the following command to run it:
 ```
