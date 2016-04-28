@@ -4,10 +4,6 @@ radare2 is an opensource, crossplatform reverse engineering framework.
 ## TODO
 * [https://pad.nopcode.org/p/r2](https://pad.nopcode.org/p/r2)
 
-## Docker Environment
-* [Dockerfile Build for Master](https://github.com/radare/radare2/wiki/Dockerfile-Build-File-for-Master)
-* [Dockerfile Build for Master with Java](https://github.com/radare/radare2/wiki/Dockerfile-Build-File-for-Master-with-Java)
-
 ## Development
 * [Where to Report Bugs](https://github.com/radare/radare2/issues)
 * [Implementing a new analysis plugin](https://github.com/radare/radare2/wiki/Implementing-a-new-analysis-plugin)
