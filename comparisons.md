@@ -58,7 +58,7 @@
 | Extensibility | radare2 | IDA | Hopper
 ----------------|---------|-----|-------
 |Exposed IL           |    yes|    no|     no
-|Open database format |  [yes]( http://github.com/radare/sdb )|    no      no
+|Open database format |  [yes]( http://github.com/radare/sdb )|    no  |    no
 |Plugins support      | yes|    yes|    yes
 
 |Prices and support | radare2 | IDA | Hopper
