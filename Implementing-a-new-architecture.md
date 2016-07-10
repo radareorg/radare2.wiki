@@ -184,6 +184,7 @@ https://github.com/radare/radare2/commit/ad430f0d52fbe933e0830c49ee607e9b0e4ac8f
 
 ## Write a disassembler plugin with another programming language
 
+* [Python](https://github.com/radare/radare2-bindings/blob/master/libr/lang/p/test-py-asm.py)
 * [Javascript](https://github.com/radare/radare2-bindings/blob/master/libr/lang/p/dukasm.js)
 
 More examples to come...
