@@ -44,7 +44,7 @@ Same as previous
 
 * Download radare2-python
 
-[http://lolcathost.org/b/radare2-bindings-w32-0.9.9-git.zip](http://lolcathost.org/b/radare2-bindings-w32-0.9.9-git.zip)
+[http://radare.org/get/pkg/radare2-bindings-w32-0.9.9.zip](http://radare.org/get/pkg/radare2-bindings-w32-0.9.9.zip)
 
 * Uncompress, move all the content to your python installation directory, under `Lib\site-packages`, for example:
 
