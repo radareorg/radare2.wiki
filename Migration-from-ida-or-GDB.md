@@ -20,6 +20,8 @@ Use `rarun2` (`libpath=$PWD:/tmp/lib`, `arg2=hello`, `setenv=FOO=BAR` ...) see `
 
 `r2 -i <scriptfile> ...` - run a script after loading the file => [[video](http://asciinema.org/a/12020)]
 
+ r2 -c $@ | awk $@       - run thru awk get asm from function => [[link](http://sprunge.us/dEOK)]
+
 `[0x80480423]> . scriptfile` - interpret this file => [[video](http://asciinema.org/a/12017)]
 
 `[0x80480423]> #!c` - enter C repl  (see `#!` to list all available RLang plugins)  => [[video](http://asciinema.org/a/12019)]
