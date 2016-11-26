@@ -156,8 +156,9 @@ $ pip install r2pipe
 import r2pipe
 
 r2 = r2pipe.open("/bin/ls")
-print(r2.cmd("pd 10"))
-print(r2.cmdj("pd 10"))
+r2.cmd('aa')
+print(r2.cmd("afl"))
+print(r2.cmdj("aflj"))  # evaluates JSONs and returns an object
 ```
 
 Perl
