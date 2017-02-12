@@ -92,7 +92,7 @@ CL TODO, see [#1783](https://github.com/radare/radare2/issues/1783)
 |Stack Trace in Json   | N/A           | `dbtj`               | N/A                 |  | 
 |Partial Backtrace (innermost)  | N/A           | `dbt` (`dbg.btdepth` `dbg.btalgo`)               | N/A                 | bt <N> | k <N>
 |Partial Backtrace (outermost)  | N/A           | `dbt` (`dbg.btdepth` `dbg.btalgo`)               | N/A                 | bt -<N> |
-|Stacktrace for all threads  | N/A           | `?`               | N/A                 | `thread apply all bt` | `~*`
+|Stacktrace for all threads  | N/A           | `dbt@t`               | N/A                 | `thread apply all bt` | `~*`
 |**Breakpoints**   |            |                |                  | |
 |Breakpoint list |`Ctrl+Alt+B`  |`db`            | ?                | `info breakpoints` |
 |add breakpoint |`F2`           |`db [offset]`   |`F2`              | `break`| `bp`
