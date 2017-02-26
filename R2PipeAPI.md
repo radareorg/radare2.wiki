@@ -115,13 +115,14 @@ extern crate r2pipe;
 use r2pipe::R2Pipe;
 fn main() {
     // Initialize a new pipe
-    let mut r2p = open_pipe!("/bin/ls").unwrap();
-    
+    let mut r2p = open_pipe!(Some("/bin/ls")).unwrap();
+
+
     // r2p.cmd() to send a command to r2
-    println!("{}", r2p.cmd("?e Hello World"));
+    println!("{:?}", r2p.cmd("?e Hello World"));
 
     // r2p.cmdj() to send a command and parse the returned JSON
-    let json = r2p.cmdj("ij");
+    let json = r2p.cmdj("ij").unwrap();
     println!("{}", json.pretty());
     println!("ARCH {}", json.find_path(&["bin","arch"]).unwrap());
 
