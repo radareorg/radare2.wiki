@@ -46,7 +46,7 @@ install:
 uninstall:
 	rm -f $(R2_PLUGIN_PATH)/$(NAME).$(SO_EXT)
 ```
-```
+```c
 $ cat mycpu.c
 /* example r_asm plugin by pancake at 2014 */
 
