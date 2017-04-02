@@ -1,5 +1,5 @@
 **Makefile:**
-```
+```makefile
 NAME=anal_snes
 R2_PLUGIN_PATH=$(shell r2 -hh|grep LIBR_PLUGINS|awk '{print $$2}')
 CFLAGS=-g -fPIC $(shell pkg-config --cflags r_anal)
@@ -24,7 +24,7 @@ uninstall:
 ```
 
 **anal_snes.c:**
-```
+```c
 /* radare - LGPL - Copyright 2015 - condret */
 
 #include <string.h>
