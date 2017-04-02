@@ -21,7 +21,7 @@ You may find some examples of external plugins in the `radare2-capstone` and `ra
 
 The official way to make third-party plugins is to distribute them into a separate repository. This is a sample disasm plugin:
 
-```
+```Makefile
 $ cd my-cpu
 $ cat Makefile
 NAME=mycpu
