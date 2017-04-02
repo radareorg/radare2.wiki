@@ -33,7 +33,7 @@ uninstall:
 
 **bin_nes.c:**
 
-```
+```c
 #include <r_bin.h>
 
 static int check(RBinFile *arch);
