@@ -32,7 +32,7 @@
      : - skip 4 bytes
      . - skip 1 byte
 
-####pf Basic Usage: Use predefined structs
+#### pf Basic Usage: Use predefined structs
 
 You can open the binary with `r2 -nn` to only load bin structures (like elf/Mach-O structures and so on)
 
@@ -65,7 +65,7 @@ Some formats are already parsed, type `pf.` to get the list of all structures al
                 shstrndx : 0x00000032 = 0x0000
 
 
-####pf Basic Usage: Create new Structs
+#### pf Basic Usage: Create new Structs
 
 ###### elf_header:
 
@@ -97,7 +97,7 @@ If we merge both previous elements we have: **[16]zw e_ident e_type**
 
 ----
 
-######Nested structures
+###### Nested structures
 Once you have created a format, you can include it in an other one to make nested structures.
 Imagine you create a pixel format like this: **pf.pixel bbb red green blue**
 
@@ -113,7 +113,7 @@ Still with nested structure, we can also make format to display linked list or o
 ![Linked list](http://www.libskia.so/pub/r2%20linked%20list.png)
 
 ----
-####pf to write content
+#### pf to write content
 
 We can also use pf to write/replace content in a parsed struct.
 For example we can replace the parsed magic number using `=`
