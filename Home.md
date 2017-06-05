@@ -8,10 +8,6 @@
 * [Implementing a new format](https://github.com/radare/radare2/wiki/Implementing-a-new-format)
 * [Cherry picking from pull requests](https://github.com/radare/radare2/wiki/CherryPick)
 * [Add System Command to the built-in r2 shell](https://github.com/radare/radare2/pull/2295)
-
-## Cheatsheet
-* [https://github.com/pwntester/cheatsheets/blob/master/radare2.md](https://github.com/pwntester/cheatsheets/blob/master/radare2.md)
-
 ## Bindings & Scripting
 * [R2Pipe API Status](wiki/R2PipeAPI)
 * [Windows](wiki/R2Win)
