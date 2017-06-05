@@ -1,15 +1,6 @@
 **Welcome to the radare2 wiki!**
 
 ## Development
-* [Where to Report Bugs](https://github.com/radare/radare2/issues)
-* [Implementing a new analysis plugin](https://github.com/radare/radare2/wiki/Implementing-a-new-analysis-plugin)
-* [Implementing a new architecture](https://github.com/radare/radare2/wiki/Implementing-a-new-architecture)
-* [Implementing a new PSEUDO-architecture](https://github.com/radare/radare2/wiki/Implementing-a-new-pseudo-architecture)
-* [Implementing a new format](https://github.com/radare/radare2/wiki/Implementing-a-new-format)
-* [Cherry picking from pull requests](https://github.com/radare/radare2/wiki/CherryPick)
-* [Add System Command to the built-in r2 shell](https://github.com/radare/radare2/pull/2295)
-## Bindings & Scripting
-* [R2Pipe API Status](wiki/R2PipeAPI)
 * [Windows](wiki/R2Win)
 * [Using R2Pipe with Python and NodeJS on Windows](wiki/R2PipeW32)
 
