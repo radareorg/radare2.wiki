@@ -1,18 +1,5 @@
 **Welcome to the radare2 wiki!**
 
-## Development
-* [Windows](wiki/R2Win)
-* [Using R2Pipe with Python and NodeJS on Windows](wiki/R2PipeW32)
-
-## Documentation
-* [Official website](http://www.radare.org)
-* [Sdb](https://github.com/radare/sdb/wiki)
-* [Comparisons](wiki/comparisons)
-* [ESIL](https://github.com/radare/radare2book/blob/master/esil.md)
-* [Migration from ida, GDB or WinDBG](wiki/Migration-from-ida,-GDB-or-WinDBG)
-* [Bindings](wiki/Bindings)
-* [Parsing a file format](https://github.com/radare/radare2/wiki/Parse-a-file-format)
-
 ## Fixing Bugs 
 * [Coverity Access](https://github.com/radare/radare2-regressions/wiki/Coverity-Testing) ask pancake or xvilka for access, if you're going to fix bugs
 * Running [the testsuite] (https://github.com/radare/radare2-regressions) under the valgrind: 
