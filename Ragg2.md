@@ -1,1 +1,0 @@
-Ragg2 is a frontend for r_egg, compile programs into tiny binaries for x86-32/64 and arm.
