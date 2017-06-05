@@ -9,9 +9,6 @@
 * [Cherry picking from pull requests](https://github.com/radare/radare2/wiki/CherryPick)
 * [Add System Command to the built-in r2 shell](https://github.com/radare/radare2/pull/2295)
 
-## Configuration
-* [Colorschemes](https://github.com/radare/radare2/wiki/Colorschemes)
-
 ## Cheatsheet
 * [https://github.com/pwntester/cheatsheets/blob/master/radare2.md](https://github.com/pwntester/cheatsheets/blob/master/radare2.md)
 
