@@ -1,9 +1,5 @@
 **Welcome to the radare2 wiki!**
 
-radare2 is an opensource, crossplatform reverse engineering framework.
-## TODO
-* [https://pad.nopcode.org/p/r2](https://pad.nopcode.org/p/r2)
-
 ## Development
 * [Where to Report Bugs](https://github.com/radare/radare2/issues)
 * [Implementing a new analysis plugin](https://github.com/radare/radare2/wiki/Implementing-a-new-analysis-plugin)
@@ -32,10 +28,6 @@ radare2 is an opensource, crossplatform reverse engineering framework.
 * [Migration from ida, GDB or WinDBG](wiki/Migration-from-ida,-GDB-or-WinDBG)
 * [Bindings](wiki/Bindings)
 * [Parsing a file format](https://github.com/radare/radare2/wiki/Parse-a-file-format)
-* [Eval Variable](https://github.com/radare/radare2/wiki/Eval-variable)
-
-## External links:
-* [https://pad.nopcode.org/p/r2cs](https://pad.nopcode.org/p/r2cs)
 
 ## Fixing Bugs 
 * [Coverity Access](https://github.com/radare/radare2-regressions/wiki/Coverity-Testing) ask pancake or xvilka for access, if you're going to fix bugs
